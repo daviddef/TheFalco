@@ -1,0 +1,7 @@
+# Snapshots added by hand, shown on /snapshots/ beside the plates that tools/snapshot_rows.py takes from plates.json.
+# A picture that is already a plate in site/src/data/plates.json needs no row here.
+#
+# Fields: id|entry|page|title|film|where|view|says|slugs|captured|note
+# One row per find: save the crop in site/public/snaps/ (nothing naming a living person), add the row, then run
+#   python3 site/node_modules/@daviddef/archive-kit/kit/tools/snapshots.py --root .
+# and commit site/src/data/snapshots.json. The fields are described in the kit's kit/docs/snapshots.md.

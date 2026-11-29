@@ -456,6 +456,12 @@
           "group": "What it rests on"
         },
         {
+          "path": "/snapshots/",
+          "title": "Snapshots",
+          "blurb": "The record pages behind the readings: each with its book, the place in it and what it says.",
+          "group": "What it rests on"
+        },
+        {
           "path": "/the-library/",
           "title": "The Library",
           "blurb": "The bibliography: the record sets this archive has read, the working data it keeps in the open, and the larger body it has not touched.",

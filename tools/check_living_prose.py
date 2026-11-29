@@ -62,6 +62,7 @@ HAND_EDITED = {
     "processetti.json",     # the marriage dossiers, read by hand
     "questions.json",       # the open questions
     "searched.json",        # the coverage page, one row per search
+    "snapshots.json",       # the /snapshots/ rows: plates.json captions and sources/snapshots.psv, which is typed by hand, so it is read
     "sources.json",         # the sources list
     "strands.json",         # the strands chart's captions
     "story.json",           # the story of the direct line (/story/), typed by hand from the archive's own pages

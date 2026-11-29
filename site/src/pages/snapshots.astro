@@ -1,0 +1,14 @@
+---
+import Base from "../layouts/Base.astro";
+import Snapshots from "@daviddef/archive-kit/components/Snapshots.astro";
+import { u } from "../lib/url.js";
+import S from "../data/snapshots.json";
+---
+<Base title="The Pages Themselves" noautolink={true}
+  eyebrow={`${S.count} finds · ${S.images} images`}
+  dek="Register acts, marriage files and list lines this archive publishes, oldest first, each with where it comes from and the place in it.">
+  <Snapshots rows={S.rows} u={u}
+    credit="The civil registers and marriage files are held by the Archivio di Stato di Caserta and the Archivio di Stato di Benevento and reproduced from the Portale Antenati; the passenger lists are held by the National Archives of Australia; the rest are the family's own papers."
+    note="An Antenati link opens the volume, not the image: the image number is given with each find. Family photographs, portraits and cuttings are not repeated here."
+    links={[["/documents/", "Documents"], ["/sources/", "Sources"], ["/searched/", "What has been read"], ["/corrections/", "Corrections"]]} />
+</Base>
