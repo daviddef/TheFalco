@@ -10,6 +10,13 @@ Padre / Madre / Coniuge), the act type, the act date and an `an_ud` ark.
 Arienzo is NOT in this index — only part of the holdings are name-indexed, and
 the Caserta napoleonic series is not among them. Forchia and Arpaia are.
 """
+raise SystemExit(
+    "tools/antenati_names.py is switched off (30 November 2026). It asks Antenati for pages while presenting itself as a "
+    "Chrome browser, because the host refuses curl's own identity, and this estate does not do that. "
+    "Read Antenati in a browser, or use the open data the Ministry publishes. The code below is kept "
+    "as the record of how earlier reads were made; do not remove this line to run it.")
+
+
 import re, sys, time, subprocess, html, os
 
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/124"

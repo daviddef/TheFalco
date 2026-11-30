@@ -13,6 +13,7 @@ import { eraAt, plainYear } from "@daviddef/archive-kit/lib/era.js";
 import eraSnapshot from "../../data/era-snapshot.json";
 import HouseholdTree from "../../components/HouseholdTree.astro";
 import PersonPage from "@daviddef/archive-kit/components/PersonPage.astro";
+import AlsoIn from "@daviddef/archive-kit/components/AlsoIn.astro";
 import PersonSection from "@daviddef/archive-kit/components/PersonSection.astro";
 import "@daviddef/archive-kit/styles/persontree.css";
 import "@daviddef/archive-kit/styles/personpage.css";
@@ -290,6 +291,9 @@ const dek = p.living
 
     {/* WHAT THE RECORD SAYS */}
     <Fragment slot="record">
+      {/* «Also documented in the D'Arcy archive»: one person held by two archives is two pages by design, and they can disagree about what is known.
+          The kit draws this ONLY for a pair marked CONFIRMED in kit/data/cross-archive.json, and this sits inside the not-living branch. */}
+      <AlsoIn archive="falco" path={`/people/${p.slug}/`} />
       {p.events && p.events.length ? (
         <ul style="margin:.4rem 0">
           {p.events.map((e) => (

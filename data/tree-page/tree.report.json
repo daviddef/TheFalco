@@ -1,12 +1,12 @@
 {
- "individuals": 1170,
- "kept": 802,
- "living": 265,
+ "individuals": 1171,
+ "kept": 800,
+ "living": 268,
  "living_policy": "omit",
- "undated_dropped": 353,
- "birth_year_estimated": 258,
- "death_year_estimated": 547,
- "placed_from_relative": 282,
+ "undated_dropped": 355,
+ "birth_year_estimated": 257,
+ "death_year_estimated": 546,
+ "placed_from_relative": 280,
  "dropped_unplaced": 8,
  "unresolved_places": {
   "—": 4,
@@ -15,7 +15,7 @@
   "Italia": 1,
   "Westbury, Nassau, New York, United States": 1
  },
- "focus": "matteo-falco-of-matteo-falco-alessandra-crisci",
+ "focus": "carmine-antonio-falco",
  "conflicts": [
   {
    "id": "antonia-carfora",
@@ -57,12 +57,6 @@
    "id": "teresa-di-guida",
    "born": 1820,
    "died": 1810,
-   "birth_is_an_estimate": true
-  },
-  {
-   "id": "angela-falco-of-crescenzo-rivetti-angela-falco",
-   "born": 1841,
-   "died": 1822,
    "birth_is_an_estimate": true
   },
   {
@@ -130,63 +124,39 @@
    "born": 1842,
    "died": 1836,
    "birth_is_an_estimate": true
-  },
-  {
-   "id": "angelandrea-rivetti",
-   "born": 1869,
-   "died": 1819,
-   "birth_is_an_estimate": true
-  },
-  {
-   "id": "crescenzo-rivetti",
-   "born": 1841,
-   "died": 1816,
-   "birth_is_an_estimate": true
-  },
-  {
-   "id": "maria-rivetti",
-   "born": 1871,
-   "died": 1867,
-   "birth_is_an_estimate": true
-  },
-  {
-   "id": "paolo-rivetti",
-   "born": 1843,
-   "died": 1823,
-   "birth_is_an_estimate": true
   }
  ],
  "adapter": {
-  "people_in_people_json": 1230,
+  "people_in_people_json": 1232,
   "living_flag_in_people_json": 47,
   "living_by_inference_extra": 0,
-  "undated_beside_a_living_person_omitted": 12,
+  "undated_beside_a_living_person_omitted": 13,
   "no_name_not_drawn": 1,
-  "offered_to_the_converter": 1170,
+  "offered_to_the_converter": 1171,
   "sex_from": {
-   "none": 797,
+   "none": 798,
    "role": 317,
    "event": 56
   },
   "sex_counts_offered": {
-   "u": 797,
+   "u": 798,
    "m": 189,
    "f": 184
   },
   "child_links_with_one_parent_only_because_the_pair_came_out_one_sex": 0,
-  "place_strings_from_era_ground": 1,
+  "place_strings_from_era_ground": 0,
   "place_strings_from_additions": 0,
   "people_with_corrections_count": 4,
   "people_named_in_corrections_but_not_drawn": [],
-  "people_with_full_birth_date": 418,
-  "people_with_full_death_date": 264,
-  "people_drawn_at_a_relatives_birth_place": 282,
-  "undrawn_listed": 451,
+  "people_with_full_birth_date": 420,
+  "people_with_full_death_date": 263,
+  "people_drawn_at_a_relatives_birth_place": 280,
+  "undrawn_listed": 450,
   "undrawn_by_why": {
-   "year": 270,
+   "year": 273,
    "other": 97,
-   "living": 61,
-   "conflict": 23
+   "living": 62,
+   "conflict": 18
   },
   "undrawn_placeholders": 1,
   "undrawn_held_out_and_not_named": {},
@@ -200,5 +170,5 @@
    "di Guida"
   ]
  },
- "people_drawn": 779
+ "people_drawn": 782
 }

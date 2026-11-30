@@ -76,8 +76,8 @@ def main():
         print(f"  {flag:>5}  {str(r['person'])[:30]:30} {str(r['event'])[:18]:18} "
               f"{str(r['date'])[:14]:14} {r['ark']} img{r['img']}{r['half'].upper()}"
               f"{' act'+r['act'] if r['act'] else ''}  ({year_of(r['ark'])}){done}")
-        print(f"         python3 tools/antenati.py zoom {r['ark']} {r['img']} "
-              f"--width 3000 --band 0.12 0.34 --half {r['half'].upper()} --out /tmp/c.jpg")
+        print(f"         open https://antenati.cultura.gov.it/ark:/12657/{r['ark']}/ in a browser, "
+              f"image {r['img']} (one-based), {r['half'].upper()} page")
     if limit < len(rows):
         print(f"\n  … and {len(rows)-limit} more. --all for every one, "
               f"--volume an_uaNNNNN to do a whole volume in one sitting.")

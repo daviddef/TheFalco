@@ -22,6 +22,8 @@ named person). This file keeps its date guard, its household-file sync checks an
 its self-tests.
 """
 import json, glob, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import living_feed  # noqa: E402  (the numeric spellings of a date)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -148,6 +150,12 @@ def main():
             mon, day, yr = m.group(1), m.group(2), m.group(3)
             out.append(m.group(0))
             out.append(f"{day} {mon} {yr}")
+        # and the same date written in numbers: ISO, 04/03/1888, 4.3.1888
+        for iso in sorted(living_feed.iso_dates(v)):
+            y, m_, d = iso.split("-")
+            out.append(iso)
+            for sep in ("/", "."):
+                out += [f"{d}{sep}{m_}{sep}{y}", f"{int(d)}{sep}{int(m_)}{sep}{y}"]
         return out
 
     # the same normalisation _harvest and line.json use below: a married name's bracket is not part of the key

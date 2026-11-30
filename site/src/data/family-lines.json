@@ -190,6 +190,16 @@
    ],
    "connections": [
     {
+     "ourSlug": "matteo-falco-of-matteo-falco-francesca-crisci",
+     "ourGeneration": 1,
+     "theirSlug": "francesca-crisci",
+     "theirName": "Francesca Crisci",
+     "relation": "married",
+     "grade": "doc",
+     "storyHref": "/story/#matteo",
+     "note": "A marriage read in a register act."
+    },
+    {
      "ourSlug": "vincenzo-falco-of-vincenzo-falco-andreana-crisci",
      "ourGeneration": 3,
      "theirSlug": "andreana-crisci-of-vincenzo-falco-andreana-crisci",
@@ -695,6 +705,16 @@
     }
    ],
    "connections": [
+    {
+     "ourSlug": "matteo-falco-of-matteo-falco-francesca-crisci",
+     "ourGeneration": 1,
+     "theirSlug": "francesca-crisci",
+     "theirName": "Francesca Crisci",
+     "relation": "married",
+     "grade": "doc",
+     "storyHref": "/story/#matteo",
+     "note": "A marriage read in a register act."
+    },
     {
      "ourSlug": "vincenzo-falco-of-vincenzo-falco-andreana-crisci",
      "ourGeneration": 3,

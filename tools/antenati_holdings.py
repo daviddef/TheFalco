@@ -20,6 +20,13 @@ NOTE: this host rate-limits. A run of requests gets 403 on everything, including
 the ark pages, and recovers after a few minutes — so the 403 means "wait", not
 "blocked", and certainly not "the endpoint is gone". Spaced by a second here.
 """
+raise SystemExit(
+    "tools/antenati_holdings.py is switched off (30 November 2026). It asks Antenati for pages while presenting itself as a "
+    "Chrome browser, because the host refuses curl's own identity, and this estate does not do that. "
+    "Read Antenati in a browser, or use the open data the Ministry publishes. The code below is kept "
+    "as the record of how earlier reads were made; do not remove this line to run it.")
+
+
 import re, subprocess, sys, time, urllib.parse
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "

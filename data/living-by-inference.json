@@ -2,6 +2,9 @@
  "decidedBy": "David Defranceski, in chat, 17 October 2026",
  "status": "provisional: these people are treated as living until David rules a person dead (move that tree id to 'overridden')",
  "rule": "An undated person with no recorded death and no public source is treated as living when their NEAREST DATED ANCESTOR (their parents first, then grandparents, then great-grandparents, up to 3 generations, both lines) was born in year Y, g generations up, and Y + 20*g is 1946 or later, that is, 80 or younger in 2026; when several ancestors tie for nearest, the latest Y counts. An undated spouse of a person so treated is treated as living too. Only David can rule a person dead: ids he rules dead go in 'overridden'. 'byHand' lists people David asked to include although the estimate falls just short (an estimate of 1941 or 1945).",
+ "laterRulings": [
+  "30 November 2026: asked whether the undated pages the estate audit listed beside living people stay as they are or are hidden under the rule above, David ruled that they stay as they are (relayed by the estate's coordinator session, and confirmed by David in this archive's session the same day). Their standing and indexing do not change. The rule is not withdrawn for any other purpose."
+ ],
  "ids": [
   4000027,
   4000088,

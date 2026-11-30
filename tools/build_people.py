@@ -253,6 +253,11 @@ def merge_guard(p):
 PARENT_ROLES = {"father", "mother", "head", "husband", "wife"}
 CHILD_ROLES  = {"child", "daughter", "son"}
 NOT_KIN      = {"declarant", "—", ""}
+# A grandson named after the head of the house is not the head. «Vincenzo Falco
+# (of Angelo, of Via Corso)», married 1874, reads as «Vincenzo Falco» once the
+# bracket is dropped, and until 30 November 2026 he was numbered generation
+# three beside his grandfather and drawn as generation four's father.
+NOT_HEAD     = CHILD_ROLES | {"grandchild", "witness", "declarant"}
 
 # ------------------------------------------------- the household side
 
@@ -630,12 +635,32 @@ while cur is not None and depth < 12:
 hh_by_name = collections.defaultdict(set)
 for k in hh_order:
     for f in forms(hh_people[k]["name"]): hh_by_name[f].add(k)
+# THE TREE WRITES A WOMAN WITH A SECOND SURNAME IN CLOSING BRACKETS, and the
+# surname her husband gave her is not the name an Italian record calls her by.
+# «Francesca Falco (Crisci)» is a Falco by birth; the registers' «Francesca
+# Crisci» is a Crisci by birth. forms() puts a bracketed word in place of the
+# word before it, so the two met, and on 30 November 2026 an audit found
+# generation one's wife merged "on name alone" with a woman born 1813 who died
+# in 1876. A form made out of that closing bracket now matches only a register
+# name that closes with the same bracket. A bracket inside a name («Adriana
+# (Andreana) Crisci») is a second forename and still counts.
+def _closing_bracket(n):
+    m = re.search(r"\(([^()]*)\)\s*$", strip_ticks(n or "").strip())
+    return norm(m.group(1)) if m else None
+
 tr_by_name = collections.defaultdict(set)
+married_forms = {}      # tree id -> forms that exist only because of the bracket
 for p in tree:
     if not is_placeholder(p.get("name")):
-        for f in forms(p["name"]): tr_by_name[f].add(p["id"])
+        _fs = forms(p["name"])
+        for f in _fs: tr_by_name[f].add(p["id"])
+        _woman = any(str(r.get("rel") or "").startswith("Her ") for r in p.get("relatives") or [])
+        if _woman and _closing_bracket(p["name"]):
+            _own = re.sub(r"\s*\([^()]*\)\s*$", "", strip_ticks(p["name"]).strip())
+            married_forms[p["id"]] = _fs - forms(_own)
 
 _TREE_YIELDED = []   # (slug, field, what the registers said, what the tree said)
+_INFERRED = lv.inferred_living_ids()
 merge = {}      # tree id -> household key
 basis = {}      # tree id -> why
 refused = []
@@ -663,7 +688,9 @@ for nm in sorted(tr_by_name):
     if not tids or len(hks) != 1:
         continue
     hk = hks[0]
-    tids = [t for t in tids if (str(t), hk) not in _SPLIT]
+    tids = [t for t in tids if (str(t), hk) not in _SPLIT
+            and (nm not in married_forms.get(t, ())
+                 or _closing_bracket(by_id[t]["name"]) == _closing_bracket(hh_people[hk]["name"]))]
     if not tids:
         continue
     hy = years(*[e.get("date") for e in hh_people[hk]["events"]],
@@ -750,6 +777,24 @@ for nm in sorted(tr_by_name):
                     if _cb and min(_hb) > max(_cb):
                         _clash.append(f"register birth {min(_hb)} is after the tree child's birth {max(_cb)}")
                         break
+        # AND A LIVING CHILD. 30 November 2026: a register infant who died in
+        # 1873 aged eight days was merged "on name alone" with an undated tree
+        # profile of the same name whose children are living; the infant's
+        # father went the same way. The tree rows carry no dates, so nothing
+        # above could see it. A child who is living (the tree's flag, or
+        # data/living-by-inference.json) was born within living memory, and a
+        # parent of theirs is not somebody the registers first record more than
+        # 140 years ago.
+        _hall = years(*[e.get("date") for e in hh_people[hk]["events"]])
+        if _hall and min(_hall) < lv.THIS_YEAR - 140:
+            for _r in (_t.get("relatives") or []):
+                _c = by_id.get(_r.get("id")) or {}
+                if (str(_r.get("rel", "")).strip().lower().split(" ")[-1] in ("son", "daughter", "child")
+                        and not _c.get("b") and not _c.get("d")
+                        and (_c.get("alive") or _r.get("id") in _INFERRED)):
+                    _clash.append(f"the tree gives this person a living child; the register record "
+                                  f"begins in {min(_hall)}")
+                    break
         if _clash:
             refused.append((nm + " — " + "; ".join(_clash), len(tids)))
         else:
@@ -765,7 +810,7 @@ hh_gen = {}
 for k in hh_order:
     p = hh_people[k]
     parts = [x.strip() for x in p["household"].split("&")]
-    if any(clean(x) == clean(p["name"]) for x in parts):
+    if p["role"] not in NOT_HEAD and any(clean(x) == clean(p["name"]) for x in parts):
         g = generation_of(p["name"], [x for x in parts if clean(x) != clean(p["name"])])
         if g:
             hh_gen.setdefault(g["gen"], k)
@@ -1276,7 +1321,7 @@ for r in people.values():
         if tid in spine_variant:
             r["spouseVariant"] = True
         continue
-    if r["household"]:
+    if r["household"] and r["role"] not in NOT_HEAD:
         parts = [x.strip() for x in r["household"].split("&")]
         if any(clean(x) == clean(r["name"]) for x in parts):
             g = generation_of(r["name"], [x for x in parts if clean(x) != clean(r["name"])])
@@ -1290,6 +1335,13 @@ for r in people.values():
 # with Agostino Falcone) and it is only partly in the households. So it is
 # written in as edges of its own, marked `line`, and the nine generations
 # become walkable from any one of them.
+_per_gen = collections.defaultdict(list)
+for r in people.values():
+    if r.get("gen"):
+        _per_gen[r["gen"]].append(r["slug"])
+_twice = {g: v for g, v in _per_gen.items() if len(v) != 1}
+if _twice:
+    raise SystemExit(f"a generation of the direct line is numbered on more than one record: {_twice}")
 gen_slug = {r["gen"]: r["slug"] for r in people.values() if r.get("gen")}
 for n in sorted(gen_slug):
     child = people[gen_slug[n]]
@@ -1601,6 +1653,36 @@ print(f"  register prose read: {_prose_added} edges added, "
 
 out = sorted(people.values(), key=lambda r: (r["surname"], clean(r["name"])))
 
+# ------------------------------------------- verdicts on a tree DATE
+#
+# A tree date can be shown to be impossible by a document that gives no date of
+# its own. Vittoria Cimmino is the case: the tree has her born 1877 and dead
+# 1857, mother of a son born 1807; the parish marriage act of 16 May 1796
+# (read from the image, notes/gioacchino-vittoria-marriage-1796.md) has her
+# marrying Gioacchino Falco, so she was born long before 1877. That act has no
+# age in it, so there is nothing to put in the field instead — and this archive
+# does not repair a source by guessing the digit it thinks was meant.
+#
+# So the date is RETIRED and not replaced: the field is emptied, and the value
+# and the reason are kept on the record as `retiredDates`, printed on the page,
+# beside the chart, where a correction is shown rather than swapped. A verdict
+# whose value the tree no longer carries is reported, never applied.
+_tpath = path("site/src/data/tree-date-verdicts.json")
+if os.path.exists(_tpath):
+    _by_tid = {r.get("treeId"): r for r in people.values() if r.get("treeId")}
+    _tapplied = _tmissed = 0
+    for _tv in json.load(open(_tpath, encoding="utf-8")).get("verdicts", []):
+        _rec = _by_tid.get(_tv["treeId"])
+        _f = _tv["field"]
+        if (not _rec or _rec.get(_f) != _tv["value"]
+                or (_rec.get("dateFrom") or {}).get(_f) != "tree"):
+            _tmissed += 1; continue
+        _rec.pop(_f)
+        _rec["dateFrom"].pop(_f, None)
+        _rec.setdefault("retiredDates", {})[_f] = {"value": _tv["value"], "reason": _tv["reason"]}
+        _tapplied += 1
+    print(f"  tree dates retired       : {_tapplied}" + (f", {_tmissed} no longer match the tree" if _tmissed else ""))
+
 # ---------------------------------------------------- line.json OWNS the line.
 #
 # `line.json` is this archive's own argued statement about the nine generations
@@ -1632,9 +1714,11 @@ for _g in (line if isinstance(line, list) else (line.get("generations") or [])):
         continue                      # never guess which person a generation is
     _p = _cands[0]
     for _src, _dst in (("born", "b"), ("died", "d")):
-        _v = str(_g.get(_src) or "").strip()
+        # «18 July 1802 — Arienzo, buried …» is a date with its place after a
+        # dash; «about 1747 — …» is not a date and still fills nothing.
+        _v = str(_g.get(_src) or "").split(" — ")[0].strip()
         if not _LINE_ONLY_DATE.match(_v):
-            continue                  # gen 1 carries prose, not a date
+            continue
         _cur = str(_p.get(_dst) or "").strip()
         if not _cur:
             _p[_dst] = _v
@@ -1841,36 +1925,6 @@ if os.path.exists(_vpath):
         else:
             _missed += 1
     print(f"  parent verdicts applied  : {_applied}" + (f", {_missed} no longer match an edge" if _missed else ""))
-
-# ------------------------------------------- verdicts on a tree DATE
-#
-# A tree date can be shown to be impossible by a document that gives no date of
-# its own. Vittoria Cimmino is the case: the tree has her born 1877 and dead
-# 1857, mother of a son born 1807; the parish marriage act of 16 May 1796
-# (read from the image, notes/gioacchino-vittoria-marriage-1796.md) has her
-# marrying Gioacchino Falco, so she was born long before 1877. That act has no
-# age in it, so there is nothing to put in the field instead — and this archive
-# does not repair a source by guessing the digit it thinks was meant.
-#
-# So the date is RETIRED and not replaced: the field is emptied, and the value
-# and the reason are kept on the record as `retiredDates`, printed on the page,
-# beside the chart, where a correction is shown rather than swapped. A verdict
-# whose value the tree no longer carries is reported, never applied.
-_tpath = path("site/src/data/tree-date-verdicts.json")
-if os.path.exists(_tpath):
-    _by_tid = {r.get("treeId"): r for r in people.values() if r.get("treeId")}
-    _tapplied = _tmissed = 0
-    for _tv in json.load(open(_tpath, encoding="utf-8")).get("verdicts", []):
-        _rec = _by_tid.get(_tv["treeId"])
-        _f = _tv["field"]
-        if (not _rec or _rec.get(_f) != _tv["value"]
-                or (_rec.get("dateFrom") or {}).get(_f) != "tree"):
-            _tmissed += 1; continue
-        _rec.pop(_f)
-        _rec["dateFrom"].pop(_f, None)
-        _rec.setdefault("retiredDates", {})[_f] = {"value": _tv["value"], "reason": _tv["reason"]}
-        _tapplied += 1
-    print(f"  tree dates retired       : {_tapplied}" + (f", {_tmissed} no longer match the tree" if _tmissed else ""))
 
 # The ledger is written EVERY run and deterministically — byte-identical when
 # nothing new was minted — so a stamp or an orphan check can account for it. A

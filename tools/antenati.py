@@ -19,6 +19,13 @@ Usage
     python3 tools/antenati.py strip an_ua14340 2 3 --width 1800 --out d38-02-03.jpg
     python3 tools/antenati.py zoom  an_ua14340 63 --width 3400 --band 0.30 0.20 --half L
 """
+raise SystemExit(
+    "tools/antenati.py is switched off (30 November 2026). It asks Antenati for pages while presenting itself as a "
+    "Chrome browser, because the host refuses curl's own identity, and this estate does not do that. "
+    "Read Antenati in a browser, or use the open data the Ministry publishes. The code below is kept "
+    "as the record of how earlier reads were made; do not remove this line to run it.")
+
+
 import json, os, re, sys, time, subprocess, argparse, concurrent.futures
 from io import BytesIO
 from PIL import Image

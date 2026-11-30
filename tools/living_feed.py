@@ -66,6 +66,8 @@ for _i, _names in enumerate([
 WORD = r"[A-Za-zÀ-ÿ]{3,10}"
 DMY = re.compile(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(" + WORD + r")\.?,?\s+(1[89]\d\d|20\d\d)\b")
 MDY = re.compile(r"\b(" + WORD + r")\.?\s+(\d{1,2})(?:st|nd|rd|th)?,?\s+(1[89]\d\d|20\d\d)\b")
+ISO = re.compile(r"(?<![\d-])(1[89]\d\d|20\d\d)-(\d\d)-(\d\d)(?![\d-])")
+NUM = re.compile(r"(?<![\d./-])(\d{1,2})([./-])(\d{1,2})\2(1[89]\d\d|20\d\d)(?![\d])")
 TAGS = re.compile(r"<[^>]+>")
 TOKEN = re.compile(r"[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ'’\-]*")
 CONNECT = {"di", "de", "del", "della", "dei", "degli", "d", "da", "la", "le", "van", "von", "du", "dal", "dello"}
@@ -84,6 +86,15 @@ def iso_dates(text):
         m = MONTHS.get(mon.lower())
         if m and 1 <= int(d) <= 31:
             out.add("%s-%02d-%02d" % (y, m, int(d)))
+    # numbers only: ISO, and day-month or month-day with the same separator twice. Where both orders are
+    # possible both are read, because a guard that picks one can be walked past with the other.
+    for y, m, d in ISO.findall(s):
+        if 1 <= int(m) <= 12 and 1 <= int(d) <= 31:
+            out.add("%s-%s-%s" % (y, m, d))
+    for a, _sep, b, y in NUM.findall(s):
+        for d, m in ((int(a), int(b)), (int(b), int(a))):
+            if 1 <= m <= 12 and 1 <= d <= 31:
+                out.add("%s-%02d-%02d" % (y, m, d))
     return out
 
 
@@ -251,11 +262,13 @@ def selftest(quiet=False):
         for fn, body in (("clean.html", "<p>Born 5 March 1888 to Zelda Cooper</p>"),
                          ("date_us.html", "<p>b. <b>Mar</b> 4, 1888</p>"),
                          ("date_it.html", "<p>nata il 4 marzo 1888</p>"),
+                         ("date_iso.html", "<p>born 1888-03-04</p>"),
+                         ("date_num.html", "<p>b. 04/03/1888</p>"),
                          ("name.html", "<td>QUIMBY</td> <td>Zelda</td>"),
                          ("name2.html", "<p>Mrs Zelda Quimby of Brisbane</p>")):
             open(os.path.join(t, fn), "w").write(body)
         dh, nh, _ = scan([os.path.join(t, f) for f in sorted(os.listdir(t))], key, date_macs, name_macs, t)
-    ok = (sorted(dh) == ["date_it.html", "date_us.html"]) and ("name2.html" in nh) and ("clean.html" not in dh + nh)
+    ok = (sorted(dh) == ["date_iso.html", "date_it.html", "date_num.html", "date_us.html"]) and ("name2.html" in nh) and ("clean.html" not in dh + nh)
     # a guarded name that is a run of words inside a PUBLISHED longer name is that published person, not the held-out one;
     # the same guarded name standing alone in the same file is still found
     car = carrier_names(["Henry Zelda Quimby"], key, name_macs)
@@ -268,7 +281,7 @@ def selftest(quiet=False):
     # the family-first, two-cell shape «QUIMBY / Zelda» is found as the reversed variant
     ok = ok and ("name.html" in nh)
     if not quiet:
-        print("living_feed selftest: %s (planted dates found: %d of 2, planted names found: %d of 2, clean page flagged: %s)" % (
+        print("living_feed selftest: %s (planted dates found: %d of 4, planted names found: %d of 2, clean page flagged: %s)" % (
             "ok" if ok else "FAILED", len(dh), len(nh), "clean.html" in dh + nh))
     return ok
 

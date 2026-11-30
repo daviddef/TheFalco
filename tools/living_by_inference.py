@@ -68,11 +68,14 @@ def write(by_hand):
     dec = current_file()
     hand = set(dec["byHand"]) | set(by_hand)
     ids = set(inferred) | hand
+    # David's later rulings are words, kept as they stand: a rewrite of the list must not drop them
+    raw = json.load(open(cl.DECISION, encoding="utf-8")) if os.path.exists(cl.DECISION) else {}
     out = {
         "decidedBy": "David Defranceski, in chat, 17 October 2026",
         "status": "provisional: these people are treated as living until David rules a person dead "
                   "(move that tree id to 'overridden')",
         "rule": cl.INFERENCE_RULE,
+        **({"laterRulings": raw["laterRulings"]} if raw.get("laterRulings") else {}),
         "ids": sorted(ids),
         "byHand": sorted(hand),
         "overridden": sorted(dec["overridden"]),
