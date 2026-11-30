@@ -2068,5 +2068,14 @@
   "iso": "IT",
   "atlas_id": null,
   "how": "data/era-ground.tsv town; point from data/era-towns.tsv (hand-placed, approximate (about 41.02 N 14.65 E, in the Valle Caudina east of Arienzo); the check only needs the region); country by the Atlas's geo.country_of"
+ },
+ "Montesarchio": {
+  "name": "Montesarchio",
+  "lat": 41.06,
+  "lon": 14.63,
+  "country": "Italy",
+  "iso": "IT",
+  "atlas_id": null,
+  "how": "data/era-ground.tsv town; point from data/era-towns.tsv (hand); country by the Atlas's geo.country_of"
  }
 }

@@ -49,7 +49,7 @@ const { name, rows } = Astro.props;
 const surname = (rows.find((r) => r.surname && r.surname !== "?") || {}).surname || "";
 const wu = writtenUp(surname);
 /* Who the archive has identified under this name: the rule is the person page's too (lib/namesets.js), so this card and a person's
-   "Others of the same name" cannot disagree. «Pasquale Falco detto Zimbardo» is a Pasquale Falco who was called Zimbardo. */
+   "Others of the same name" cannot disagree. A name written with «detto» and a nickname counts as the name before «detto». */
 const identified = bearersOfWritten(name);
 
 const KIND = { swept: "read off a register", index: "a name index", tree: "the family tree",
