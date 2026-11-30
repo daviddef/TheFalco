@@ -104,7 +104,7 @@ for r in load("register.json"):
     if r.get("surname") and r["surname"] not in ("?", "—"): a["sur"] = r["surname"]
     if r.get("source"): a["src"].add(r["source"])
 for n, a in agg.items():
-    out.append({"t": n, "u": "/names/" + slugify(n), "k": "name",
+    out.append({"t": n, "u": "/who/" + slugify(n), "k": "name",
                 "d": f"{a['n']} record{'s' if a['n'] != 1 else ''} · {a['sur']} · "
                      + " · ".join(sorted(a["src"])[:2])})
 

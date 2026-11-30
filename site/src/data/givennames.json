@@ -1,11 +1,11 @@
 {
  "note": "Counts only: how many people of this archive's own person records (not living, not the register rows) carry each forename. Written by tools/given_names.py; the forms themselves are the Record Atlas's, never kept here.",
- "people": 1174,
+ "people": 1176,
  "observed": {
   "Maria": 128,
   "Antonio": 53,
   "Giuseppe": 48,
-  "Pasquale": 46,
+  "Pasquale": 47,
   "Raffaele": 43,
   "Angela": 41,
   "Francesco": 37,
@@ -15,7 +15,7 @@
   "Rosa": 28,
   "Domenico": 26,
   "Giovanna": 25,
-  "Clemente": 23,
+  "Clemente": 24,
   "Carmine": 22,
   "Giovanni": 20,
   "Matteo": 20,
