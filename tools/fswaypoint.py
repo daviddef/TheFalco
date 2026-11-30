@@ -21,7 +21,7 @@ browser** — and returns up to 1000 image arks a page with `links.next` for the
 rest. This is a different door from the tile host and from www.familysearch.org,
 and it is not behind the security service that answers those with 403.
 
-The arks it returns are DeepZoom arks: feed them to tools/fsgrab.py to read.
+The arks it returns are DeepZoom arks: read them with the shared familysearch-volume-sweep skill.
 
     python3 tools/fswaypoint.py MC55-FNT:349501401,954415201 --cc 2043630
     python3 tools/fswaypoint.py <WP> --cc <ID> --tsv data/some-index.tsv
