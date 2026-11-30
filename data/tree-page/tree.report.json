@@ -164,17 +164,17 @@
   "no_name_not_drawn": 1,
   "offered_to_the_converter": 1170,
   "sex_from": {
-   "none": 796,
-   "role": 318,
+   "none": 797,
+   "role": 317,
    "event": 56
   },
   "sex_counts_offered": {
-   "u": 796,
+   "u": 797,
    "m": 189,
-   "f": 185
+   "f": 184
   },
   "child_links_with_one_parent_only_because_the_pair_came_out_one_sex": 0,
-  "place_strings_from_era_ground": 0,
+  "place_strings_from_era_ground": 1,
   "place_strings_from_additions": 0,
   "people_with_corrections_count": 4,
   "people_named_in_corrections_but_not_drawn": [],

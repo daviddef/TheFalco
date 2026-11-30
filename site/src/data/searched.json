@@ -7018,5 +7018,50 @@
    "Arricale",
    "Falco"
   ]
+ },
+ {
+  "searchedOn": "2026-11-30",
+  "provider": "familysearch",
+  "film": "collection 2043630 — Arienzo, civil registration (Tribunale) 1866–1910",
+  "waypoint": "MC55-VNL",
+  "book": "Civil registers 1866-1910 (births, deaths, marriages)",
+  "bookPlace": "Arienzo civil registry",
+  "url": "https://www.familysearch.org/search/collection/2043630",
+  "pages": "68, 88, 96, 98, 132, 190, 193, 221, 254, 257, 259, 276, 287, 308, 313, 328, 345, 365, 370, 381, 422, 430, 432, 436, 463, 487, 495, 497, 501, 565, 580, 591, 657, 659, 664, 680, 690, 693, 828, 847, 851, 951, 959-960, 966, 1079, 1572, 1847, 1988, 2478",
+  "walked": false,
+  "when": "1877–1897 (acts on 50 images of MC55-VNL that household entries cite)",
+  "src": "A second reading of the Falco household entries against saved copies of 50 images of MC55-VNL: the acts those entries cite were looked at again, not the whole volume.",
+  "what": "**The household entries on 50 images of MC55-VNL that had never been opened by the archive itself, checked act by act**",
+  "got": "Most entries agree with the leaf. What changed is logged on the corrections page, in ten entries dated 30 November 2026. One of them changes a name: a child entered as «Pasquale Falco detto Zimbardo» is Pasquale Zimbardo, the clerk having corrected himself in the act. Entries in other volumes still marked as never re-opened were not part of this check.",
+  "outcome": "yield",
+  "ev": [
+   [
+    "/people/pasquale-zimbardo-of-michele-falco-maria-giovanna-ambro/",
+    "Pasquale Zimbardo",
+    "dico Zimbardo"
+   ],
+   [
+    "/people/giuseppa-falco-of-pasquale-falco-maria-amalia-guida/",
+    "Giuseppa Falco",
+    "morto fino dal"
+   ]
+  ],
+  "for": [
+   [
+    "/people/pasquale-zimbardo-of-michele-falco-maria-giovanna-ambro/",
+    "Pasquale Zimbardo"
+   ],
+   [
+    "/people/giuseppa-falco-of-pasquale-falco-maria-amalia-guida/",
+    "Giuseppa Falco"
+   ]
+  ],
+  "tags": [
+   "FamilySearch",
+   "Arienzo",
+   "Civil registration",
+   "Falco",
+   "verification"
+  ]
  }
 ]
