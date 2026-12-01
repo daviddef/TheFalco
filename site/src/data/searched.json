@@ -7063,5 +7063,84 @@
    "Falco",
    "verification"
   ]
+ },
+ {
+  "searchedOn": "2026-12-01",
+  "provider": "familysearch",
+  "film": "collection 2043630 — Arienzo, civil registration (Tribunale) 1866–1910",
+  "waypoint": "MC55-FNT",
+  "book": "Civil registers 1866-1910 (births, deaths, marriages)",
+  "bookPlace": "Arienzo civil registry",
+  "url": "https://www.familysearch.org/search/collection/2043630",
+  "pages": "107, 190, 218, 231, 258, 326, 371, 380, 400-401, 411, 440, 476, 487, 519, 534, 549, 551, 554, 559, 561, 605, 685, 710, 723, 726, 729, 760, 763, 788, 829, 834, 852, 889, 898, 916, 918, 923, 931, 936, 964, 983, 1014, 1095, 1132, 1135-1136, 1140, 1166, 1176",
+  "walked": false,
+  "when": "1866–1877 (acts on 50 images of MC55-FNT that household entries cite)",
+  "src": "A second reading of the Falco household entries against saved copies of 50 images of MC55-FNT: the acts those entries cite were looked at again, not the whole volume.",
+  "what": "**The household entries on 50 images of MC55-FNT that had never been opened by the archive itself, checked act by act**",
+  "got": "Of 55 entries, 26 agree with the leaf, 26 needed a change and 3 have one point that stays unsettled (a mother's run-together forenames, a place name in a margin note, and whether a clerk wrote Domenico or Domenica for a wife). The changes are logged on the corrections page, in entries dated 1 December 2026: spellings and doubtful names, hours turned into clock times, parents called living or late where the act does not say so, two act numbers and three ages. One entry of volume MC55-RM9 (image 151) was checked the same day and agrees. Five entries from the Antenati marriage dossiers of 1846, 1847 and 1851 were not re-read, no copy of those pages being held, and are still marked as never re-opened.",
+  "outcome": "yield",
+  "tags": [
+   "FamilySearch",
+   "Arienzo",
+   "Civil registration",
+   "Falco",
+   "verification"
+  ],
+  "ev": [
+   [
+    "/people/maria-carmina-librera/",
+    "Maria Carmina Librera",
+    "act 102, foot of the right page"
+   ],
+   [
+    "/people/giovanni-rivetti/",
+    "Giovanni Rivetti",
+    "act 36 of 16 May 1872"
+   ],
+   [
+    "/people/giovanna-pellone-of-luigi-falco-carolina-cimmino/",
+    "Giovanna Pellone",
+    "in act 17 the bride"
+   ]
+  ],
+  "for": [
+   [
+    "/people/maria-carmina-librera/",
+    "Maria Carmina Librera"
+   ],
+   [
+    "/people/giovanni-rivetti/",
+    "Giovanni Rivetti"
+   ],
+   [
+    "/people/giovanna-pellone-of-luigi-falco-carolina-cimmino/",
+    "Giovanna Pellone"
+   ]
+  ]
+ },
+ {
+  "searchedOn": "2026-12-01",
+  "provider": "familysearch",
+  "film": "collection 2043630 — Arienzo, civil registration (Tribunale) 1866–1910",
+  "waypoint": "MC55-RM9",
+  "book": "Civil registers 1866-1910 (births, deaths, marriages)",
+  "bookPlace": "Arienzo civil registry",
+  "url": "https://www.familysearch.org/search/collection/2043630",
+  "pages": "151",
+  "walked": false,
+  "when": "1902 (one image of MC55-RM9 that a household entry cites)",
+  "src": "A second reading of one Falco household entry against a saved copy of image 151 of MC55-RM9: the act it cites was looked at again, not the whole volume.",
+  "what": "**The one household entry on MC55-RM9 that had never been opened by the archive itself** — it agrees, so no page changes",
+  "got": "Matrimoni 1902 act 12, the marriage of Angela Rosa Falco and Francesco Esposito, agrees with the entry.",
+  "outcome": "yield",
+  "tags": [
+   "FamilySearch",
+   "Arienzo",
+   "Civil registration",
+   "Falco",
+   "verification"
+  ],
+  "logOnly": true,
+  "nobody": true
  }
 ]

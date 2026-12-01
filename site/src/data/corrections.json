@@ -4716,5 +4716,101 @@
   "now": "The act writes «Marzia Falco», as does the death act of Salvatore's sister Alessandra in 1892 (act 92), already quoted in the household. The birth acts of 1819, 1822 and 1825 and the mother's own death act of 1826 call her Maria. The link to the household rests on the father's name, her surname and the child's age.",
   "how": "Read from the saved copy of the leaf, 30 November 2026, and compared at one magnification with «Maria» in the same clerk's act 21 on the facing page. (MC55-VNL image 951.)",
   "why": "Two readings took the word for the expected name."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "corrected",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "THE CHILD OF DECEMBER 1867 AND HER FATHER ARE WRITTEN «LIBRERA»",
+  "was": "The birth and death entries of Maria Carmina Librera (Nascite 1867 act 124; Morti 1868 act 102) quoted the surname as «Libera» and «Libvera», and called «Libera» the clerk's own spelling.",
+  "now": "Both acts read **«Librera»**, the spelling of the house.",
+  "why": "The entries came from two delegated readings that the archive had never checked against the leaf itself.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "corrected",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "THE MOTHER ON A DEATH ACT OF 1872 IS ANGELA FALCO, AND SHE TOO WAS DEAD",
+  "was": "The entry for the death of Giovanni Rivetti (Morti 1872 act 36) made him son of the late Crescenzo and of «Angelo Falco» (sic).",
+  "now": "The act reads **Angela Falco**, and names both parents as late.",
+  "why": "The entries came from two delegated readings that the archive had never checked against the leaf itself.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "minor",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "SURNAMES, FORENAMES AND A PLACE THE TWO READERS HAD LEFT IN DOUBT",
+  "was": "Several entries carried question marks or variant forms: a husband in a 1887 margin note as «d'Alora?/de Flora?» son of a man «di Capua?» (Nascite 1866 act 105); «Sa?duto» and «Saduetto» (1868 act 81; 1869 act 43); «Rosa? Zimbardo» (1869 act 62); «Maria Amelia?» Guida (1874 act 51); «Angela Pellone?» (1875 act 105); a bride's mother as «Marta?/Alberta?» Crisci, her forename missing altogether from the other entry for the same marriage (Matrimoni 1875 act 17); «Pucianiello?» (1875 act 48, margin).",
+  "now": "From the leaves: **Giuseppe de Flora**, son of Vito Ercole **of Caserta**; **Sadutto**; **Rosa Zimbardo**; **Maria Amalia Guida**; **Angela Pellone**; **Marta Crisci**; the margin of 1875 act 48 reads **Puccianiello** and **Malatesta Gaetana**, the place still not settled beyond doubt.",
+  "why": "The entries came from two delegated readings that the archive had never checked against the leaf itself.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "corrected",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "HOURS THE ACTS COUNT THEIR OWN WAY HAD BEEN TURNED INTO CLOCK TIMES",
+  "was": "Nine entries gave times such as «noon», «4 pm», «eight in the evening», «eight o'clock», «3 p.m.», «6 am», «2 p.m.», «10 am» and «half past five» for acts of 1867-1874 (births of December 1867 and September 1874; deaths of August 1867, December 1868, July 1872, February 1873, July and August 1874; a marriage of November 1873).",
+  "now": "Each entry now gives the **hour as the act writes it** (hour twelve, sixteen, twenty and so on), with «d'Italia» where the act says so. One address that an entry credited to the first reader alone **is written in the act**.",
+  "why": "These registers count hours without morning or afternoon, several of them «d'Italia», from sunset. A clock time written into an entry says more than the act does. The printed forms from 1875 that say «antimeridiane» or «pomeridiane» are clock times and stand.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "corrected",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "WHO IS LIVING AND WHO IS LATE, AS EACH ACT HAS IT",
+  "was": "Entries called parents «living» where the act gives them as living with or domiciled with their child (Matrimoni 1869 act 23, 1870 act 34 and 1872 act 35); named the late Luca, father of Elisabetta Sadutto, as dead (Morti 1869 act 43); and marked only the father as late where the act marks both parents (Morti 1872 act 36, 1873 act 32, 1874 acts 33 and 44).",
+  "now": "Each entry follows the act: **Luca, contadino, was not written as dead**; where both parents are late both are now said to be; where the act gives no «living» the entry gives none. In Morti 1875 act 42 the mother, Teresa Vaccina, is not written as dead. In the same act the wife's forename ends in a letter that could be read «Domenico» or «Domenica»; that point is left open.",
+  "why": "A «late» or a «living» that is not in the act dates a death or a life that nothing shows.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "corrected",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "THE GROOM OF 28 NOVEMBER 1873 SIGNS «FERRARA», AND THE MARGIN READS «FERRA»",
+  "was": "The marriage entries (Matrimoni 1873 act 22) gave the margin name box as «Giovanni Ferro» and put the groom «of San Felice a Cancello».",
+  "now": "The name box reads **«Ferra»** and he signs **«Giovanni Ferrara»**; he was **born** at San Felice a Cancello. The household keeps its name.",
+  "why": "The entries came from two delegated readings that the archive had never checked against the leaf itself.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "minor",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "TWO ACT NUMBERS",
+  "was": "A marriage note in the margin of Nascite 1869 act 60 was given as act number 16; the source line for the death of Teresa Crisci (1871) gave act 97 and the wrong reader's reference.",
+  "now": "The margin note reads **number 26**; Teresa Crisci's death is **act 95**.",
+  "why": "The entries came from two delegated readings that the archive had never checked against the leaf itself.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
+ },
+ {
+  "when": "2026-12-01",
+  "sev": "minor",
+  "where": "/households",
+  "plate": "",
+  "by": "re-reading the Falco entries of Arienzo 1866-1877 against saved copies of the leaves, 1 December 2026",
+  "what": "THREE AGES",
+  "was": "A second declarant of July 1876 was given as 71 (Morti 1876 act 53) and one of November 1876 as thirty-eight (act 86); a man who died in 1873 was «aged about 61».",
+  "now": "The acts write **sixty-one**, **thirty-seven**, and **61 completed**. An age in an act is what was declared and fixes no birth year.",
+  "why": "Two of the figures came from the archive's own notes of 13 November 2026, one from the delegated readings.",
+  "how": "`data/households.tsv` and `site/src/data/households.json` (the evidence of the rows named). Read from saved copies of the leaves of volume MC55-FNT."
  }
 ]
