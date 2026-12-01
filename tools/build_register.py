@@ -204,6 +204,33 @@ FS = "https://www.familysearch.org/ark:/61903/"
 IMAGE_ARK = re.compile(r"(?<![A-Z0-9-])3Q[A-Z0-9]{2}(?:-[A-Z0-9]+){2,}(?![A-Z0-9-])")
 # A record ark, only where the cell OPENS with it: a volume code inside a citation (MC55-FNT) has the same shape.
 RECORD_ARK = re.compile(r"(?:(?:birth|death|marriage) )?(?:1:1:)?(?!MC)([A-Z0-9]{4}-[A-Z0-9]{3,4})(?![A-Z0-9-])")
+# A citation that names its volume and leaf but carries no ark: "MC55-FNT leaf 1132". The leaf is the viewer's image
+# number, which is the position in the volume's ark list (1-based): the same rule the shared leaf cache files by, and
+# one that matched every one of 101 cited ark/leaf pairs. Only the FIRST «volume leaf N» is taken: a second leaf in the
+# same cell is the other exposure of the opening.
+VOL_LEAF = re.compile(r"\b(MC[0-9A-Z]{2}-[0-9A-Z]{3})\s+(?:leaf|image)\s+(\d+)\b")
+_SCANS = os.path.join(ROOT, "..", "_scans")
+_LEAF_CACHE = os.path.join(ROOT, "data", "leaf-arks.json")
+try:
+    _LEAF_HELD = json.load(open(_LEAF_CACHE, encoding="utf-8"))
+except FileNotFoundError:
+    _LEAF_HELD = {}
+_LEAF_USED = {}
+_VOL_ARKS = {}
+def leaf_ark(vol, n):
+    """The image ark of leaf n of a volume, from the ark list the shared leaf cache holds, else from the committed copy
+    of the leaves this register cites (data/leaf-arks.json, so a clean clone gives the same links)."""
+    if vol not in _VOL_ARKS:
+        p = os.path.join(_SCANS, vol, "arks.json")
+        _VOL_ARKS[vol] = json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+    lst = _VOL_ARKS[vol]
+    if lst is not None:
+        a = lst[n - 1] if 1 <= n <= len(lst) else ""
+    else:
+        a = _LEAF_HELD.get(vol, {}).get(str(n), "")
+    if a: _LEAF_USED.setdefault(vol, {})[str(n)] = a
+    return a
+
 def fs(cell):
     """The FamilySearch link for a source cell, or "" if the cell names no ark. A cell is often a whole citation, with
     its volume, leaf and reading notes: only the ark in it goes into the address. An ark written directly as an «earlier
@@ -212,7 +239,12 @@ def fs(cell):
     m = RECORD_ARK.match(cell)
     if m: return FS + "1:1:" + m.group(1)
     m = IMAGE_ARK.search(cell)
-    return FS + "3:1:" + m.group(0) if m else ""
+    if m: return FS + "3:1:" + m.group(0)
+    m = VOL_LEAF.search(cell)
+    if m:
+        a = leaf_ark(m.group(1), int(m.group(2)))
+        if a: return FS + "3:1:" + a
+    return ""
 
 def rd(p):
     with open(p, newline="") as f:
@@ -554,6 +586,13 @@ _BAD = [r["link"] for r in out if "familysearch.org" in r["link"]
         and not re.fullmatch(re.escape(FS) + r"(?:1:1|3:1):[A-Z0-9]{4}(?:-[A-Z0-9]{1,4}){1,3}", r["link"])]
 if _BAD:
     raise SystemExit(f"build_register: {len(_BAD)} malformed FamilySearch link(s), e.g. {_BAD[:3]}")
+
+# Keep the leaves this register cites, so a clone without the shared leaf cache builds the same links. Ark lists are
+# addresses, not images.
+if _LEAF_USED:
+    json.dump({v: dict(sorted(d.items(), key=lambda kv: int(kv[0]))) for v, d in sorted(_LEAF_USED.items())},
+              open(_LEAF_CACHE, "w", encoding="utf-8"), indent=0, ensure_ascii=False)
+    open(_LEAF_CACHE, "a").write("\n")
 
 out.sort(key=lambda r: (r["surname"], r["name"].lower(), r["sort"]))
 with open("data/people-register.tsv", "w", newline="") as f:
