@@ -171,5 +171,12 @@ const RULE = [
   .tl .run{position:absolute;top:.25rem;height:1rem;background:var(--accent);border-radius:1px}
   .tl figcaption{margin-top:.6rem}
   @media(max-width:640px){.tl .seg span{display:none}}
+  /* A long label at the left end is wider than the band on a phone, even when it
+     starts at its point. It wraps there, on a row below the other two.
+     88cqw: an .el point sits at most 12% along the band. */
+  @media(max-width:640px){
+    .tl .band.gens{height:5rem;container-type:inline-size}
+    .tl .gen.el .gtxt{top:2.75rem;width:max-content;max-width:88cqw;white-space:normal}
+  }
 </style>
 </Base>
