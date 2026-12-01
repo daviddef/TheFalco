@@ -31,12 +31,21 @@ refuses (a country only, a ship, a string that carries another person's birth) s
 with its reason.
 A person whose own birth place does not resolve is drawn at a relative's birth place and marked `bpe`, which the page says in their panel.
 
+A PLACE OF DEATH AND AN EXACT YEAR ARE STATED ONLY WHERE THE RECORD HAS THEM (family-tree-page 1.7.4 and 1.7.5). A place of death is the family tree's own
+(people.json `dp`), or the place of the person's own death event where the words the archive quotes from that record say where they died (`says_where_they_died`:
+«è morto nella sua propria casa», «nella casa posta in via ..., è morta», «died at via ...»). A burial, the street a person lived in, an index row, a row whose
+attribution is only PROBABLE and an act whose quoted words give no place are not places of death: those people are marked `dpu`, never given their birth place.
+A christening or burial date is written to the converter as ABT (the viewer says «c.»), as are the few christening years the archive files as births
+(NOT_A_BIRTH_DATE). `dya` is an approximate year of death; `dye` means no year of death is recorded, which includes a limit such as «before 1825».
+
 PARENT LINKS are the archive's `parents`, less a retracted one (`superseded`) and a duplicate it keeps apart on purpose (`sameAs`). A link read in a
 register is drawn solid, one that only the (unverified) family tree gives is drawn dashed (`fg`/`mg` 0).
 """
 import argparse, collections, datetime, hashlib, io, json, os, re, subprocess, sys, unicodedata
 
 sys.dont_write_bytecode = True      # the Atlas is read only: importing its scripts must not leave a __pycache__ there
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "tree-page"))
+from gedcom_to_tree import exact_date      # the converter's own test of a plain calendar date, so drawn and undrawn rows are marked alike
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "site", "src", "data")
@@ -83,10 +92,77 @@ BOUND = re.compile(r"^\s*(before|dead by|died before|by|after)\b", re.I)    # a 
 # ---------------------------------------------------------------- the archive's own people
 OWN_BIRTH = re.compile(r"^(birth|baptism)\b(?!\s+of\b)", re.I)
 OWN_DEATH = re.compile(r"^(death|burial)\b(?!\s+(of|window)\b)", re.I)
+def own_events(p, rx): return [e for e in p.get("events") or [] if rx.match(e.get("event") or "") and (e.get("date") or e.get("place"))]
 def own_event(p, rx):
-    for e in p.get("events") or []:
-        if rx.match(e.get("event") or "") and (e.get("date") or e.get("place")): return e
-    return None
+    return next(iter(own_events(p, rx)), None)
+def kind_of(e): return str(e.get("event") or "").split()[0].lower()      # birth | baptism | death | burial
+def first_of(p, rx, kind):
+    """The person's own event of the kind asked for (a birth, a death), and only failing that the other one (a baptism, a burial)."""
+    es = own_events(p, rx)
+    return next((e for e in es if kind_of(e) == kind), es[0] if es else None)
+
+# ---------------------------------------------------------------- is the date the day of the birth or death itself?
+MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+def date_key(s):
+    """(year, month, day) as far as a date string says, in either of this archive's shapes."""
+    s = str(s or "").lower()
+    m = re.search(r"(?<![a-z])(%s)[a-z]*" % "|".join(MONTHS), s); d = re.search(r"(?<!\d)(\d{1,2})(?!\d)", s)
+    return (year_of(s), MONTHS.index(m.group(1)) + 1 if m else None, int(d.group(1)) if d else None)
+def only_from(p, rx, field, main, other):
+    """True where the date the page prints for this person is that of a baptism (for a birth) or a burial (for a death) and of no birth or death event."""
+    if not p.get(field):
+        e = first_of(p, rx, main); return bool(e and e.get("date") and kind_of(e) == other)
+    kinds = {kind_of(e) for e in own_events(p, rx) if date_key(e.get("date")) == date_key(p[field])}
+    return other in kinds and main not in kinds
+# Dates filed as a birth that are not one, which no `baptism` row on the same record says. Each is tied to the date it was decided for: if the date changes, the
+# row stops applying and the build stops, so it is looked at again.
+NOT_A_BIRTH_DATE = {
+    "pasquale-falco-of-pasquale-falco-chiara-rivetti": ("24 Jul 1767", "line.json: the day he was baptised"),
+    "vincenzo-falco-of-vincenzo-falco-andreana-crisci": ("1 Feb 1792", "line.json: the day he was baptised"),
+    "vincenzo-falco-of-pasquale-falco-chiara-rivetti": ("1793", "filed on the naming of him in his own marriage, which quotes no birth"),
+    "maria-rosa-carfora": ("4 Nov 1831", "the quoted words give the day the baptism was given"),
+    "pietro-carfora-of-raffaele-carfora-francesca-cioffi": ("12 Sep 1831", "the quoted words give the day the baptism was given"),
+}
+def birth_is_approximate(p):
+    hand = NOT_A_BIRTH_DATE.get(p["slug"])
+    if hand:
+        if p.get("b") != hand[0]: sys.exit("NOT_A_BIRTH_DATE: %s was decided for %r and people.json now says %r: look at it again" % (p["slug"], hand[0], p.get("b")))
+        return True
+    return only_from(p, OWN_BIRTH, "b", "birth", "baptism")
+def death_is_from_a_burial(p): return only_from(p, OWN_DEATH, "d", "death", "burial")
+
+# ---------------------------------------------------------------- where did they die?
+def plain(s):
+    """The evidence as bare words: no markdown, no reader's note in brackets, the town hall («Casa Comunale») taken out, and no full stop in a time, an initial
+    or «no.» to end a sentence early."""
+    s = re.sub(r"\([^()]*\)", " ", re.sub(r"[*«»_\[\]…]", " ", str(s or "")))
+    s = re.sub(r"\b([A-Z])\.(?= )", r"\1", s)
+    s = re.sub(r"(?i)\bcasa\s+comunale", " townhall ", s); s = re.sub(r"(?i)\bdonna\s+di\s+casa\b", " housewife ", s)      # neither is where anyone died
+    s = re.sub(r"(?<=\d)\.(?=\d)", ":", s); s = re.sub(r"(?i)\b([ap])\.\s?m\.", r"\1m", s); s = re.sub(r"(?i)\bno\.", " numero ", s)
+    return re.sub(r"\s+", " ", s)
+_DIED = r"\b(?:died|dead)\b"
+SAYS_WHERE = [re.compile(r, re.I) for r in (
+    r"\bmort[oa]\b[^.;]{0,40}?\b(?:nella|nel|in)\b[^.;]{0,30}?(?:casa|abitazione|ospedale|masseria|monastero|conservatorio)\b",
+    r"\bè mort[oa]\b[^.;]{0,220}?\bnella casa\b",
+    r"\bcasa\b[^.;]{0,140}?(?:(?:\bè|\be'|,) mort[oa]\b|\bdied\b)",
+    r"\b(?:numero|number) [\w']+ ?,? (?:è )?(?:mort[oa]|died)\b",
+    r"\b(?:at|in) (?:via|corso|villaggio|contrada)\b[^.;]{0,110}?(?:\bè mort[oa]\b|\bdied\b)",
+    _DIED + r"[^.;]{0,110}?\b(?:at|in) (?:(?:his|her|their|the|a|an) [^.;,]{0,30}?(?:house|home|hospital|ospedale)\b|(?:the )?ospedale\b|(?:via|corso|villaggio|contrada|strada)\b)",
+    _DIED + r" (?:in|at|nel) [^.;]{0,25}?(?:house|ospedale|conservatorio)\b",
+    r"\bin the house\b[^.;]{0,140}?\bdied\b",
+    r"\bhouse (?:in|at|on) [^.;]{0,120}?(?:\bdied\b|\bè mort[oa]\b)",
+    r"\bobiit\b[^.;]{0,80}?\bin domo\b|\bin domo\b[^.;]{0,80}?\bobiit\b",
+)]
+def says_where_they_died(e):
+    """Only for a death event (never a burial). False unless the quoted words say where the death happened, so a record nobody has quoted draws no place."""
+    t = plain(e.get("evidence"))
+    if kind_of(e) != "death" or re.match(r"\W*PROBABLE\b", t): return False
+    return any(r.search(t) for r in SAYS_WHERE)
+def death_place(p):
+    """-> (place as written, "tree" | "record"), or (None, None). Never a burial place, a residence or the birth place."""
+    if p.get("dp"): return p["dp"], "tree"
+    e = next((e for e in own_events(p, OWN_DEATH) if e.get("place") and says_where_they_died(e)), None)
+    return (e["place"], "record") if e else (None, None)
 
 ROLE_SEX = {"father": "m", "grandfather": "m", "great-grandfather": "m", "great-grandfather of the children": "m", "son": "m", "husband": "m", "groom": "m",
             "father of the bride": "m", "father of the groom": "m", "mother": "f", "grandmother": "f", "great-grandmother": "f", "daughter": "f", "wife": "f",
@@ -184,18 +260,19 @@ def gedcom(people, path, sexes, rep):
     for p in people:
         g, s = split_name(p)
         out += ["0 @%s@ INDI" % p["slug"], "1 NAME %s /%s/" % (g.replace("/", " "), s.replace("/", " ")), "1 SEX %s" % sexes[p["slug"]][0].upper()]
-        b = p.get("b") or (own_event(p, OWN_BIRTH) or {}).get("date")
-        bpl = p.get("bp") or (own_event(p, OWN_BIRTH) or {}).get("place")
-        d = p.get("d") or (own_event(p, OWN_DEATH) or {}).get("date")
-        dpl = p.get("dp") or (own_event(p, OWN_DEATH) or {}).get("place")
+        b = p.get("b") or (first_of(p, OWN_BIRTH, "birth") or {}).get("date")
+        bpl = p.get("bp") or (first_of(p, OWN_BIRTH, "birth") or {}).get("place")
+        d = p.get("d") or (first_of(p, OWN_DEATH, "death") or {}).get("date")
+        dpl = death_place(p)[0]
         if b or bpl:
             out.append("1 BIRT")
-            if b and not BOUND.match(b) and year_of(b): out.append("2 DATE %s" % b)
+            if b and not BOUND.match(b) and year_of(b): out.append("2 DATE %s%s" % ("ABT " if birth_is_approximate(p) else "", b))
             if bpl: out.append("2 PLAC %s" % bpl)
-        if d or dpl or own_event(p, OWN_DEATH):
+        # the DEAT line itself says only that the person has died, so it is written whether or not a place of death is
+        if d or p.get("dp") or own_event(p, OWN_DEATH):
             out.append("1 DEAT")
             if d and BOUND.match(d) and year_of(d): bounds[p["slug"]] = year_of(d)
-            elif d and year_of(d): out.append("2 DATE %s" % d)
+            elif d and year_of(d): out.append("2 DATE %s%s" % ("ABT " if death_is_from_a_burial(p) else "", d))
             if dpl: out.append("2 PLAC %s" % dpl)
         if p["slug"] in fam_of_child: out.append("1 FAMC %s" % fam_of_child[p["slug"]])
         for fx in fam_of_spouse.get(p["slug"], []): out.append("1 FAMS %s" % fx)
@@ -302,23 +379,23 @@ def build(a, rep):
         p["line"] = idx.get(g[:2], 7)
         if g[2]: p["sk"] = g[0]          # the catalogue's family id, for the Surnames view; a name the catalogue lacks is grouped by its own folded spelling there
         p["page"] = "/people/%s/" % p["id"]
-        own_bp = src.get("bp") or (own_event(src, OWN_BIRTH) or {}).get("place")
+        own_bp = src.get("bp") or (first_of(src, OWN_BIRTH, "birth") or {}).get("place")
         if not ok(own_bp): p["bpe"] = 1; bpe += 1
         fv = link_via.get(p["id"])
         if fv:
             if p.get("father") and fv[0] is not None: p["fg"] = 0 if fv[0] else 2
             if p.get("mother") and fv[1] is not None: p["mg"] = 0 if fv[1] else 2
-        if p["id"] in bounds:     # «dead by 1878» / «before 1825» is a limit, not the year of death
+        if p["id"] in bounds:     # «dead by 1878» / «before 1825» is a limit, not the year of death: no year of death is recorded (dye)
             lim = bounds[p["id"]]
             if p.get("dy") is None or p["dy"] > lim: p["dy"] = lim
-            p["dye"] = True
+            p["dye"] = True; p.pop("dya", None)
         # FULL DATES (bd, dd): people.json's own `b` / `d` string, byte for byte as the person page prints it ("22 Feb 1882", "Mar 19 1950", "June 7 1878"), only where
         # a day is known and nothing approximates it. A year, a month and year, "Circa 1850", "before 5 Mar 1840" or "dead by ..." gets NO field (by / dy and bye / dye
         # carry those). Dead people only: this loop sees only the people who_is_drawable() let through (never living, never living-by-inference); the `living` test is a
         # second belt, and the check after the loop refuses to write if any person carries bd / dd while people.json flags them living.
         if not src.get("living"):
-            if FULLDATE.match(str(src.get("b") or "")): p["bd"] = src["b"]
-            if FULLDATE.match(str(src.get("d") or "")): p["dd"] = src["d"]
+            if FULLDATE.match(str(src.get("b") or "")) and not birth_is_approximate(src): p["bd"] = src["b"]
+            if FULLDATE.match(str(src.get("d") or "")) and not death_is_from_a_burial(src): p["dd"] = src["d"]
     # CORRECTIONS COUNT (cx): how many rows of site/src/data/corrections.json name this person in their explicit `who` list (person slugs). A count only, never what a
     # correction says; omitted when 0; never for a living person (a `who` that names one stops the build) and only for people drawn here. The person page prints the same
     # count from the same field, so the two agree.
@@ -339,6 +416,10 @@ def build(a, rep):
     t["lines"] = [{"sur": g[1], "host": HOST} for g in top] + [{"sur": "Other", "host": HOST}]
     t["meta"].update({"rowLabel": "Surname family", "lineLabel": "Surname family"})
     drop_conflicts(t, tree)
+    came = {p["id"]: death_place(by[p["id"]]) for p in t["people"]}
+    rep["death_places_drawn_from"] = dict(collections.Counter(came[p["id"]][1] for p in t["people"] if p.get("dp")))
+    # an event row names a place, and the page does not give it as the place of death: a burial, or quoted words that do not say where they died
+    rep["event_place_not_taken_as_place_of_death"] = sorted(i for i, v in came.items() if not v[0] and any(str(e.get("place") or "").strip("— ") for e in own_events(by[i], OWN_DEATH)))
     t["undrawn"] = undrawn_people(allp, t, sexes_all=sex_table(allp), rep=rep)
     io.open(tree, "w", encoding="utf-8").write(json.dumps(t, ensure_ascii=False, separators=(",", ":")))
     rep["colour_families"] = [g[1] for g in top]
@@ -386,11 +467,18 @@ def undrawn_people(allp, t, sexes_all, rep):
         e = {"id": s, "name": "Unknown" if placeholder else base, "why": why, "sex": sexes_all[s][0]}
         if not placeholder:
             g, sur = split_name(p); e["given"] = g; e["sur"] = sur
-        e.update({"by": by_, "dy": dy_, "bye": bool(by_ is not None and not FULLDATE.match(b) and not re.fullmatch(r"\d{4}", b.strip())),
-                  "dye": bool(dy_ is not None and not FULLDATE.match(d) and not re.fullmatch(r"\d{4}", d.strip())),
+        bya = by_ is not None and (birth_is_approximate(p) or not exact_date(b))
+        burial = bool(d) and death_is_from_a_burial(p)
+        limit = bool(BOUND.match(d))
+        dye = dy_ is not None and limit                                    # a limit: no year of death is recorded
+        dya = dy_ is not None and not limit and (burial or not exact_date(d))
+        # born after 1920: a row that said «year of death not recorded» goes on saying it
+        if by_ is not None and by_ > 1920 and dy_ is not None and not FULLDATE.match(d) and not re.fullmatch(r"\d{4}", d.strip()): dye = True
+        e.update({"by": by_, "dy": dy_, "bye": bool(bya), "dye": bool(dye),
                   "father": f, "mother": m, "spouse": sp, "kids": kids, "role": p.get("role") or None, "page": "/people/%s/" % s})
-        if FULLDATE.match(b): e["bd"] = b
-        if FULLDATE.match(d): e["dd"] = d
+        if dya: e["dya"] = True
+        if by_ is not None and FULLDATE.match(b) and not birth_is_approximate(p): e["bd"] = b
+        if FULLDATE.match(d) and not burial: e["dd"] = d
         if placeholder: e["placeholder"] = True
         why_n[why] += 1; out.append(e)
     rep["undrawn_listed"] = len(out); rep["undrawn_by_why"] = dict(why_n); rep["undrawn_placeholders"] = sum(1 for e in out if e.get("placeholder"))
