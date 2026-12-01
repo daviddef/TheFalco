@@ -10,8 +10,8 @@ any commit, by one person who happened to look twice. Nothing in the build
 could have caught it: `checkarchive` verifies that links reach pages, and no
 gate has ever opened a FamilySearch image.
 
-It does not need to. **The ark index is on disk**: `tools/fswaypoint.py` walked
-the open waypoint API and wrote every image number and its ark into
+It does not need to. **The ark index is on disk**: `tools/fswaypoint.py` (retired
+1 December 2026) walked the open waypoint API and wrote every image number and its ark into
 `data/*-tribunale-images.tsv`, 6,405 of them across three volumes. So a citation
 that names a waypoint, an image number and an ark can be checked against the
 volume's own manifest without fetching anything:

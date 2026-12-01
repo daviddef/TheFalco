@@ -1,16 +1,16 @@
 {
- "individuals": 1171,
- "kept": 800,
- "living": 268,
+ "individuals": 1169,
+ "kept": 799,
+ "living": 267,
  "living_policy": "omit",
- "undated_dropped": 355,
- "birth_year_estimated": 257,
- "death_year_estimated": 546,
+ "undated_dropped": 354,
+ "birth_year_estimated": 256,
+ "death_year_estimated": 545,
  "birth_year_approximate": 39,
  "death_year_approximate": 0,
- "death_place_not_drawn": 575,
+ "death_place_not_drawn": 574,
  "death_place_words_only": 1,
- "placed_from_relative": 280,
+ "placed_from_relative": 279,
  "dropped_unplaced": 8,
  "unresolved_places": {
   "Italy": 3,
@@ -131,21 +131,21 @@
   }
  ],
  "adapter": {
-  "people_in_people_json": 1232,
+  "people_in_people_json": 1230,
   "living_flag_in_people_json": 47,
   "living_by_inference_extra": 0,
   "undated_beside_a_living_person_omitted": 13,
   "no_name_not_drawn": 1,
-  "offered_to_the_converter": 1171,
+  "offered_to_the_converter": 1169,
   "sex_from": {
    "none": 798,
-   "role": 317,
+   "role": 315,
    "event": 56
   },
   "sex_counts_offered": {
    "u": 798,
-   "m": 189,
-   "f": 184
+   "m": 188,
+   "f": 183
   },
   "child_links_with_one_parent_only_because_the_pair_came_out_one_sex": 0,
   "place_strings_from_era_ground": 0,
@@ -154,7 +154,7 @@
   "people_named_in_corrections_but_not_drawn": [],
   "people_with_full_birth_date": 415,
   "people_with_full_death_date": 263,
-  "people_drawn_at_a_relatives_birth_place": 280,
+  "people_drawn_at_a_relatives_birth_place": 279,
   "death_places_drawn_from": {
    "tree": 92,
    "record": 121
@@ -195,9 +195,9 @@
    "vincenzo-crisci-of-domenico-crisci-margarita-falco",
    "vincenzo-crisci-of-domenico-crisci-margarita-falco-2"
   ],
-  "undrawn_listed": 450,
+  "undrawn_listed": 449,
   "undrawn_by_why": {
-   "year": 273,
+   "year": 272,
    "other": 97,
    "living": 62,
    "conflict": 18
@@ -214,5 +214,5 @@
    "di Guida"
   ]
  },
- "people_drawn": 782
+ "people_drawn": 781
 }

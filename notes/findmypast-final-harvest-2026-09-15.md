@@ -6,6 +6,9 @@ David's trial ends **16 September 2026**. This is the third and final sweep, and
 `data/findmypast-australasia-2026-09-15.tsv` — **183 records**: 107 Falco travel, 39 Falco BMD and
 cemetery, 21 Maione, 14 Carfora, 2 Zampiello.
 
+*1 December 2026: 124 rows of 1946 or later that are not this family's were removed from that file,
+which now holds 59.*
+
 ## The thing worth taking through the paywall
 
 **Not the transcripts. The identifiers.** A FindMyPast passenger transcript carries no age, no ship
@@ -88,5 +91,5 @@ offered in months: right surname, right state, right decade, and a motive.
 - **Page the full surname list; never trust a truncated forename.** «carm» returns nothing where
   «carminantonio» returns the record.
 - **Sequential FindMyPast ids mean one NAA volume**, not one voyage — the ids are assigned
-  alphabetically within a batch. That is why Filomena (`010827216`) and the withheld Francesca
-  (`010827217`) are adjacent although they arrived four months apart.
+  alphabetically within a batch.
+  Two adjacent ids can be arrivals months apart.

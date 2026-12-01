@@ -64,7 +64,7 @@
     "who": "Costanza Falco (Crisci)",
     "whoSlug": "costanza-falco",
     "to": "Pasquale Crisci",
-    "toSlug": "pasquale-crisci-2",
+    "toSlug": "pasquale-crisci",
     "into": "Crisci",
     "living": false
    },
@@ -190,7 +190,7 @@
    },
    {
     "who": "Francesca Falco (Crisci)",
-    "whoSlug": "francesca-crisci",
+    "whoSlug": "francesca-falco-of-raffaele-crisci-francesca-falco",
     "to": "Raffaele Crisci",
     "toSlug": "raffaele-crisci",
     "into": "Crisci",
@@ -198,7 +198,7 @@
    },
    {
     "who": "Maria Falco (Morgillo)",
-    "whoSlug": "maria-morgillo",
+    "whoSlug": "maria-falco-of-raffaele-morgillo-maria-falco",
     "to": "Raffaele Morgillo",
     "toSlug": "raffaele-morgillo-of-raffaele-morgillo-maria-falco",
     "into": "Morgillo",
@@ -552,7 +552,7 @@
    },
    {
     "name": "Francesca Falco (Crisci)",
-    "slug": "francesca-crisci",
+    "slug": "francesca-falco-of-raffaele-crisci-francesca-falco",
     "b": "1813",
     "bp": "Arienzo",
     "d": "June 8 1876",
@@ -560,7 +560,7 @@
    },
    {
     "name": "Maria Falco (Morgillo)",
-    "slug": "maria-morgillo",
+    "slug": "maria-falco-of-raffaele-morgillo-maria-falco",
     "b": "1818",
     "bp": "Arienzo",
     "d": "Oct 3 1871",
@@ -1562,7 +1562,7 @@
   "marriages": [
    {
     "who": "Pasquale Crisci",
-    "whoSlug": "pasquale-crisci-2",
+    "whoSlug": "pasquale-crisci",
     "to": "Costanza Falco (Crisci)",
     "toSlug": "costanza-falco",
     "into": "Falco",
@@ -1604,7 +1604,7 @@
     "who": "Raffaele Crisci",
     "whoSlug": "raffaele-crisci",
     "to": "Francesca Falco (Crisci)",
-    "toSlug": "francesca-crisci",
+    "toSlug": "francesca-falco-of-raffaele-crisci-francesca-falco",
     "into": "Falco",
     "living": false
    },
@@ -1782,10 +1782,10 @@
    },
    {
     "name": "Clemente Crisci",
-    "slug": "clemente-crisci-2",
+    "slug": "clemente-crisci",
     "b": "",
     "bp": "",
-    "d": "31 Dec 1873",
+    "d": "",
     "dp": ""
    },
    {
@@ -1847,7 +1847,7 @@
    },
    {
     "name": "Pasquale Crisci",
-    "slug": "pasquale-crisci-2",
+    "slug": "pasquale-crisci",
     "b": "",
     "bp": "",
     "d": "",
@@ -2986,7 +2986,7 @@
     "who": "Raffaele Morgillo",
     "whoSlug": "raffaele-morgillo-of-raffaele-morgillo-maria-falco",
     "to": "Maria Falco (Morgillo)",
-    "toSlug": "maria-morgillo",
+    "toSlug": "maria-falco-of-raffaele-morgillo-maria-falco",
     "into": "Falco",
     "living": false
    },
