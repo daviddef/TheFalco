@@ -71,7 +71,8 @@ https://api.familysearch.org/platform/records/waypoints/<WAYPOINT>?cc=<COLLECTIO
 `links.next` for the rest, and hands you the DeepZoom template in the same payload. The arks are
 ordinary DeepZoom arks — `tools/fsgrab.py` reads them.
 
-`tools/fswaypoint.py` walks it, one request a second, identified in the User-Agent.
+`tools/fswaypoint.py` walked it, one request a second, identified in the User-Agent. (The tool was retired on 1 December 2026:
+it retried after a 429. Read ark lists with the shared `familysearch-volume-sweep` skill, in the browser pane.)
 
 **AND THE WAYPOINTS WERE ON THIS MACHINE SINCE 22 SEPTEMBER.** Record Atlas harvested this endpoint
 across 3,504 collections — 3.1 million volumes — and `data/fs-waypoints.json` has held Arienzo's five

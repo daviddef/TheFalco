@@ -34,10 +34,8 @@ That is chain migration as it actually happened in one family, and the archive n
 - **The NAA images are the proof**, and they are one click away for each:
   `recordsearch.naa.gov.au/SearchNRetrieve/Interface/ViewImage.aspx?B=<barcode>&S=<page>`. That is
   exactly how the 1964 voyage was proved, and none of these three has been pulled yet.
-- Two further records sit beside these and are **deliberately not published**: a **Francesca Falco**
-  arriving 9 June 1968 (same NAA volume as Filomena, S=253) and a **Giorgia Falco** arriving 28 August
-  1972 (same volume as the 1972 crossing, S=1607). They may be family and they may not, **and this
-  archive cannot show that either is deceased**, so no date for either goes on the site.
+- Further records sit beside these and are **deliberately not recorded here**: they may be family and
+  they may not, **and this archive cannot show that the people in them are deceased**.
 
 ## AND IT CORRECTS THIS ARCHIVE'S OWN VERDICT ON FINDMYPAST
 

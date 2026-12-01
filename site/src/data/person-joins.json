@@ -199,6 +199,20 @@
    "child": "sabatino-annecchino-mariantonia-carfora|Rosa Ceglia",
    "head": "carmine-annecchino-rosa-ceglia|Rosa Ceglia",
    "reason": "Rosa Ceglia died 4 April 1852 at Forchia. Her own household (Carmine Annecchino and Rosa Ceglia) holds that death, with her as the mother of Sabatino; her son Sabatino's household names her as the grandmother (the death window before the marriage of 21 January 1860, and the same death of 4 April 1852 at Forchia). Same name, same death date and place, and her husband's two records are already joined the same way. The record in Sabatino's house is a grandmother, not a child, so it is marked recordedAs: grandparent and sets no child edge."
+  },
+  {
+   "kind": "child-head",
+   "child": "vincenzo-falco-andreana-crisci|Pasquale Falco",
+   "head": "pasquale-falco-chiara-rivetti|Pasquale Falco",
+   "recordedAs": "grandparent",
+   "reason": "Named in Vincenzo's house as the groom's father: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
+  },
+  {
+   "kind": "child-head",
+   "child": "vincenzo-falco-andreana-crisci|Chiara Rivetti",
+   "head": "pasquale-falco-chiara-rivetti|Chiara (Clara) Rivetti",
+   "recordedAs": "grandparent",
+   "reason": "Named in Vincenzo's house as the groom's mother: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
   }
  ]
 }

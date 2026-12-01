@@ -48,6 +48,7 @@ the age's leading mark, the declarant's age and the street's initial.
   `surname_variants.py add --new --headline Arricale …` (with Orricola and Arvicale as attested forms, evidence kind record) was **refused**, because the
   Atlas catalogue's own `check` currently fails on other sessions' rules (`norwegian-aa`, `patronymic-ending` are not among the four allowed rules), and `add` refuses
   what `check` refuses. Nothing was written to the Atlas. The Atlas working tree also held other sessions' uncommitted changes, which were left alone.
+  **Done 1 December 2026:** the Atlas now holds an `arricale` family (Arricale, Arricola, Arricole, Arrigale, Arvicale, Orricola), published to its main branch.
 - **7 (row 107, Rosa Ceglia).** Looked at, not solved. The builder refuses the join because it would make someone their own
   ancestor; a run that would print the cycle was started in a throwaway copy and the copy had been deleted, so the command ran
   in the real repository instead (see the slip below); no cycle was traced.

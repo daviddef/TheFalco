@@ -222,9 +222,8 @@ Carmela Terracciano. Several are probably collateral branches from Matteo or ear
       unproven claim on the site to turn into a documented one.**
 - [ ] A Giuseppe Falco reached Brisbane 15 Sep 1925 per the *Palermo* — possibly Raffaele's brother
       b. 1883, and possibly the chain-migration anchor. Untested.
-- [ ] **Two withheld FindMyPast records**: a **Francesca Falco** arriving 9 Jun 1968 (same NAA volume
-      as Filomena, p.253) and a **Giorgia Falco** 28 Aug 1972 (p.1607). May be family; the archive
-      cannot show either is deceased, so neither is published.
+- [ ] **Withheld FindMyPast records**: the archive cannot show that the people in them are deceased, so
+      they are not recorded or published.
 
 ## 8. Blocked / needs a human
 - [ ] Several Caserta record images are restricted to FamilySearch-centre accounts. An affiliate
