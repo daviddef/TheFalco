@@ -19,7 +19,8 @@ full result, kept because the errors are instructive.
 
 ## What was done
 - The three photographs of living people were **removed from the published build** and moved to
-  `photos/withheld-living/`, which is not deployed.
+  `photos/withheld-living/`, which is not deployed. Since 1 December 2026 that folder is no longer
+  tracked in git: the files are held locally only.
 - The duplicate was delisted and the surviving copy captioned honestly as an unidentified couple.
 - The memorial card was rotated upright.
 - The four documents were reclassified from *photo* to *register* and given real transcriptions

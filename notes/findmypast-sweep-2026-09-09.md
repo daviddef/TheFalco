@@ -72,8 +72,7 @@ cane country — about 1,200 km from Brisbane:
 - **Giuseppe Falco**, b. 1898, married **Mary Rubiolo** on 2 April 1932 (Queensland reg
   1932/001027), buried **8 June 1979, aged 81, Home Hill Cemetery**; on the electoral roll at
   **Ayr** in 1934, 1939, 1941, 1949 and 1959.
-- **Bartolomeo Falco** (1910–1990), **Maria Margherita Falco** (1913–1986), **Primo**, **Raymond**
-  and **Laurence** Falco, all at Ayr; **Arthur Michael Falco** at Mount Isa, 1959.
+- Others of the same surname appear at Ayr and, once, at Mount Isa. *(Names of later namesakes removed 1 December 2026.)*
 
 **This bears on an open question.** The archive wondered whether the *Giuseppe Falco* who reached
 Brisbane on the *Palermo* on 15 September 1925 was Raffaele's brother, born 1883, and the anchor the
@@ -87,8 +86,7 @@ Sicilian, Basque and North-Italian families with no connection here.
 ## Also searched
 
 - **Servodio**: 261 worldwide; **14** in Australia & New Zealand, of which 8 are Western Australian
-  passenger arrivals 1952–1972 (Angelo, Antonio, Giovanni, Maria, Maria Luigi, Michele, Pasqualina,
-  Raffaela). The archive's Servodio is a **Queensland** married name. Different stream; logged as a
+  passenger arrivals 1952–1972. The archive's Servodio is a **Queensland** married name. Different stream; logged as a
   lead, not a link.
 - **Maione**: 66 in Australia & New Zealand, with a genuine Queensland cluster — **Antonio Maione**,
   b. 1864, on the electoral roll at **Winton** in 1913 and **Charters Towers** in 1934 and 1939,
