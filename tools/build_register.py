@@ -209,6 +209,8 @@ RECORD_ARK = re.compile(r"(?:(?:birth|death|marriage) )?(?:1:1:)?(?!MC)([A-Z0-9]
 # one that matched every one of 101 cited ark/leaf pairs. Only the FIRST «volume leaf N» is taken: a second leaf in the
 # same cell is the other exposure of the opening.
 VOL_LEAF = re.compile(r"\b(MC[0-9A-Z]{2}-[0-9A-Z]{3})\s+(?:leaf|image)\s+(\d+)\b")
+# The same, with the volume as the last word of a parenthesis: "(collection 2043630, MC5R-C6D), Matrimoni 1910, image 775".
+VOL_PAREN_IMAGE = re.compile(r"\b(MC[0-9A-Z]{2}-[0-9A-Z]{3})\),\s*[^,;()]{1,60},\s*image\s+(\d+)\b")
 _SCANS = os.path.join(ROOT, "..", "_scans")
 _LEAF_CACHE = os.path.join(ROOT, "data", "leaf-arks.json")
 try:
@@ -240,7 +242,7 @@ def fs(cell):
     if m: return FS + "1:1:" + m.group(1)
     m = IMAGE_ARK.search(cell)
     if m: return FS + "3:1:" + m.group(0)
-    m = VOL_LEAF.search(cell)
+    m = VOL_LEAF.search(cell) or VOL_PAREN_IMAGE.search(cell)
     if m:
         a = leaf_ark(m.group(1), int(m.group(2)))
         if a: return FS + "3:1:" + a
