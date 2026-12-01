@@ -90,12 +90,15 @@ const RULE = [
 
     <div class="lab">The nine generations</div>
     <div class="band gens">
-      {gens.map((g, i) => (
-        <div class={"gen" + ((g.y ? pos(g.y) : pos(END)) >= 88 ? " er" : (g.y ? pos(g.y) : pos(END)) <= 12 ? " el" : "")} style={`left:${g.y ? pos(g.y) : pos(END)}%`}>
-          <i></i>
-          <span class="gtxt"><b>{g.gen}</b> {g.living ? "living" : g.born}</span>
-        </div>
-      ))}
+      {gens.map((g) => {
+        const x = g.y ? pos(g.y) : pos(END);
+        return (
+          <div class={"gen" + (x >= 88 ? " er" : x <= 12 ? " el" : "") + (x > 55 ? " late" : "")} style={`left:${x}%`}>
+            <i></i>
+            <span class="gtxt"><b>{g.gen}</b> {g.living ? "living" : g.born}</span>
+          </div>
+        );
+      })}
     </div>
 
     <div class="lab">Under whose rule</div>
@@ -155,7 +158,7 @@ const RULE = [
   .tl .lab{font-family:var(--sans);font-size:11px;letter-spacing:.13em;text-transform:uppercase;
            color:var(--ink-3);margin:.9rem 0 .3rem}
   .tl .band{position:relative;height:1.5rem;background:var(--ground);border-radius:2px}
-  .tl .band.gens{height:2.6rem}
+  .tl .band.gens{height:3.75rem}
   .tl .gen{position:absolute;top:0;width:.6rem}
   .tl .gen i{display:block;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);
              transform:translateX(-50%)}
@@ -164,19 +167,35 @@ const RULE = [
   .tl .gen:nth-child(even) .gtxt{top:1.6rem}
   /* a label centred on a point near either end ran past the page edge at phone width */
   .tl .gen.er .gtxt{transform:none;left:auto;right:.6rem;text-align:right}
-  .tl .gen.el .gtxt{transform:none;left:0}
+  /* A label at the left end starts at its point, and is long enough to run under
+     the labels two and four places along. It takes a third row of its own, tied
+     to its dot by a hairline. */
+  .tl .gen.el .gtxt{transform:none;left:0;top:2.75rem}
+  .tl .gen.el::after{content:"";position:absolute;left:-.5px;top:.6rem;width:1px;height:2.15rem;
+                     background:var(--rule-strong)}
   .tl .seg{position:absolute;top:0;height:1.5rem;border-left:1px solid var(--rule-strong);
            display:flex;align-items:center;overflow:hidden}
   .tl .seg span{font-family:var(--sans);font-size:10px;color:var(--ink-2);padding-left:.35rem;white-space:nowrap}
   .tl .run{position:absolute;top:.25rem;height:1rem;background:var(--accent);border-radius:1px}
   .tl figcaption{margin-top:.6rem}
   @media(max-width:640px){.tl .seg span{display:none}}
-  /* A long label at the left end is wider than the band on a phone, even when it
-     starts at its point. It wraps there, on a row below the other two.
-     88cqw: an .el point sits at most 12% along the band. */
-  @media(max-width:640px){
-    .tl .band.gens{height:5rem;container-type:inline-size}
-    .tl .gen.el .gtxt{top:2.75rem;width:max-content;max-width:88cqw;white-space:normal}
+  /* On a narrower screen the points are too close for labels to share rows. Each
+     generation gets a row of its own, its label beside its dot: to the right,
+     or to the left once the point is past the middle (.late). Across the band
+     the dot still sits at its year. Below about 820px the third-row hairline
+     above would cross generation 2's label, hence the breakpoint. */
+  @media(max-width:820px){
+    .tl .band.gens{height:auto;padding:.3rem 0;container-type:inline-size}
+    .tl .band.gens .gen{position:relative;min-height:1.25rem}
+    .tl .band.gens .gen i{position:absolute;left:0;top:.15rem}
+    .tl .band.gens .gen::after{content:none}
+    .tl .band.gens .gtxt{position:static;display:block;width:max-content;margin-left:.55rem;
+                         transform:none;line-height:1.3;text-align:left}
+    .tl .band.gens .gen.late .gtxt{margin-left:0;transform:translateX(calc(-100% - .55rem))}
+    /* The long label wraps on the narrowest screens, so it gets space under it.
+       88cqw: an .el point sits at most 12% along the band. */
+    .tl .band.gens .gen.el{margin-bottom:.3rem}
+    .tl .band.gens .gen.el .gtxt{max-width:calc(88cqw - .55rem);white-space:normal}
   }
 </style>
 </Base>
