@@ -2,6 +2,13 @@
 
 > **26 October 2026.** The registers of Arienzo for 1866–1910 are on FamilySearch (collection 2043630, waypoints `MC55-FNT`, `MC55-VNL`, `MC55-RM9`; the archive had published them as lost). Twelve delegated readers looked at every leaf and listed every act naming a Falco; **ten second readers then re-read the 472 acts in which a Falco is the child, the deceased or a spouse**, from the leaf, without being shown the first reader's answer as an authority. This note is that second reading: **431 confirmed, 37 corrected, 4 not Falco** (the 4 are listed at the end). It is a finding aid — the archive's own hand has re-opened only the leaves named in `searched.json` and the household rows — and the births of Falco children have been entered in `households.json`; the deaths and marriages below have not been matched to households.
 
+> **1 December 2026.** The household entries resting on this aid for `MC55-FNT` that the archive had never opened itself were
+> checked against saved copies of the leaves. The rows below are left as the two readers wrote them; where a row here and a
+> household entry differ, **the household entry and the corrections page stand**. Among the differences: V009 and V025 «Librera»
+> (not «Libera» or «Libve…»); V002 «Giuseppe de Flora di Vito Ercole di Caserta»; V017 and V034 «Sadutto»; V032 margin
+> act number 26 (not 16); V033 «Rosa Zimbardo», no doubt; V059 the late mother is «Angela Falco»; V063 the margin reads
+> «Ferra» and the groom signs «Ferrara»; V074 «Maria Amalia Guida»; V082 «Marta Crisci»; V086 «Angela Pellone».
+
 Columns: id · book · year · act · date of the act · the Falco person · father · mother · spouse/other · margin · what the second reader changed.
 
 | id | book | year | act | act date | Falco person | father | mother | spouse / other | margin | corrections |
