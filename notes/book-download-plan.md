@@ -136,3 +136,10 @@ two files are identical. No 401, 403 or 429 stopped a fetch. Along the way: star
 786 passed the 40-second timeout once (sign-in 200, resumed); the app quit twice while batches were being saved; after
 the second quit the pane was signed out until David signed in again. Resume point for the rest of the book: image 1237
 (1237-2156 not approved). The book is downloaded, not read.
+
+**1 December, 21:15 AEST: `MC55-FNT` and `MC55-RM9` downloaded.** Asked for by David the same day. `MC55-FNT` 1,236 of
+1,236 held (1.1 GB) and `MC55-RM9` 1,337 of 1,337 (1.3 GB); for each, `verify` reports 0 bad or missing and no two files
+are identical. No 401, 403 or 429 stopped a fetch. With the morning's `MC5R-M2Q` leaves, Falco took 3,809 leaves on
+1 December. A hidden Browser pane slowed the page timers to about one leaf a minute; the shared skill's `leaf-cache.js` now
+times with a Web Worker, at the same 9-second gap. Downloading is not reading (see the 30 November correction above).
+Not started: `MC5R-M2Q` 1237-2156 and books 5-12.
