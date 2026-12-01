@@ -199,14 +199,20 @@ def sur(n):
 
 
 AN = "https://antenati.cultura.gov.it/ark:/12657/"
-def fs(ark):
-    ark = (ark or "").strip()
-    if not ark: return ""
-    if ark.startswith("3Q9M") or ark.count("-") >= 2:
-        return "https://www.familysearch.org/ark:/61903/3:1:" + ark
-    if re.fullmatch(r"[A-Z0-9]{4}-[A-Z0-9]{3,4}", ark):
-        return "https://www.familysearch.org/ark:/61903/1:1:" + ark
-    return ""
+FS = "https://www.familysearch.org/ark:/61903/"
+# An image ark wherever it stands in a source cell: 3Q9M-CSD3-13H2-1, 3QS7-997F-M7RV.
+IMAGE_ARK = re.compile(r"(?<![A-Z0-9-])3Q[A-Z0-9]{2}(?:-[A-Z0-9]+){2,}(?![A-Z0-9-])")
+# A record ark, only where the cell OPENS with it: a volume code inside a citation (MC55-FNT) has the same shape.
+RECORD_ARK = re.compile(r"(?:(?:birth|death|marriage) )?(?:1:1:)?(?!MC)([A-Z0-9]{4}-[A-Z0-9]{3,4})(?![A-Z0-9-])")
+def fs(cell):
+    """The FamilySearch link for a source cell, or "" if the cell names no ark. A cell is often a whole citation, with
+    its volume, leaf and reading notes: only the ark in it goes into the address. An ark written directly as an «earlier
+    source» belongs to another document and is passed over."""
+    cell = re.sub(r"earlier source:\s*(?:3:1:)?3Q[A-Z0-9-]+", " ", (cell or "").strip())
+    m = RECORD_ARK.match(cell)
+    if m: return FS + "1:1:" + m.group(1)
+    m = IMAGE_ARK.search(cell)
+    return FS + "3:1:" + m.group(0) if m else ""
 
 def rd(p):
     with open(p, newline="") as f:
@@ -278,7 +284,7 @@ for r in rd("data/annecchino-forchia.tsv"):
 # --- The archive's own citations ---
 for r in rd("data/record-citations.tsv"):
     ark = (r.get("ark") or "").strip()
-    link = AN + re.search(r"an_ua\d+", ark).group(0) if "an_ua" in ark else fs(ark.split()[0] if ark else "")
+    link = AN + re.search(r"an_ua\d+", ark).group(0) if "an_ua" in ark else fs(ark)
     add(r.get("subject"), sur(r.get("subject")),
         " · ".join(x for x in [r.get("event"), r.get("date"), r.get("place"),
                                r.get("father_or_spouse")] if x),
@@ -477,7 +483,6 @@ if os.path.exists("data/sweep-people.tsv"):
 # are the machine's, which is why they were never promoted; but an unreachable
 # row helps nobody, and a row marked as a machine's reading helps the next
 # person decide whether to spend a render on it.
-FS = "https://www.familysearch.org/ark:/61903/"
 def _tsv(p):
     import csv as _c, os as _o
     return list(_c.DictReader(open(_o.path.join(ROOT, p), encoding="utf-8", errors="replace"),
@@ -514,7 +519,7 @@ for r in _tsv("data/falco-parentage.tsv"):
                         "and " + (r.get("mother") or "?")] if x and str(x).strip(" of and")]
     add(child, sur(child), " · ".join(str(b) for b in bits) + " · MACHINE READING of the Latin",
         "Falco parentage, parsed from page transcripts",
-        FS + "3:1:3Q9M-CS" + r["id"] if r.get("id") else "", "parsed", r.get("year") or "")
+        fs(r.get("id")), "parsed", r.get("year") or "")
 
 # --- the reconstructed households (already have full pages) ---
 hh = json.load(open("site/src/data/households.json"))
@@ -542,6 +547,13 @@ for r in ROWS:
     k = (r["name"].lower(), r["detail"][:70].lower(), r["source"])
     if k in seen: continue
     seen.add(k); out.append(r)
+
+# A FamilySearch address is the host and one ark, nothing else. Anything looser stops the build, so that a citation
+# can never again be published as a link.
+_BAD = [r["link"] for r in out if "familysearch.org" in r["link"]
+        and not re.fullmatch(re.escape(FS) + r"(?:1:1|3:1):[A-Z0-9]{4}(?:-[A-Z0-9]{1,4}){1,3}", r["link"])]
+if _BAD:
+    raise SystemExit(f"build_register: {len(_BAD)} malformed FamilySearch link(s), e.g. {_BAD[:3]}")
 
 out.sort(key=lambda r: (r["surname"], r["name"].lower(), r["sort"]))
 with open("data/people-register.tsv", "w", newline="") as f:
