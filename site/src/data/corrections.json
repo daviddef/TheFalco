@@ -3440,7 +3440,7 @@
  {
   "when": "2026-09-20",
   "sev": "major",
-  "where": "/plates",
+  "where": "/documents",
   "by": "this archive",
   "what": "A plate caption quoted an act with three wrong numbers and the wrong date, under a title that repeated the date",
   "was": "The plate **«A Falco stands for a Morgillo, on strada Camellara — 14 August 1843»**, captioned: «*Arienzo civil death register 1843, atto 33: «sono comparsi **GIUSEPPE FALCO, di anni cinquantacinque**, di professione COLONO … e **GIOVANNI CIOFFI, di anni quarantotto**, contadino … è morto nella sua propria casa **GENNARO MORGILLO, vedovo di Felicia Sompone***».\n\nAnd the plate **«Giovanna Falco, aged seventy — 13 May 1832»**: «*her father was a different Michele Falco, married to **Vincenza Esposito**… She was born about **1762***».",
