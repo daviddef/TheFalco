@@ -19,7 +19,7 @@ const NAMED = [["/annecchino/", "Annecchino"], ["/families/cioffi/", "Cioffi"], 
 
 export const MENU = [
   ["Start", [["/", "Home"], ["/story/", "The story"], ["/about/", "About"]]],
-  ["Our line", [["/direct-line/", "The Spine"], ["/australia/", "Australia"], ["/lines/", "Where they went"]]],
+  ["Our line", [["/direct-line/", "The Spine"], ["/australia/", "Australia"], ["/lines/", "The Lines"]]],
   ["People", [
     { head: "Lists", items: [
       ["/people/", "The People"], ["/who/", "Every Name"], ["/register/", "The Register"], ["/households/", "Households"],
@@ -31,7 +31,7 @@ export const MENU = [
     { head: "Places", href: "/places/", items: [["/atlas/", "The Atlas"]] },
     { head: "The families", items: [["/families/", "All the families"], ...NAMED] },
   ]],
-  ["The name", [["/name/", "The Name"], ["/your-name/", "The forenames"], ["/which-falco/", "Which Falco?"], ["/namesakes/", "Namesakes"], ["/arms/", "Arms"]]],
+  ["The name", [["/name/", "The Name"], ["/your-name/", "Say Your Name"], ["/which-falco/", "Which Falco?"], ["/namesakes/", "Namesakes"], ["/arms/", "Arms"]]],
   /* "Research" is lib/research-menu.js: three groups, the canon's eight core pages, Documents and Gallery, and ONE "Deep dives" heading
      that opens the hub /research/deep-dives/. */
   ["Research", navGroups],
