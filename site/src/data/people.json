@@ -18488,6 +18488,13 @@
 "place": "Santa Maria a Vico",
 "evidence": "Named as the bride's mother in the marriage act of 18 Apr 1875 (Santa Maria a Vico, Matrimoni 1875 act 13): **VINCENZA DELLA TORCA**, living at Santa Maria a Vico, written without «fu» (zoomed, z1383_fal; the index reads «della Torca Vincenza»). This act spells the surname «Torca»; the 1872 act reads «della Zorca» and the 1869 act «della Torre». The surname stays unresolved; she is the same woman by her husband Antonio, their trade and the town.",
 "ark": "FamilySearch 3:1:3QS7-897N-3JBV — image 1383 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1875, atto 13 — READ FROM THE IMAGE"
+},
+{
+"event": "named alive in her daughter's marriage act",
+"date": "11 Dec 1878",
+"place": "Santa Maria a Vico",
+"evidence": "Named as the bride's mother in the marriage act of 11 Dec 1878 (Santa Maria a Vico, Matrimoni 1878 act 21): «DELLA TORCA VINCENZA», residing at Santa Maria a Vico, written without «fu» (level 13). The surname is Zorca in the 1872 act and Torca in 1875 and 1878.",
+"ark": "FamilySearch 3:1:3QSQ-G97N-3NQ5 — image 1947 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1878, atto 21 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -18537,9 +18544,43 @@
 "vias": [
 "register"
 ]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
+"via": "register",
+"vias": [
+"register"
+]
 }
 ],
 "siblings": []
+},
+{
+"slug": "saverio-di-caprio",
+"name": "Saverio Di Caprio (of Giuseppe, husband of Caterina Falco)",
+"surname": "DI CAPRIO",
+"household": "Antonio Falco & Vincenza della Zorca (Santa Maria a Vico)",
+"hid": "antonio-falco-vincenza-della-zorca",
+"role": "married in",
+"events": [
+{
+"event": "marriage",
+"date": "11 Dec 1878",
+"place": "Santa Maria a Vico",
+"evidence": "The groom in the marriage act of 11 Dec 1878 (Santa Maria a Vico, Matrimoni 1878 act 21): **Saverio Di Caprio, 36**, born at Maddaloni, son of Giuseppe and of Loffredo Angela (re-read at level 13).",
+"ark": "FamilySearch 3:1:3QSQ-G97N-3NQ5 — image 1947 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1878, atto 21 — READ FROM THE IMAGE"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [],
+"children": [],
+"siblings": [],
+"noKin": "married-in"
 },
 {
 "slug": "agostino-antonio-di-guida",
@@ -25802,7 +25843,7 @@
 "event": "birth",
 "date": "3 Jul 1871",
 "place": "Santa Maria a Vico",
-"evidence": "Santa Maria a Vico, *Atti di nascita* **1871**, **act 110** (index row 119, «Falco Angelantonio», image 754R): **Angelantonio Falco, born 3 July 1871 at 3 a.m.**, declared the same day at 10 a.m. in the Casa comunale by his father **GIUSEPPE FALCO di ANTONIO, 30, colono**, of Santa Maria a Vico, strada «Naporo/Raparo» (the street name is not certain); **mother ORSOLA VERDICCHIO fu Salvatore, 25, colona**. Witnesses Pietro Marletta fu Matteo (63) and Fabrizio De Lucia fu Giuseppe (53), servienti comunali; the declarant illiterate. No margin note. Read from the image in the M2Q walk of 10 December 2026, zoomed (clear). **The parents are this house's Giuseppe, son of Antonio, and Orsola Verdicchio, daughter of the late Salvatore, who married in 1869 (act 25)**; the ages are the clerk's. *Two deaths of a son called Antonio of «Giuseppe and Orsola» are in the registers (Morti 1872 act 144, aged 14 months; Morti 1874 act 176, aged two); neither is entered here yet, and which child each is has not been settled.*",
+"evidence": "Santa Maria a Vico, *Atti di nascita* **1871**, **act 110** (index row 119, «Falco Angelantonio», image 754R): **Angelantonio Falco, born 3 July 1871 at 3 a.m.**, declared the same day at 10 a.m. in the Casa comunale by his father **GIUSEPPE FALCO di ANTONIO, 30, colono**, of Santa Maria a Vico, strada «Naporo/Raparo» (the street name is not certain); **mother ORSOLA VERDICCHIO fu Salvatore, 25, colona**. Witnesses Pietro Marletta fu Matteo (63) and Fabrizio De Lucia fu Giuseppe (53), servienti comunali; the declarant illiterate. No margin note. Read from the image in the M2Q walk of 10 December 2026, zoomed (clear). **The parents are this house's Giuseppe, son of Antonio, and Orsola Verdicchio, daughter of the late Salvatore, who married in 1869 (act 25)**; the ages are the clerk's. *Two deaths of a son called Antonio of «Giuseppe and Orsola» are in the registers (Morti 1872 act 144, aged 14 months; Morti 1874 act 176, aged two); both are entered here, 28 Aug 1872 and 24 Nov 1874, each as a person of his own: the first is probably this child, the second is probably the Angelantonio of 1873, and neither identity is proved.*",
 "ark": "FamilySearch 3:1:3QS7-L97N-Q3P — image 781 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1871, atto 110 — READ FROM THE IMAGE"
 }
 ],
@@ -25832,7 +25873,7 @@
 "event": "birth",
 "date": "12 Oct 1873",
 "place": "Santa Maria a Vico",
-"evidence": "Santa Maria a Vico, *Atti di nascita* **1873**, **act 159** (13 October 1873, image 1047R): **Angelantonio Falco, born 12 October 1873 at 10 p.m.**, son of **GIUSEPPE FALCO di ANTONIO, 34, colono, strada Santa Apollonia**, and of **ORSOLA VERDICCHIO fu Salvatore, 21, colona**; witnesses Pietro Marletta and Fabrizio De Lucia; no margin note. Index row 58 (registration 159, spelt «Verdichio»). Read from the image in the M2Q walk of 10 December 2026, zoomed (z1047_falco159a). The only Falco of Nati 1873. The ages are the clerk's (Orsola is 25 in 1871 and 21 here). *A son of the same name was born on 3 July 1871 (act 110); no death act for either has been tied to them here.*",
+"evidence": "Santa Maria a Vico, *Atti di nascita* **1873**, **act 159** (13 October 1873, image 1047R): **Angelantonio Falco, born 12 October 1873 at 10 p.m.**, son of **GIUSEPPE FALCO di ANTONIO, 34, colono, strada Santa Apollonia**, and of **ORSOLA VERDICCHIO fu Salvatore, 21, colona**; witnesses Pietro Marletta and Fabrizio De Lucia; no margin note. Index row 58 (registration 159, spelt «Verdichio»). Read from the image in the M2Q walk of 10 December 2026, zoomed (z1047_falco159a). The only Falco of Nati 1873. The ages are the clerk's (Orsola is 25 in 1871 and 21 here). *A son of the same name was born on 3 July 1871 (act 110); two deaths of a son called Antonio of the same parents are entered here (28 Aug 1872, aged 14 months; 24 Nov 1874, aged two), the second probably this child, but no death act names either by the longer name.*",
 "ark": "FamilySearch 3:1:3QS7-997N-3V1R — image 1047 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1873, atto 159 — READ FROM THE IMAGE"
 }
 ],
@@ -29671,6 +29712,13 @@
 "place": "Santa Maria a Vico",
 "evidence": "Named as the bride's father in the marriage act of 18 Apr 1875 (Santa Maria a Vico, Matrimoni 1875 act 13): «ANTONIO», living at Santa Maria a Vico, written without «fu», so alive that day (zoomed, z1383_fal). His own death is the row of 8 May 1880.",
 "ark": "FamilySearch 3:1:3QS7-897N-3JBV — image 1383 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1875, atto 13 — READ FROM THE IMAGE"
+},
+{
+"event": "named alive in his daughter's marriage act",
+"date": "11 Dec 1878",
+"place": "Santa Maria a Vico",
+"evidence": "Named as the bride's father in the marriage act of 11 Dec 1878 (Santa Maria a Vico, Matrimoni 1878 act 21): «ANTONIO», residing at Santa Maria a Vico, written without «fu», so alive that day (level 13). His death is the row of 8 May 1880.",
+"ark": "FamilySearch 3:1:3QSQ-G97N-3NQ5 — image 1947 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1878, atto 21 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -29716,6 +29764,14 @@
 {
 "slug": "gelsomina-falco-2",
 "name": "Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
 "via": "register",
 "vias": [
 "register"
@@ -35119,6 +35175,81 @@
 "dateFrom": {
 "b": "tree"
 }
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
+"surname": "FALCO",
+"household": "Antonio Falco & Vincenza della Zorca (Santa Maria a Vico)",
+"hid": "antonio-falco-vincenza-della-zorca",
+"role": "daughter",
+"events": [
+{
+"event": "marriage",
+"date": "11 Dec 1878",
+"place": "Santa Maria a Vico",
+"evidence": "Santa Maria a Vico, *Atti di matrimonio* **1878**, **act 21** (M2Q image 1947, left page; re-read at level 13 from the local copy on 22 December 2026): **11 December 1878, 11.20 a.m.**, before the sindaco as officer of the civil state. The groom **Saverio Di Caprio, 36**, born at Maddaloni, **son of Giuseppe and of Loffredo Angela**; the bride **CATERINA FALCO, 23**, colona, born and living at Santa Maria a Vico, **daughter of ANTONIO and of DELLA TORCA VINCENZA, both living at Santa Maria a Vico** (the line reads «figlia d'Antonio, residente in detto Comune, e d'Della Torca Vincenza»; the first letter of «Torca» is read as T, and the 1872 act wrote Zorca). No margin note beside the act. Witnesses Pietro Marletta and Alfonso Porrino, both sarti, residents.\n\n*She is taken to be the Caterina of Antonio and Vincenza by the pair of parents' names, both living, and the same town; the act does not name a husband's trade or give a street. The ages are the clerk's. The groom is of Maddaloni, so a later register of that town may carry her marriage margin.*",
+"ark": "FamilySearch 3:1:3QSQ-G97N-3NQ5 — image 1947 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, matrimoni 1878, atto 21 — READ FROM THE IMAGE"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [
+{
+"slug": "antonio-falco-of-antonio-falco-vincenza-della-zorca",
+"name": "Antonio Falco (of Santa Maria a Vico)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "vincenza-della-zorca",
+"name": "Vincenza della Zorca",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"spouses": [],
+"children": [],
+"siblings": [
+{
+"slug": "lucia-falco",
+"name": "Lucia Falco (of Santa Maria a Vico)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "giuseppe-falco-of-antonio-falco-vincenza-della-zorca",
+"name": "Giuseppe Falco (of Antonio, of Santa Maria a Vico)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "filomena-falco-of-antonio-falco-vincenza-della-zorca",
+"name": "Filomena Falco (of Santa Maria a Vico)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "gelsomina-falco-2",
+"name": "Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+]
 },
 {
 "slug": "chiara-falco-2",
@@ -41239,6 +41370,14 @@
 "vias": [
 "register"
 ]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
+"via": "register",
+"vias": [
+"register"
+]
 }
 ]
 },
@@ -43631,6 +43770,14 @@
 {
 "slug": "filomena-falco-of-antonio-falco-vincenza-della-zorca",
 "name": "Filomena Falco (of Santa Maria a Vico)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
 "via": "register",
 "vias": [
 "register"
@@ -48639,6 +48786,20 @@
 "place": "Santa Maria a Vico",
 "evidence": "Named as the father in his son's birth act (Santa Maria a Vico, Nati 1873 act 159): «Giuseppe Falco di Antonio, 34, colono», strada Santa Apollonia (zoomed). The age is the clerk's.",
 "ark": "FamilySearch 3:1:3QS7-997N-3V1R — image 1047 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1873, atto 159 — READ FROM THE IMAGE"
+},
+{
+"event": "named as father in his son's death act",
+"date": "28 Aug 1872",
+"place": "Santa Maria a Vico",
+"evidence": "Named as the father in his son's death act (Santa Maria a Vico, Morti 1872 act 144): «GIUSEPPE» (level 13); not the declarant, the declarants were the two servants.",
+"ark": "FamilySearch 3:1:3QS7-997N-3KMJ — image 991 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1872, atto 144 — READ FROM THE IMAGE"
+},
+{
+"event": "named as father in his son's death act",
+"date": "24 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Named as the father in his son's death act (Santa Maria a Vico, Morti 1874 act 176): «GIUSEPPE» (level 13); not the declarant. The index file of this year reads «October» for the date; the act says 24 November.",
+"ark": "FamilySearch 3:1:3QS7-997N-3VCY — image 1265 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1874, atto 176 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -48685,6 +48846,14 @@
 {
 "slug": "gelsomina-falco-2",
 "name": "Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
 "via": "register",
 "vias": [
 "register"
@@ -50601,6 +50770,20 @@
 "place": "Santa Maria a Vico, Via Sant'Apollonia 9",
 "evidence": "Named as the mother in her son's death act (Santa Maria a Vico, Morti 1875 act 81): «LUCIA FALCO», colona (zoomed, z1438_a81). She is the Lucia Falco of the marriage of 28 Dec 1872 by her name and her husband Salvatore; the act does not name her parents.",
 "ark": "FamilySearch 3:1:3QS7-897N-3JGG — image 1438 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1875, atto 81 — READ FROM THE IMAGE"
+},
+{
+"event": "named as mother in her son's birth act",
+"date": "16 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Named as the mother in her son's birth act (Santa Maria a Vico, Nati 1874 act 179): «LUCIA FALCO di ANTONIO, d'anni ventisei, colona», the declarant's wife (level 13). The act names her father, Antonio; the age is the clerk's.",
+"ark": "FamilySearch 3:1:3QS7-997N-3V6M — image 1179 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1874, atto 179 — READ FROM THE IMAGE"
+},
+{
+"event": "named as mother in her daughter's birth act",
+"date": "19 Oct 1878",
+"place": "Santa Maria a Vico, Via Maraniello 13",
+"evidence": "Named as the mother in her daughter's birth act (Santa Maria a Vico, Nati 1878 act 177): «Lucia Falco», colona, the declarant's wife (level 13). The act does not name her father.",
+"ark": "FamilySearch 3:1:3QS7-L97N-3N7N — image 1907 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1878, atto 177 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -50647,6 +50830,14 @@
 {
 "slug": "gelsomina-falco-2",
 "name": "Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "caterina-falco",
+"name": "Caterina Falco (of Antonio Falco & Vincenza della Zorca, m. 1878)",
 "via": "register",
 "vias": [
 "register"
@@ -73029,8 +73220,15 @@
 "event": "death",
 "date": "25 Jun 1875",
 "place": "Santa Maria a Vico, Via Sant'Apollonia 9",
-"evidence": "Santa Maria a Vico, *Atti di morte* **1875**, **act 81** (box strip «Numero 81»): recorded **26 June 1875, 10.30 a.m.** — **Clemente Fruggiero, 7 months, died on 25 June 1875 at 9.15 p.m. in via Sant'Apollonia n. 9**, born at Santa Maria a Vico, unmarried, **son of Salvatore [Fruggiero], colono, and of LUCIA FALCO, colona**. Declarants Francesco Renatolo(?), 30, colono, and Diodato Carfora, 66, contadino; witnesses Marletta (68) and Fabrizio De Lucia (56). Read from the image in the M2Q walk of 10 December 2026, zoomed (z1438_a81). The act spells the surname «Fruggiero» (the index «Frogiero»). *He is the first child of Lucia Falco and her husband, born 16 November 1874 (Nati 1874 act 179, image 1179L; that birth is not yet entered here): 7 months 9 days fits. The husband is «Folgieri» in the marriage act of 1872 and «Fruggiero» in the acts of 1874, 1875 and 1878; the M2Q reader judges them one man, and a level-13 re-zoom of the 1872 act (image 952L) is still to be done. A different Salvatore Fruggiero (via Canalone, wife Maria Barisciano, Nati 1878 act 60) must not be merged in.*",
+"evidence": "Santa Maria a Vico, *Atti di morte* **1875**, **act 81** (box strip «Numero 81»): recorded **26 June 1875, 10.30 a.m.** — **Clemente Fruggiero, 7 months, died on 25 June 1875 at 9.15 p.m. in via Sant'Apollonia n. 9**, born at Santa Maria a Vico, unmarried, **son of Salvatore [Fruggiero], colono, and of LUCIA FALCO, colona**. Declarants Francesco Renatolo(?), 30, colono, and Diodato Carfora, 66, contadino; witnesses Marletta (68) and Fabrizio De Lucia (56). Read from the image in the M2Q walk of 10 December 2026, zoomed (z1438_a81). The act spells the surname «Fruggiero» (the index «Frogiero»). *He is the first child of Lucia Falco and her husband, born 16 November 1874 (Nati 1874 act 179, image 1179L; that birth is entered here, 16 Nov 1874): 7 months 9 days fits. The husband is «Folgieri» in the marriage act of 1872 and «Fruggiero» in the acts of 1874, 1875 and 1878; the M2Q reader judges them one man, and a level-13 re-zoom of the 1872 act (image 952L) is still to be done. A different Salvatore Fruggiero (via Canalone, wife Maria Barisciano, Nati 1878 act 60) must not be merged in.*",
 "ark": "FamilySearch 3:1:3QS7-897N-3JGG — image 1438 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1875, atto 81 — READ FROM THE IMAGE"
+},
+{
+"event": "birth",
+"date": "16 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Santa Maria a Vico, *Atti di nascita* **1874**, **act 179** (M2Q image 1179, left page, first act on the page; the act's own number sits in the outer margin box, not on the crop, so 179 is the index figure and fits the order; re-read at level 13 on 22 December 2026): registered **17 November 1874, 9 a.m.**, by **SALVATORE FRUGGIERO di CLEMENTE, 31, colono**, of Santa Maria a Vico, who declared a boy born to him **on 16 November at 7 a.m.** of **his wife LUCIA FALCO di ANTONIO, 26, colona**, living with him in **via Santa Apollonia**; the boy is named **Clemente**. Witnesses Pietro Marletta and Fabrizio De Lucia, the comunal servants who stand in most acts of these registers (not household sightings). *He is the child whose death at 7 months is the row of 25 June 1875. This act names the mother «Lucia Falco di Antonio», which ties her to Antonio directly (her marriage of 28 Dec 1872 and the death act of her son named only her name and her husband).*",
+"ark": "FamilySearch 3:1:3QS7-997N-3V6M — image 1179 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1874, atto 179 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -73041,9 +73239,41 @@
 "spouses": [],
 "children": [],
 "siblings": [],
-"d": "25 Jun 1875",
+"b": "16 Nov 1874",
 "dateFrom": {
+"b": "act",
 "d": "act"
+},
+"d": "25 Jun 1875",
+"noKin": "no-edge-recorded"
+},
+{
+"slug": "immacolata-fruggiero",
+"name": "Immacolata Fruggiero (of Salvatore Fruggiero & Lucia Falco, b. 1878)",
+"surname": "FRUGGIERO",
+"household": "Antonio Falco & Vincenza della Zorca (Santa Maria a Vico)",
+"hid": "antonio-falco-vincenza-della-zorca",
+"role": "grandchild",
+"events": [
+{
+"event": "birth",
+"date": "19 Oct 1878",
+"place": "Santa Maria a Vico, Via Maraniello 13",
+"evidence": "Santa Maria a Vico, *Atti di nascita* **1878**, **act 177** (M2Q image 1907, right page; margin box «Numero 177 · Fruggiero Immacolata»; level 13 on 22 December 2026): registered **20 October 1878, 11 a.m.**, by **SALVATORE FRUGGIERO, 36, colono**, of Santa Maria a Vico, who declared that at **7.20 p.m. on 19 October**, in **via Maraniello n. 13**, a girl was born to him of **LUCIA FALCO, his wife, colona, living with him**; the girl is named **Immacolata**. Witnesses Pietro Marletta and Alfonso Porrino, both sarti. The act does not give Lucia's father; she is the Lucia Falco of the earlier acts by her name, her husband's name and the trade. *The street is read «Maraniello» as in the acts of 1875 and 1876; the second exposure of the same opening is image 1908.*",
+"ark": "FamilySearch 3:1:3QS7-L97N-3N7N — image 1907 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1878, atto 177 — READ FROM THE IMAGE"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [],
+"children": [],
+"siblings": [],
+"b": "19 Oct 1878",
+"dateFrom": {
+"b": "act"
 },
 "noKin": "no-edge-recorded"
 },
@@ -73061,6 +73291,20 @@
 "place": "Santa Maria a Vico, Via Sant'Apollonia 9",
 "evidence": "Named as the father in his son's death act (Santa Maria a Vico, Morti 1875 act 81): «SALVATORE», colono, spelt «Fruggiero» in the act (zoomed, z1438_a81). He is taken to be the **Salvatore Folgieri, 30, colono, son of Clemente and of the late Rachele Daddio**, who married Lucia Falco on 28 Dec 1872 (her row): the same trade and town, and the wife's name; the surname differs (Folgieri / Fruggiero) and a re-zoom of the 1872 act is still to do.",
 "ark": "FamilySearch 3:1:3QS7-897N-3JGG — image 1438 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1875, atto 81 — READ FROM THE IMAGE"
+},
+{
+"event": "named as declarant and father in his son's birth",
+"date": "16 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Named as the declarant and the father in his son's birth act, 17 Nov 1874 (Santa Maria a Vico, Nati 1874 act 179): «Salvatore Fruggiero di Clemente, di anni trentuno, colono» (level 13). The age is the clerk's.",
+"ark": "FamilySearch 3:1:3QS7-997N-3V6M — image 1179 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1874, atto 179 — READ FROM THE IMAGE"
+},
+{
+"event": "named as declarant and father in his daughter's birth",
+"date": "19 Oct 1878",
+"place": "Santa Maria a Vico, Via Maraniello 13",
+"evidence": "Named as the declarant and the father in his daughter's birth act, 20 Oct 1878 (Santa Maria a Vico, Nati 1878 act 177): «Salvatore Fruggiero, di anni trentasei, colono» (level 13). The age is the clerk's (31 in 1874). A different Salvatore Fruggiero of via Canalone, whose wife is Maria Barisciano, is in Nati 1878 act 60 and is not this man.",
+"ark": "FamilySearch 3:1:3QS7-L97N-3N7N — image 1907 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1878, atto 177 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -79289,6 +79533,36 @@
 "treeId": 4000418,
 "place": "",
 "rel": "relative"
+},
+{
+"slug": "antonio-falco-14-months",
+"name": "Antonio Falco, 14 months (of Giuseppe Falco & Orsola Verdicchio, d. 1872)",
+"surname": "MONTHS",
+"household": "Antonio Falco & Vincenza della Zorca (Santa Maria a Vico)",
+"hid": "antonio-falco-vincenza-della-zorca",
+"role": "grandchild",
+"events": [
+{
+"event": "death",
+"date": "28 Aug 1872",
+"place": "Santa Maria a Vico",
+"evidence": "Santa Maria a Vico, *Atti di morte* **1872**, **act 144** (M2Q images 990-991: the act begins at the foot of the right page of 990, ark 3QS7-L97N-3K3P, with the margin heading «Atto di morte di Antonio Falco di Giuseppe», and ends at the head of 991; level 13 on the day line, 22 December 2026): registered **29 August 1872, 10 a.m.**, on the declaration of two comunal servants that **on 28 August, at 8 p.m.**, in a house in via «Basari/Rosari» (the street name is not settled), **ANTONIO FALCO, 14 months, son of GIUSEPPE and of ORSOLA VERDICCHIO, colonos, living there**, died. Witnesses Pietro Marletta and Fabrizio De Lucia, the comunal servants who stand in most acts of these registers (not household sightings). *He is probably the Angelantonio of 3 July 1871 (act 110): 14 months fits, the parents are the same, and a second son of that name was born on 12 October 1873 as the first would have been dead. The act calls him Antonio only, and that is not proof; he is kept as a person of his own.*",
+"ark": "FamilySearch 3:1:3QS7-997N-3KMJ — image 991 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1872, atto 144 — READ FROM THE IMAGE"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [],
+"children": [],
+"siblings": [],
+"d": "28 Aug 1872",
+"dateFrom": {
+"d": "act"
+},
+"noKin": "no-edge-recorded"
 },
 {
 "slug": "alessandra-morgillo",
@@ -90512,6 +90786,20 @@
 "place": "Santa Maria a Vico",
 "evidence": "Named as the mother in her son's birth act (Santa Maria a Vico, Nati 1873 act 159): «Orsola Verdicchio fu Salvatore, 21, colona» (zoomed). The age is the clerk's.",
 "ark": "FamilySearch 3:1:3QS7-997N-3V1R — image 1047 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, nascite 1873, atto 159 — READ FROM THE IMAGE"
+},
+{
+"event": "named as mother in her son's death act",
+"date": "28 Aug 1872",
+"place": "Santa Maria a Vico",
+"evidence": "Named as the mother in her son's death act (Santa Maria a Vico, Morti 1872 act 144): «ORSOLA VERDICCHIO», colona (level 13).",
+"ark": "FamilySearch 3:1:3QS7-997N-3KMJ — image 991 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1872, atto 144 — READ FROM THE IMAGE"
+},
+{
+"event": "named as mother in her son's death act",
+"date": "24 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Named as the mother in her son's death act (Santa Maria a Vico, Morti 1874 act 176): «ORSOLA VERDICCHIO», colona (level 13).",
+"ark": "FamilySearch 3:1:3QS7-997N-3VCY — image 1265 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1874, atto 176 — READ FROM THE IMAGE"
 }
 ],
 "sources": [
@@ -91090,6 +91378,36 @@
 "children": [],
 "siblings": [],
 "noKin": "ancestor-in-another-act"
+},
+{
+"slug": "antonio-falco-2-years",
+"name": "Antonio Falco, 2 years (of Giuseppe Falco & Orsola Verdicchio, d. 1874)",
+"surname": "YEARS",
+"household": "Antonio Falco & Vincenza della Zorca (Santa Maria a Vico)",
+"hid": "antonio-falco-vincenza-della-zorca",
+"role": "grandchild",
+"events": [
+{
+"event": "death",
+"date": "24 Nov 1874",
+"place": "Santa Maria a Vico, Via Sant'Apollonia",
+"evidence": "Santa Maria a Vico, *Atti di morte* **1874**, **act 176** (M2Q image 1265, right page, last act; margin box «Numero 176 · Atto di morte di Antonio Falco di Giuseppe»; level 13 on 22 December 2026): registered **24 November 1874, 9 a.m.**, on the declaration of two comunal servants that **on the same day at 7 a.m.**, in the house in **via Sant'Apollonia**, **ANTONIO FALCO, aged two, son of GIUSEPPE and of ORSOLA VERDICCHIO, colonos, living there**, died. Witnesses Pietro Marletta and Fabrizio De Lucia, the comunal servants who stand in most acts of these registers (not household sightings). *The Angelantonio born on 12 October 1873 (act 159) would be 13 months old, not two; the clerk's age may be rounded up, so he is probably that child, but the act does not say so and he is kept as a person of his own.*",
+"ark": "FamilySearch 3:1:3QS7-997N-3VCY — image 1265 of waypoint MC5R-M2Q, collection 2043630 — Santa Maria a Vico, morti 1874, atto 176 — READ FROM THE IMAGE"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [],
+"children": [],
+"siblings": [],
+"d": "24 Nov 1874",
+"dateFrom": {
+"d": "act"
+},
+"noKin": "no-edge-recorded"
 },
 {
 "slug": "bartolomeo-michael-zaino",
