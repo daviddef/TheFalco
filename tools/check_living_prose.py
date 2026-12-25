@@ -87,6 +87,7 @@ GENERATED = {
     "family-lines.json",    # build_family_lines.py: the family ribbons from people.json and the Spine (checked with --check)
     "era-places.json",      # build_era.py, from data/era-ground.tsv and era-towns.tsv: place strings and a region id, no names
     "era-snapshot.json",    # build_era.py --snapshot, from the Record Atlas's regions.json: region eras and regime labels, no names
+    "atlas-events.json",    # the kit's build_atlas_events.py, from the Record Atlas's mass-death-events.json filtered to the places in atlas-data.json: event ids and years, no names
     "married-in.json",      # build_marriedin.py
     "namefold.json",        # kit/tools/namefold.py ("run it again rather than editing it")
     "people-aliases.json",  # build_people.py, slug redirects
