@@ -116,6 +116,11 @@
    "lon": 14.4971,
    "region": "campania"
   },
+  "Arienzo, Corso Caudino 14": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
   "Arienzo, Corso Caudino 33": {
    "lat": 41.0243,
    "lon": 14.4971,
@@ -251,7 +256,22 @@
    "lon": 14.4971,
    "region": "campania"
   },
+  "Arienzo, Corso dell'Allegria": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
+  "Arienzo, Corso dell'Allegria 9": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
   "Arienzo, Monastero d'Ave Gratia Plena": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
+  "Arienzo, Monticelli de' Cappuccini 10": {
    "lat": 41.0243,
    "lon": 14.4971,
    "region": "campania"
@@ -346,6 +366,11 @@
    "lon": 14.4971,
    "region": "campania"
   },
+  "Arienzo, contrada Santa Lucia": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
   "Arienzo, luogo Fabrica": {
    "lat": 41.0243,
    "lon": 14.4971,
@@ -407,6 +432,11 @@
    "region": "campania"
   },
   "Arienzo, strada Croce dell'Ospedale": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
+  "Arienzo, strada Cumellara": {
    "lat": 41.0243,
    "lon": 14.4971,
    "region": "campania"
@@ -711,6 +741,11 @@
    "lon": 14.4971,
    "region": "campania"
   },
+  "Arienzo, via Orticelli": {
+   "lat": 41.0243,
+   "lon": 14.4971,
+   "region": "campania"
+  },
   "Arienzo, via Orticelli 1": {
    "lat": 41.0243,
    "lon": 14.4971,
@@ -983,6 +1018,7 @@
    "lon": 14.5373,
    "region": "campania"
   },
+  "Forchia / Arienzo": null,
   "Forchia, Benevento": {
    "lat": 41.0302,
    "lon": 14.5373,
@@ -999,6 +1035,11 @@
    "region": "campania"
   },
   "Forchia, Italy": {
+   "lat": 41.0302,
+   "lon": 14.5373,
+   "region": "campania"
+  },
+  "Forchia, locality «Santo Alfeo?»": {
    "lat": 41.0302,
    "lon": 14.5373,
    "region": "campania"
@@ -1037,6 +1078,11 @@
    "lon": 14.27,
    "region": "campania"
   },
+  "Napoli, Ospedale degli Incurabili (quartiere San Lorenzo)": {
+   "lat": 40.85,
+   "lon": 14.27,
+   "region": "campania"
+  },
   "New York, New York, USA": null,
   "North Queensland": {
    "region": "queensland"
@@ -1060,6 +1106,26 @@
    "lat": 41.9,
    "lon": 12.5,
    "region": "lazio"
+  },
+  "S. Felice a Cancello": {
+   "lat": 41.0124,
+   "lon": 14.483,
+   "region": "campania"
+  },
+  "S. Felice a Cancello, case sparse 20": {
+   "lat": 41.0124,
+   "lon": 14.483,
+   "region": "campania"
+  },
+  "S. Felice a Cancello, case sparse 80": {
+   "lat": 41.0124,
+   "lon": 14.483,
+   "region": "campania"
+  },
+  "S. Felice a Cancello, via Napoli 37": {
+   "lat": 41.0124,
+   "lon": 14.483,
+   "region": "campania"
   },
   "San Felice A Cancello": {
    "lat": 41.0124,
@@ -1091,6 +1157,11 @@
    "lon": 14.4652,
    "region": "campania"
   },
+  "Santa Maria a Vico (the parents' comune; the place of birth itself not read)": {
+   "lat": 41.0269,
+   "lon": 14.4652,
+   "region": "campania"
+  },
   "Santa Maria a Vico, Caserta, Campania, Italia": {
    "lat": 41.0269,
    "lon": 14.4652,
@@ -1107,6 +1178,16 @@
    "region": "campania"
   },
   "Santa Maria a Vico, Via Maraniello 11": {
+   "lat": 41.0269,
+   "lon": 14.4652,
+   "region": "campania"
+  },
+  "Santa Maria a Vico, Via Maraniello 13": {
+   "lat": 41.0269,
+   "lon": 14.4652,
+   "region": "campania"
+  },
+  "Santa Maria a Vico, Via Sant'Apollonia": {
    "lat": 41.0269,
    "lon": 14.4652,
    "region": "campania"
