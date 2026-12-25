@@ -21,7 +21,12 @@ import PS from "@daviddef/archive-kit/data/public-sources.json";
 import { isLiving as isLivingKit, isHeldOut as isHeldOutKit } from "@daviddef/archive-kit/lib/person.js";
 import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
-import { storyOf, hasStory, GRADE_SAY } from "@daviddef/archive-kit/lib/personstory.js";
+import { storyOf, hasStory, GRADE_SAY, eventsAroundStops } from "@daviddef/archive-kit/lib/personstory.js";
+import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
+import atlasSlice from "../../../../data/tree-page/atlas-data.json";
+import atlasEvents from "../../data/atlas-events.json";
+import snapshots from "../../data/snapshots.json";
 import rootsLinks from "../../../public/roots-links.json";
 import directLine from "../../data/direct-line.json";
 import corrections from "../../data/corrections.json";
@@ -196,6 +201,32 @@ const STORY = p.living ? [] : storyOf(CHAPTERS, FAM, [], { b: yearIf(p.b), d: ye
 const inRoots = !p.living && (rootsLinks.people || []).includes(p.slug);
 const hasSpouse = !!(FAM && FAM.spouses.length);
 const STORYMODE = !p.living && (hasStory(STORY) || hasSpouse || inRoots);
+
+/* WHAT WAS HAPPENING AROUND THEM (kit #world; the standard of 25 December 2026). The mass-death events the Record Atlas dates and places at somewhere this person
+   is DATED at, in the years they could have been there (eventsAroundStops). Only a place with a plain date counts (the same test the «at the time» notes use: «1865»,
+   «23 Jan 1865», not «c. 1845» or «before 1865»): the birth place at the birth year, each register event's place at its date, the death place at the death year. The
+   first stop starts at the first date held, not at an assumed birth; the window ends at the death year only when the death PLACE is held, else at the last dated place,
+   so nobody is placed where the record does not put them. Never for a living person: nothing is computed for them, and the slot is not passed. Story mode only (the kit
+   draws the section there). The events themselves are site/src/data/atlas-events.json, built by the kit's tools/build_atlas_events.py and checked by check:atlas-events. */
+const datedAt = (place, date) => {
+  const y = place && date ? plainYear(dayFirst(date), yearOf(dayFirst(date))) : null;
+  const name = clean(place).split(",")[0].trim();   // «Brisbane (church of Holy Cross)» is Brisbane
+  return y && name ? { name, year: y } : null;
+};
+const WORLD = (() => {
+  if (p.living || !STORYMODE) return [];
+  const pts = [datedAt(p.bp, p.b), ...(p.events || []).map((e) => datedAt(e.place, e.date)), datedAt(p.dp, p.d)].filter(Boolean)
+    .map((s, i) => ({ ...s, i })).sort((a, b) => a.year - b.year || a.i - b.i);
+  if (!pts.length) return [];
+  const stops = [];
+  for (const s of pts) if (!stops.length || stops[stops.length - 1].name !== s.name) stops.push({ name: s.name, from: s.year });
+  const death = datedAt(p.dp, p.d);
+  return eventsAroundStops(stops, stops[0].from, death ? death.year : pts[pts.length - 1].year, atlasSlice, atlasEvents);
+})();
+
+/* THE REGISTER PAGES THEMSELVES, beside the person (the standard of 25 December 2026; Blažević's section, now in every archive): the cropped record the kit's
+   tools/snapshots.py built, for the people whose reading it supports (snapshots.bySlug). Never for a living person. */
+const SNAPS = p.living ? [] : (snapshots.bySlug[p.slug] || []).map((id) => snapshots.rows.find((s) => s.id === id)).filter(Boolean);
 if (STORYMODE && hasSpouse) {
   // the kit's stops have no place for a marriage: it is its own stop, before the death and what they left behind
   const at = STORY.findIndex((x) => ["death", "legacy", "about"].includes(x.key));
@@ -360,6 +391,8 @@ const dek = p.living
       </Fragment>
     ) : null}
 
+    {STORYMODE && WORLD.length > 0 ? <Fragment slot="world"><PersonWorldAround events={WORLD} name={clean(p.name).split(" ")[0]} /></Fragment> : null}
+
     {mine.length ? (
       <Fragment slot="media">
         <div class="pp-row">
@@ -375,6 +408,14 @@ const dek = p.living
           ))}
         </div>
       </Fragment>
+    ) : null}
+
+    {SNAPS.length > 0 ? (
+      <PersonSection kind="more" title="The register pages themselves">
+        <div class="lab">{`${SNAPS.length} ${SNAPS.length === 1 ? "page" : "pages"} kept`}</div>
+        <p class="small">The page as it was read, with the volume and where in it. <a href={u("/snapshots/")}>What a snapshot is and is not →</a></p>
+        {SNAPS.map((s) => <Snapshot s={s} compact u={u} />)}
+      </PersonSection>
     ) : null}
 
     {ownHouse ? (
