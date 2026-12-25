@@ -1,224 +1,230 @@
 {
- "why": "Joins a human has read twice. Each entry carries its reason; a record that does not exist stops the build; a join that would make anyone their own ancestor is refused. See the comment in tools/build_people.py.",
- "joins": [
-  {
-   "kind": "child-head",
-   "child": "matteo-falco-francesca-crisci|Angela Falco",
-   "head": "crescenzo-rivetti-angela-falco|Angela Falco",
-   "reason": "The widow's own death row names her parents as Matteo Falco and Francesca Crisci; she died 17 Oct 1822."
-  },
-  {
-   "kind": "child-head",
-   "child": "pasquale-falco-chiara-rivetti|Anna Falco",
-   "head": "arcangelo-crisci-anna-falco|Anna Falco",
-   "reason": "The wife's death row names Pasquale Falco and Chiara Rivetti as her parents; she died 23 Aug 1820."
-  },
-  {
-   "kind": "child-head",
-   "child": "antonio-annecchino-maria-guida|Carmine Annecchino (of Antonio, d. 1838)",
-   "head": "carmine-annecchino-rosa-ceglia|Carmine Annecchino (of Antonio, d. 1838)",
-   "reason": "The husband's death row names Antonio Annecchino and Maria Guida as his parents; he died 8 Aug 1838."
-  },
-  {
-   "kind": "child-head",
-   "child": "nicola-rivetti-anna-di-ruggio|Carmine Rivetti",
-   "head": "carmine-rivetti-giustina-morgillo|Carmine Rivetti",
-   "reason": "One act, two households: the child's death row reads «marito di Giustina Morgillo»; he died 15 Sep 1821."
-  },
-  {
-   "kind": "child-head",
-   "child": "giuseppe-falco-antonia-di-guida|Francesca Falco (of Giuseppe, 1812-1876)",
-   "head": "raffaele-crisci-francesca-falco|Francesca Falco",
-   "reason": "The wife's death row names Giuseppe Falco and Antonia di Guida as her parents; she died 8 Jun 1876."
-  },
-  {
-   "kind": "child-head",
-   "child": "giuseppe-falco-antonia-di-guida|Giovanna Falco",
-   "head": "aniello-crisci-giovanna-falco|Giovanna Falco",
-   "reason": "The wife's death row names Giuseppe Falco and Antonia di Guida as her parents; she died 14 Oct 1872."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Giuseppe Falco (of Rosa Zimbardo)",
-   "head": "giuseppe-falco-rosa-zimbardo|Giuseppe Falco (of Rosa Zimbardo)",
-   "reason": "Morti 1882, act 34: «dal fu Vincenzo … e dalla fu Andreana Crisci … marito di Rosa Zimbardo»; he died 3 May 1882."
-  },
-  {
-   "kind": "child-head",
-   "child": "giuseppe-falco-rosa-sossi|Maria Falco",
-   "head": "francesco-quotolo-maria-falco|Maria Falco",
-   "reason": "One act, two households: «figlia delli fu Giuseppe Falco e Rosa Sossi, vedova di Francesco Quotolo»; she died 24 Jul 1817."
-  },
-  {
-   "kind": "child-head",
-   "child": "pasquale-falco-chiara-rivetti|Maria Falco",
-   "head": "alfonso-diglio-maria-falco|Maria Falco",
-   "reason": "The wife's death row names Pasquale Falco and Chiara Rivetti as her parents; she died 25 Apr 1826."
-  },
-  {
-   "kind": "child-head",
-   "child": "francesco-falco-raffaela-falco|Pasquale Falco (the second, 1839-1883)",
-   "head": "pasquale-falco-maria-amalia-guida|Pasquale Falco",
-   "reason": "Morti 1883, act 60: «dal fu Francesco … e dalla fu Raffaela Falco … marito di Maria Amalia Guido»; he died 26 Sep 1883."
-  },
-  {
-   "kind": "tree-register",
-   "tree": 4506158,
-   "record": "carmine-annecchino-maria-carfora|Carmine Annecchino",
-   "reason": "The tree's Carmine is the father of the tree's Filomena and Giacomo; the register's Carmine heads the household whose children include that Filomena (already joined) and a Giacomo. The tree carries no dates, so nothing could be counted."
-  },
-  {
-   "kind": "child-head",
-   "child": "sabatino-annecchino-mariantonia-carfora|Carmine Annecchino (of Antonio, d. 1838)",
-   "head": "carmine-annecchino-rosa-ceglia|Carmine Annecchino (of Antonio, d. 1838)",
-   "reason": "Both rows carry the same death act (Forchia Morti 1838 act 20, 8 Aug 1838): he is the «grandfather» named in his son Sabatino's marriage dossier of 1860, whose papers include that extract."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Luigi (Aloysius) Falco",
-   "head": "luigi-falco-carolina-cimmino|Luigi Falco (of Carolina Cimmino)",
-   "reason": "Born 21 Dec 1819 to Vincenzo Falco and Andreana Crisci; married Carolina Cimmino of the Capodiconca on 13 Aug 1851; died 16 Dec 1864 «marito di Carolina Cimmino». The Nati of 1858, 1859 and 1862 name a Luigi Falco, contadino, whose wife is Carolina Cimmino of the Capodiconca — the same wife, the same street, the right age. The join rests on the wife and the street, not on the forename."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Stanislao Falco",
-   "head": "stanislao-falco-filomena-di-lucia|Stanislao Falco (of Filomena di Lucia)",
-   "reason": "Nati 1864, act 16: «STANISLAO FALCO figlio di Vincenzo, di anni ventiquattro … sartore … da Filomena di Lucia sua moglie» — the filiation, the age (24, as at his marriage of 19 Sep 1861) and the wife's name agree with the household's Stanislao, born 9 Sep 1838."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Andrea Falco",
-   "head": "andrea-falco-maria-carmela-buono|Andrea Falco (of Maria Carmela Buono)",
-   "reason": "The household's Andrea married Maria Carmela Buono on 24 May 1846 (civil; church 21 May); the Nati of 1857 and 1861 name an Andrea Falco, calessiere, married to Carmela Bruno/Buono, on the Camellara. The join rests on the husband's and wife's names together; no act yet says «figlio di Vincenzo» of the calessiere himself. CONFIRMED BY HIS DEATH ACT, 15 March 1901 (Morti 1901 Parte I act 19): «Andrea Falco, di anni settantanove, possidente … dal fu Vincenzo … e dalla fu Andreana Crisci … marito di Carmela Buono» — the filiation the join lacked, with the wife's name and an age that is exact for 1 December 1821."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Sara Falco",
-   "head": "antonio-mauro-sara-falco|Sara Falco",
-   "reason": "Her marriage act of 14 Feb 1855 and her death act of 22 Oct 1886 («moglie di Antonio Mauro», «dal fu Vincenzo … e dalla fu Andreana Crisci»); the Nati of 1858 and 1863 name Sara Falco as the mother of Antonio Mauro's children."
-  },
-  {
-   "kind": "child-head",
-   "child": "giuseppe-falco-gelsomina-vigliotta|Pasqua Falco",
-   "head": "angelo-majone-pasqua-falco|Pasqua Falco",
-   "reason": "Her marriage act of 9 Sep 1856 («Angelo Majone … e Pasqua Falco … figlia di Giuseppe Falco»), and the margin of her own birth act (30 Dec 1880, second marriage to Pasquale Carfora); the Nati of 1858, 1860 and 1864 name Pasqua Falco as the mother of Angelo Majone's children, on the Camellara."
-  },
-  {
-   "kind": "child-head",
-   "child": "giuseppe-falco-antonia-di-guida|Maria Falco (of Giuseppe, d. 1871)",
-   "head": "raffaele-morgillo-maria-falco|Maria Falco (wife of Raffaele Morgillo)",
-   "reason": "Her death act of 2 Oct 1871: «Maria Falco, di anni cinquantatre, moglie di Raffaele Morgillo … figlia di Giuseppe e della fu Antonia Guida», Arienzo. The Nati of 1859, 1861 and 1863 name a Maria Falco, forty or thirty-six, wife of a Raffaele Morgillo, colono — the same couple of names in the same town, at the right age (b. c.1818). The join rests on the name pair and the age; no single act names both her parents and her husband."
-  },
-  {
-   "kind": "child-head",
-   "child": "raffaele-falco-angela-rosa-morgillo|Carmine Antonio (Carminantonio) Falco",
-   "head": "carmine-antonio-falco-giovanna-arricale|Carmine Antonio (Carminantonio) Falco",
-   "reason": "Nati 1850 act 52: Carmine Antonio, born 10 Jul 1850 to Raffaele Falco and Angela [Rosa] Morgillo of strada Camellara; the margin of his own birth act records his marriage to Giovanna Arricale on 18 Nov 1872 — the marriage of the household's head."
-  },
-  {
-   "kind": "child-head",
-   "child": "angelo-falco-annamaria-cimmino-corso-caudino|Giovanbattista Falco (of Angelo, b. 1852)",
-   "head": "giovanbattista-falco-costanza-zimbardo|Giovanbattista Falco (of Corso Caudino)",
-   "reason": "Nati 1852 act 78: Giovanni Battista, son of Angelo Falco and Maria Cimmino; the margin of his birth act records his marriage to Maria Costanza Zimbardo on 3 Jul 1876 — the household's wife, whose own 1853 birth act carries the same marriage."
-  },
-  {
-   "kind": "child-head",
-   "child": "luigi-falco-carolina-cimmino|Carmine Falco (of Luigi, b. 1852)",
-   "head": "carmino-falco-giovanna-pellone|Carmino Falco (of Corso Caudino)",
-   "reason": "Nati 1852 act 9: Carmine, son of Luigi Falco and Carolina Cimmino; the margin of his birth act records his marriage to Giovanna Pellone on 19 Aug 1875 — the household's wife (b. 1855)."
-  },
-  {
-   "kind": "child-head",
-   "child": "francesco-falco-raffaela-falco|Gioacchino Falco (of Francescantonio, b. 1842)",
-   "head": "gioacchino-falco-andreana-crisci|Gioacchino Falco (of via Orticelli)",
-   "reason": "Nati 1842 act 4: Gioacchino, son of Francesco Falco and Raffaela Falco; the margin of his birth act records his marriage to Andreana Crisci on 16 Nov 1874 — the household of Gioacchino Falco and Andreana Crisci."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Angelo Falco (Angelandrea, b. 1826)",
-   "head": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Corso Caudino)",
-   "reason": "Arienzo processetto 1847, bundle 3: the civil promise of 29 Mar 1847 names «Angelandrea Falco, figlio di Vincenzo Falco e di Andreana Crisci» marrying Maria Cimmino, and the notarial consents of 1 Mar 1847 name the same groom «Angelo … di Vincenzo e di Andreana Crisci». Maria Cimmino (b. 10 May 1824) is the wife of the Corso Caudino house, whose first child was born 11 months later (Nati 1848 act 10). Settles work-list row 111."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Angelo Falco",
-   "head": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Corso Caudino)",
-   "reason": "Arienzo processetto 1847, bundle 3: the civil promise of 29 Mar 1847 names «Angelandrea Falco, figlio di Vincenzo Falco e di Andreana Crisci» marrying Maria Cimmino, and the notarial consents of 1 Mar 1847 name the same groom «Angelo … di Vincenzo e di Andreana Crisci». Maria Cimmino (b. 10 May 1824) is the wife of the Corso Caudino house, whose first child was born 11 months later (Nati 1848 act 10). Settles work-list row 111."
-  },
-  {
-   "kind": "child-head",
-   "child": "crescenzo-falco-angela-maria-morgillo|Angelo Falco (of Crescenzo, b. 1862)",
-   "head": "angelo-falco-vincenza-de-lucia|Angelo Falco",
-   "reason": "Nati 1862 act 35: Angelo, b. 27 Mar 1862 to Crescenzo Falco and Maria Morgillo. The Arienzo births of 1900-1910 name an Angelo Falco, contadino, aged 35 (1900), 37 (1902), 45 (1906) and 48 (1910), husband of Vincenza de Lucia; the family tree gives this Angelo as b. 1862, son of Crescenzo and Maria Morgillo, with a son Crescenzo Francesco — named for his paternal grandfather, as the custom runs. Ages are guesses; no act yet names Angelo's parents."
-  },
-  {
-   "kind": "child-head",
-   "child": "carmine-antonio-falco-giovanna-arricale|Raffaele Falco",
-   "head": "raffaele-falco-costanza-maione|Raffaele Falco",
-   "reason": "Nati 1873 act 39: Raffaele, b. 6 Apr 1873 to Carminantonio Falco and Giovanna Arricale. The births of 1898 and 1904 name a Raffaele Falco, contadino, aged 25 and 31, husband of Costanza Maione; the family tree gives Raffaele b. 6 Apr 1873 as husband of Constanza Maione. No marriage act has been read for this couple."
-  },
-  {
-   "kind": "child-head",
-   "child": "crescenzo-falco-angela-maria-morgillo|Giovanni Falco (of Crescenzo, b. 1850)",
-   "head": "giovanni-falco-giuseppa-martone|Giovanni Falco (of via Orticelli)",
-   "reason": "Nati 1850 act 22: Giovanni, b. 5 Mar 1850 to Crescenzo Falco and Maria Morgillo; margin: his marriage of 23 Sep 1877. Matrimoni 1877 act 20 (23 Sep 1877): groom Giovanni Falco, 27, son of Crescenzo and Maria Morgillo, bride Giuseppa Martone — the wife of this household."
-  },
-  {
-   "kind": "child-head",
-   "child": "angelo-falco-annamaria-cimmino-corso-caudino|Clemente Falco (of Angelo, b. c.1858)",
-   "head": "clemente-falco-gaetana-crispo|Clemente Falco (of Corso Caudino)",
-   "reason": "Nati 1858 act 31: Clemente, b. 28 Feb 1858 to Angelo Falco and Maria Cimmino; margin: his marriage of 21 Jun 1880. Matrimoni 1880 act 9 (21 Jun 1880): groom Clemente Falco, 22, son of Angelo and Maria Cimmino, bride Maria Clementina Gaetana Crispo — the wife of this household."
-  },
-  {
-   "kind": "tree-register",
-   "tree": 4512473,
-   "record": "gioacchino-falco-strada-camellara|Matteo Falco (d. 1880)",
-   "reason": "The register's Matteo Falco died at Arienzo on 7 April 1880 (Morti 1880 act 31), son of the late Gioacchino Falco and the late Vittoria Cimmino, husband of Agnese di Lucio, aged seventy-three — so born about 1807. The tree's Matteo Falco was born 1807, died 7 April 1880 at Arienzo, son of Gioacchino Falco and Vittoria Cimmino, husband of Agnese di Lucia. The day, the place, both parents' names, the wife's name and the age all agree, and nothing in either record contradicts the other. The builder did not join them because the register's name carries a qualifier and the household's father is a second record of the tree's Gioacchino, so no name test could count. Not the Matteo Falco of the Contrada Camellara (b. 1810, d. 12 Dec 1867, husband of Alessandra Crisci)."
-  },
-  {
-   "kind": "child-head",
-   "child": "raffaele-falco-costanza-maione|Carmine Antonio (Carminantonio) Falco (of Raffaele, b. 1901)",
-   "head": "carmine-antonio-falco-filomena-annecchino|Carmine Antonio (Carminantonio) Falco",
-   "reason": "Nascite 1901 Parte I act 8 (declared 13 Jan 1901): Carminantonio, born 11 Jan 1901 at Arienzo, via Camellara, to Raffaele Falco, contadino, and Costanza Maione. The Italian passport of Carminantonio Falco of Forchia (Questura di Benevento, 5 Aug 1976) gives his birth as Arienzo, 11/1/1901: the day and the town of this act, and a name that is the paternal grandfather's. The passport entry is the one already read and published in his own house. The act names no later event."
-  },
-  {
-   "kind": "child-head",
-   "child": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Vincenzo, b. 1880)",
-   "head": "angelo-falco-maria-luigia-gagliardi|Angelo Falco",
-   "reason": "Matrimoni 1905 Parte I act 33 (16 Nov 1905): Falco Angelo, 24, calzolaio, born at Arienzo, son of the late Vincenzo and of Angela Pellone, married Gagliardi Maria Luigia, 24, daughter of Carmine and Maria Grazia De Lucia; the banns of 2 Sep 1905 (Pubblicazioni 1905 act 33) tie the groom to the birth of 24 Dec 1880 by his parents' names, the dead father and the age. The head of the house Angelo Falco & Maria Luigia Gagliardi is the husband of a Maria Luigia Gagliardi, and their daughter Angela was born on 12 Oct 1906, eleven months after the wedding (Nascite 1906 act 94, delegated reading, not yet re-opened). The wife's three names are the tie; no later event is claimed."
-  },
-  {
-   "kind": "split",
-   "tree": "4512427",
-   "record": "luigi-falco-maria-perrotta|Filomena Crisci (of Antonio Crisci and Barbera Falco, bride in 1906)",
-   "reason": "The tree's Filomena Falco (Crisci), born 1839 to Matteo Falco and Alessandra Crisci, married Antonio Crisci, 45, son of Arcangelo (Matrimoni 1870 act 19). The bride of Pubblicazioni 1906 Parte I act 21 is Crisci Filomena, 20, daughter of the late Antonio Crisci and of the living Barbara Falco of Maddaloni: a different mother, a different generation, and a different Antonio (the father of the Barbera Falco union is 28 in 1877, son of Francesco). forms() lets «Filomena Falco (Crisci)» answer to «Filomena Crisci»; this entry stops the name-alone pass from joining them."
-  },
-  {
-   "kind": "child-head",
-   "recordedAs": "grandparent",
-   "child": "sabatino-annecchino-mariantonia-carfora|Rosa Ceglia",
-   "head": "carmine-annecchino-rosa-ceglia|Rosa Ceglia",
-   "reason": "Rosa Ceglia died 4 April 1852 at Forchia. Her own household (Carmine Annecchino and Rosa Ceglia) holds that death, with her as the mother of Sabatino; her son Sabatino's household names her as the grandmother (the death window before the marriage of 21 January 1860, and the same death of 4 April 1852 at Forchia). Same name, same death date and place, and her husband's two records are already joined the same way. The record in Sabatino's house is a grandmother, not a child, so it is marked recordedAs: grandparent and sets no child edge."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Pasquale Falco",
-   "head": "pasquale-falco-chiara-rivetti|Pasquale Falco",
-   "recordedAs": "grandparent",
-   "reason": "Named in Vincenzo's house as the groom's father: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
-  },
-  {
-   "kind": "child-head",
-   "child": "vincenzo-falco-andreana-crisci|Chiara Rivetti",
-   "head": "pasquale-falco-chiara-rivetti|Chiara (Clara) Rivetti",
-   "recordedAs": "grandparent",
-   "reason": "Named in Vincenzo's house as the groom's mother: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
-  },
-  {
-   "kind": "split",
-   "tree": "4512549",
-   "record": "antonio-falco-vincenza-della-zorca|Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
-   "reason": "The tree's Gelsomina Falco, born 17 Jan 1858 at Santa Maria a Vico, is the daughter of Domenico Falco and Mariantonia Frasca. The bride of Matrimoni 1875 act 13 (18 Apr 1875) is Gelsomina Falco, 22 by the clerk, daughter of Antonio and Vincenza della Torca, both living, and her husband is Aniello Daddio. The act names different parents, so the name alone does not join them. Nothing read says they are one woman, and nothing says they are two; the question stays open."
-  }
- ]
+  "why": "Joins a human has read twice. Each entry carries its reason; a record that does not exist stops the build; a join that would make anyone their own ancestor is refused. See the comment in tools/build_people.py.",
+  "joins": [
+    {
+      "kind": "child-head",
+      "child": "matteo-falco-francesca-crisci|Angela Falco",
+      "head": "crescenzo-rivetti-angela-falco|Angela Falco",
+      "reason": "The widow's own death row names her parents as Matteo Falco and Francesca Crisci; she died 17 Oct 1822."
+    },
+    {
+      "kind": "child-head",
+      "child": "pasquale-falco-chiara-rivetti|Anna Falco",
+      "head": "arcangelo-crisci-anna-falco|Anna Falco",
+      "reason": "The wife's death row names Pasquale Falco and Chiara Rivetti as her parents; she died 23 Aug 1820."
+    },
+    {
+      "kind": "child-head",
+      "child": "antonio-annecchino-maria-guida|Carmine Annecchino (of Antonio, d. 1838)",
+      "head": "carmine-annecchino-rosa-ceglia|Carmine Annecchino (of Antonio, d. 1838)",
+      "reason": "The husband's death row names Antonio Annecchino and Maria Guida as his parents; he died 8 Aug 1838."
+    },
+    {
+      "kind": "child-head",
+      "child": "nicola-rivetti-anna-di-ruggio|Carmine Rivetti",
+      "head": "carmine-rivetti-giustina-morgillo|Carmine Rivetti",
+      "reason": "One act, two households: the child's death row reads «marito di Giustina Morgillo»; he died 15 Sep 1821."
+    },
+    {
+      "kind": "child-head",
+      "child": "giuseppe-falco-antonia-di-guida|Francesca Falco (of Giuseppe, 1812-1876)",
+      "head": "raffaele-crisci-francesca-falco|Francesca Falco",
+      "reason": "The wife's death row names Giuseppe Falco and Antonia di Guida as her parents; she died 8 Jun 1876."
+    },
+    {
+      "kind": "child-head",
+      "child": "giuseppe-falco-antonia-di-guida|Giovanna Falco",
+      "head": "aniello-crisci-giovanna-falco|Giovanna Falco",
+      "reason": "The wife's death row names Giuseppe Falco and Antonia di Guida as her parents; she died 14 Oct 1872."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Giuseppe Falco (of Rosa Zimbardo)",
+      "head": "giuseppe-falco-rosa-zimbardo|Giuseppe Falco (of Rosa Zimbardo)",
+      "reason": "Morti 1882, act 34: «dal fu Vincenzo … e dalla fu Andreana Crisci … marito di Rosa Zimbardo»; he died 3 May 1882."
+    },
+    {
+      "kind": "child-head",
+      "child": "giuseppe-falco-rosa-sossi|Maria Falco",
+      "head": "francesco-quotolo-maria-falco|Maria Falco",
+      "reason": "One act, two households: «figlia delli fu Giuseppe Falco e Rosa Sossi, vedova di Francesco Quotolo»; she died 24 Jul 1817."
+    },
+    {
+      "kind": "child-head",
+      "child": "pasquale-falco-chiara-rivetti|Maria Falco",
+      "head": "alfonso-diglio-maria-falco|Maria Falco",
+      "reason": "The wife's death row names Pasquale Falco and Chiara Rivetti as her parents; she died 25 Apr 1826."
+    },
+    {
+      "kind": "child-head",
+      "child": "francesco-falco-raffaela-falco|Pasquale Falco (the second, 1839-1883)",
+      "head": "pasquale-falco-maria-amalia-guida|Pasquale Falco",
+      "reason": "Morti 1883, act 60: «dal fu Francesco … e dalla fu Raffaela Falco … marito di Maria Amalia Guido»; he died 26 Sep 1883."
+    },
+    {
+      "kind": "tree-register",
+      "tree": 4506158,
+      "record": "carmine-annecchino-maria-carfora|Carmine Annecchino",
+      "reason": "The tree's Carmine is the father of the tree's Filomena and Giacomo; the register's Carmine heads the household whose children include that Filomena (already joined) and a Giacomo. The tree carries no dates, so nothing could be counted."
+    },
+    {
+      "kind": "child-head",
+      "child": "sabatino-annecchino-mariantonia-carfora|Carmine Annecchino (of Antonio, d. 1838)",
+      "head": "carmine-annecchino-rosa-ceglia|Carmine Annecchino (of Antonio, d. 1838)",
+      "reason": "Both rows carry the same death act (Forchia Morti 1838 act 20, 8 Aug 1838): he is the «grandfather» named in his son Sabatino's marriage dossier of 1860, whose papers include that extract."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Luigi (Aloysius) Falco",
+      "head": "luigi-falco-carolina-cimmino|Luigi Falco (of Carolina Cimmino)",
+      "reason": "Born 21 Dec 1819 to Vincenzo Falco and Andreana Crisci; married Carolina Cimmino of the Capodiconca on 13 Aug 1851; died 16 Dec 1864 «marito di Carolina Cimmino». The Nati of 1858, 1859 and 1862 name a Luigi Falco, contadino, whose wife is Carolina Cimmino of the Capodiconca — the same wife, the same street, the right age. The join rests on the wife and the street, not on the forename."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Stanislao Falco",
+      "head": "stanislao-falco-filomena-di-lucia|Stanislao Falco (of Filomena di Lucia)",
+      "reason": "Nati 1864, act 16: «STANISLAO FALCO figlio di Vincenzo, di anni ventiquattro … sartore … da Filomena di Lucia sua moglie» — the filiation, the age (24, as at his marriage of 19 Sep 1861) and the wife's name agree with the household's Stanislao, born 9 Sep 1838."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Andrea Falco",
+      "head": "andrea-falco-maria-carmela-buono|Andrea Falco (of Maria Carmela Buono)",
+      "reason": "The household's Andrea married Maria Carmela Buono on 24 May 1846 (civil; church 21 May); the Nati of 1857 and 1861 name an Andrea Falco, calessiere, married to Carmela Bruno/Buono, on the Camellara. The join rests on the husband's and wife's names together; no act yet says «figlio di Vincenzo» of the calessiere himself. CONFIRMED BY HIS DEATH ACT, 15 March 1901 (Morti 1901 Parte I act 19): «Andrea Falco, di anni settantanove, possidente … dal fu Vincenzo … e dalla fu Andreana Crisci … marito di Carmela Buono» — the filiation the join lacked, with the wife's name and an age that is exact for 1 December 1821."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Sara Falco",
+      "head": "antonio-mauro-sara-falco|Sara Falco",
+      "reason": "Her marriage act of 14 Feb 1855 and her death act of 22 Oct 1886 («moglie di Antonio Mauro», «dal fu Vincenzo … e dalla fu Andreana Crisci»); the Nati of 1858 and 1863 name Sara Falco as the mother of Antonio Mauro's children."
+    },
+    {
+      "kind": "child-head",
+      "child": "giuseppe-falco-gelsomina-vigliotta|Pasqua Falco",
+      "head": "angelo-majone-pasqua-falco|Pasqua Falco",
+      "reason": "Her marriage act of 9 Sep 1856 («Angelo Majone … e Pasqua Falco … figlia di Giuseppe Falco»), and the margin of her own birth act (30 Dec 1880, second marriage to Pasquale Carfora); the Nati of 1858, 1860 and 1864 name Pasqua Falco as the mother of Angelo Majone's children, on the Camellara."
+    },
+    {
+      "kind": "child-head",
+      "child": "giuseppe-falco-antonia-di-guida|Maria Falco (of Giuseppe, d. 1871)",
+      "head": "raffaele-morgillo-maria-falco|Maria Falco (wife of Raffaele Morgillo)",
+      "reason": "Her death act of 2 Oct 1871: «Maria Falco, di anni cinquantatre, moglie di Raffaele Morgillo … figlia di Giuseppe e della fu Antonia Guida», Arienzo. The Nati of 1859, 1861 and 1863 name a Maria Falco, forty or thirty-six, wife of a Raffaele Morgillo, colono — the same couple of names in the same town, at the right age (b. c.1818). The join rests on the name pair and the age; no single act names both her parents and her husband."
+    },
+    {
+      "kind": "child-head",
+      "child": "raffaele-falco-angela-rosa-morgillo|Carmine Antonio (Carminantonio) Falco",
+      "head": "carmine-antonio-falco-giovanna-arricale|Carmine Antonio (Carminantonio) Falco",
+      "reason": "Nati 1850 act 52: Carmine Antonio, born 10 Jul 1850 to Raffaele Falco and Angela [Rosa] Morgillo of strada Camellara; the margin of his own birth act records his marriage to Giovanna Arricale on 18 Nov 1872 — the marriage of the household's head."
+    },
+    {
+      "kind": "child-head",
+      "child": "angelo-falco-annamaria-cimmino-corso-caudino|Giovanbattista Falco (of Angelo, b. 1852)",
+      "head": "giovanbattista-falco-costanza-zimbardo|Giovanbattista Falco (of Corso Caudino)",
+      "reason": "Nati 1852 act 78: Giovanni Battista, son of Angelo Falco and Maria Cimmino; the margin of his birth act records his marriage to Maria Costanza Zimbardo on 3 Jul 1876 — the household's wife, whose own 1853 birth act carries the same marriage."
+    },
+    {
+      "kind": "child-head",
+      "child": "luigi-falco-carolina-cimmino|Carmine Falco (of Luigi, b. 1852)",
+      "head": "carmino-falco-giovanna-pellone|Carmino Falco (of Corso Caudino)",
+      "reason": "Nati 1852 act 9: Carmine, son of Luigi Falco and Carolina Cimmino; the margin of his birth act records his marriage to Giovanna Pellone on 19 Aug 1875 — the household's wife (b. 1855)."
+    },
+    {
+      "kind": "child-head",
+      "child": "francesco-falco-raffaela-falco|Gioacchino Falco (of Francescantonio, b. 1842)",
+      "head": "gioacchino-falco-andreana-crisci|Gioacchino Falco (of via Orticelli)",
+      "reason": "Nati 1842 act 4: Gioacchino, son of Francesco Falco and Raffaela Falco; the margin of his birth act records his marriage to Andreana Crisci on 16 Nov 1874 — the household of Gioacchino Falco and Andreana Crisci."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Angelo Falco (Angelandrea, b. 1826)",
+      "head": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Corso Caudino)",
+      "reason": "Arienzo processetto 1847, bundle 3: the civil promise of 29 Mar 1847 names «Angelandrea Falco, figlio di Vincenzo Falco e di Andreana Crisci» marrying Maria Cimmino, and the notarial consents of 1 Mar 1847 name the same groom «Angelo … di Vincenzo e di Andreana Crisci». Maria Cimmino (b. 10 May 1824) is the wife of the Corso Caudino house, whose first child was born 11 months later (Nati 1848 act 10). Settles work-list row 111."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Angelo Falco",
+      "head": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Corso Caudino)",
+      "reason": "Arienzo processetto 1847, bundle 3: the civil promise of 29 Mar 1847 names «Angelandrea Falco, figlio di Vincenzo Falco e di Andreana Crisci» marrying Maria Cimmino, and the notarial consents of 1 Mar 1847 name the same groom «Angelo … di Vincenzo e di Andreana Crisci». Maria Cimmino (b. 10 May 1824) is the wife of the Corso Caudino house, whose first child was born 11 months later (Nati 1848 act 10). Settles work-list row 111."
+    },
+    {
+      "kind": "child-head",
+      "child": "crescenzo-falco-angela-maria-morgillo|Angelo Falco (of Crescenzo, b. 1862)",
+      "head": "angelo-falco-vincenza-de-lucia|Angelo Falco",
+      "reason": "Nati 1862 act 35: Angelo, b. 27 Mar 1862 to Crescenzo Falco and Maria Morgillo. The Arienzo births of 1900-1910 name an Angelo Falco, contadino, aged 35 (1900), 37 (1902), 45 (1906) and 48 (1910), husband of Vincenza de Lucia; the family tree gives this Angelo as b. 1862, son of Crescenzo and Maria Morgillo, with a son Crescenzo Francesco — named for his paternal grandfather, as the custom runs. Ages are guesses; no act yet names Angelo's parents."
+    },
+    {
+      "kind": "child-head",
+      "child": "carmine-antonio-falco-giovanna-arricale|Raffaele Falco",
+      "head": "raffaele-falco-costanza-maione|Raffaele Falco",
+      "reason": "Nati 1873 act 39: Raffaele, b. 6 Apr 1873 to Carminantonio Falco and Giovanna Arricale. The births of 1898 and 1904 name a Raffaele Falco, contadino, aged 25 and 31, husband of Costanza Maione; the family tree gives Raffaele b. 6 Apr 1873 as husband of Constanza Maione. No marriage act has been read for this couple."
+    },
+    {
+      "kind": "child-head",
+      "child": "crescenzo-falco-angela-maria-morgillo|Giovanni Falco (of Crescenzo, b. 1850)",
+      "head": "giovanni-falco-giuseppa-martone|Giovanni Falco (of via Orticelli)",
+      "reason": "Nati 1850 act 22: Giovanni, b. 5 Mar 1850 to Crescenzo Falco and Maria Morgillo; margin: his marriage of 23 Sep 1877. Matrimoni 1877 act 20 (23 Sep 1877): groom Giovanni Falco, 27, son of Crescenzo and Maria Morgillo, bride Giuseppa Martone — the wife of this household."
+    },
+    {
+      "kind": "child-head",
+      "child": "angelo-falco-annamaria-cimmino-corso-caudino|Clemente Falco (of Angelo, b. c.1858)",
+      "head": "clemente-falco-gaetana-crispo|Clemente Falco (of Corso Caudino)",
+      "reason": "Nati 1858 act 31: Clemente, b. 28 Feb 1858 to Angelo Falco and Maria Cimmino; margin: his marriage of 21 Jun 1880. Matrimoni 1880 act 9 (21 Jun 1880): groom Clemente Falco, 22, son of Angelo and Maria Cimmino, bride Maria Clementina Gaetana Crispo — the wife of this household."
+    },
+    {
+      "kind": "tree-register",
+      "tree": 4512473,
+      "record": "gioacchino-falco-strada-camellara|Matteo Falco (d. 1880)",
+      "reason": "The register's Matteo Falco died at Arienzo on 7 April 1880 (Morti 1880 act 31), son of the late Gioacchino Falco and the late Vittoria Cimmino, husband of Agnese di Lucio, aged seventy-three — so born about 1807. The tree's Matteo Falco was born 1807, died 7 April 1880 at Arienzo, son of Gioacchino Falco and Vittoria Cimmino, husband of Agnese di Lucia. The day, the place, both parents' names, the wife's name and the age all agree, and nothing in either record contradicts the other. The builder did not join them because the register's name carries a qualifier and the household's father is a second record of the tree's Gioacchino, so no name test could count. Not the Matteo Falco of the Contrada Camellara (b. 1810, d. 12 Dec 1867, husband of Alessandra Crisci)."
+    },
+    {
+      "kind": "child-head",
+      "child": "raffaele-falco-costanza-maione|Carmine Antonio (Carminantonio) Falco (of Raffaele, b. 1901)",
+      "head": "carmine-antonio-falco-filomena-annecchino|Carmine Antonio (Carminantonio) Falco",
+      "reason": "Nascite 1901 Parte I act 8 (declared 13 Jan 1901): Carminantonio, born 11 Jan 1901 at Arienzo, via Camellara, to Raffaele Falco, contadino, and Costanza Maione. The Italian passport of Carminantonio Falco of Forchia (Questura di Benevento, 5 Aug 1976) gives his birth as Arienzo, 11/1/1901: the day and the town of this act, and a name that is the paternal grandfather's. The passport entry is the one already read and published in his own house. The act names no later event."
+    },
+    {
+      "kind": "child-head",
+      "child": "angelo-falco-annamaria-cimmino-corso-caudino|Angelo Falco (of Vincenzo, b. 1880)",
+      "head": "angelo-falco-maria-luigia-gagliardi|Angelo Falco",
+      "reason": "Matrimoni 1905 Parte I act 33 (16 Nov 1905): Falco Angelo, 24, calzolaio, born at Arienzo, son of the late Vincenzo and of Angela Pellone, married Gagliardi Maria Luigia, 24, daughter of Carmine and Maria Grazia De Lucia; the banns of 2 Sep 1905 (Pubblicazioni 1905 act 33) tie the groom to the birth of 24 Dec 1880 by his parents' names, the dead father and the age. The head of the house Angelo Falco & Maria Luigia Gagliardi is the husband of a Maria Luigia Gagliardi, and their daughter Angela was born on 12 Oct 1906, eleven months after the wedding (Nascite 1906 act 94, delegated reading, not yet re-opened). The wife's three names are the tie; no later event is claimed."
+    },
+    {
+      "kind": "split",
+      "tree": "4512427",
+      "record": "luigi-falco-maria-perrotta|Filomena Crisci (of Antonio Crisci and Barbera Falco, bride in 1906)",
+      "reason": "The tree's Filomena Falco (Crisci), born 1839 to Matteo Falco and Alessandra Crisci, married Antonio Crisci, 45, son of Arcangelo (Matrimoni 1870 act 19). The bride of Pubblicazioni 1906 Parte I act 21 is Crisci Filomena, 20, daughter of the late Antonio Crisci and of the living Barbara Falco of Maddaloni: a different mother, a different generation, and a different Antonio (the father of the Barbera Falco union is 28 in 1877, son of Francesco). forms() lets «Filomena Falco (Crisci)» answer to «Filomena Crisci»; this entry stops the name-alone pass from joining them."
+    },
+    {
+      "kind": "child-head",
+      "recordedAs": "grandparent",
+      "child": "sabatino-annecchino-mariantonia-carfora|Rosa Ceglia",
+      "head": "carmine-annecchino-rosa-ceglia|Rosa Ceglia",
+      "reason": "Rosa Ceglia died 4 April 1852 at Forchia. Her own household (Carmine Annecchino and Rosa Ceglia) holds that death, with her as the mother of Sabatino; her son Sabatino's household names her as the grandmother (the death window before the marriage of 21 January 1860, and the same death of 4 April 1852 at Forchia). Same name, same death date and place, and her husband's two records are already joined the same way. The record in Sabatino's house is a grandmother, not a child, so it is marked recordedAs: grandparent and sets no child edge."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Pasquale Falco",
+      "head": "pasquale-falco-chiara-rivetti|Pasquale Falco",
+      "recordedAs": "grandparent",
+      "reason": "Named in Vincenzo's house as the groom's father: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
+    },
+    {
+      "kind": "child-head",
+      "child": "vincenzo-falco-andreana-crisci|Chiara Rivetti",
+      "head": "pasquale-falco-chiara-rivetti|Chiara (Clara) Rivetti",
+      "recordedAs": "grandparent",
+      "reason": "Named in Vincenzo's house as the groom's mother: Vincenzo's civil marriage act of 15 Oct 1814 calls him son of Pasquale Falco and Chiara Rivetti, and his parish marriage reads «filium Paschalis, e Clarae Rivetta»."
+    },
+    {
+      "kind": "split",
+      "tree": "4512549",
+      "record": "antonio-falco-vincenza-della-zorca|Gelsomina Falco (of Antonio Falco & Vincenza della Zorca, m. 1875)",
+      "reason": "The tree's Gelsomina Falco, born 17 Jan 1858 at Santa Maria a Vico, is the daughter of Domenico Falco and Mariantonia Frasca. The bride of Matrimoni 1875 act 13 (18 Apr 1875) is Gelsomina Falco, 22 by the clerk, daughter of Antonio and Vincenza della Torca, both living, and her husband is Aniello Daddio. The act names different parents, so the name alone does not join them. Nothing read says they are one woman, and nothing says they are two; the question stays open."
+    },
+    {
+      "kind": "tree-register",
+      "tree": 4512538,
+      "record": "antonio-falco-carmela-guida|Maria Teresa Falco (of Antonio, b. 1874)",
+      "reason": "Joined automatically until 26 December 2026, on name and birth date, and split when a second Maria Teresa Falco entered the registers (the bride of Paolisi, daughter of the late Pasquale Falco and Angela Cioffi, banns of 1906), because the name no longer picked one person. The tree's Maria Teresa Falco was born 20 Sep 1874, a daughter of Antonio Falco and (Maria) Carmela di Guida; the register's Maria Teresa Falco of Antonio, born 1874, is a daughter of Antonio Falco and Carmela Guida in the same household. Birth date, father and mother all agree on both sides, and nothing in either record contradicts the other. The Paolisi bride has different parents and is not this woman."
+    }
+  ]
 }

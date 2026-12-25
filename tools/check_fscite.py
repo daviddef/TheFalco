@@ -35,7 +35,8 @@ import json, os, re, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TSV = {"MC55-FNT": "data/arienzo-fs-tribunale-images.tsv",
        "MC5R-M2Q": "data/smav-fs-tribunale-images.tsv",
-       "MC5R-Q23": "data/smav-q23-tribunale-images.tsv"}
+       "MC5R-Q23": "data/smav-q23-tribunale-images.tsv",
+       "MC55-BM9": "data/arienzo-bm9-fs-tribunale-images.tsv"}
 
 ark_of, img_of = {}, {}
 for wp, path in TSV.items():
