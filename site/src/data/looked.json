@@ -1,0 +1,3461 @@
+{
+"_note": "Built by the kit's tools/build_looked.py from the search register, the people records, the Roots & Routes Atlas place data and the Record Atlas surname catalogue; do not edit by hand. Read by the kit's lookedfor.js for the #looked section.",
+"built": "2026-12-26",
+"catalogueBuilt": "2026-12-26",
+"inputs": {
+"site/src/data/searched.json": "ec5c0b3bc16d572e",
+"site/src/data/people.json": "7a1c2ad939deb11e",
+"data/tree-page/atlas-data.json": "3630088ede0ebf7b",
+"data/tree-page/place_map.json": "6d623d1e3c5b5eed"
+},
+"surnameKey": {
+"annecchino": "annecchino",
+"arricale": "arricale",
+"arrigale": "arricale",
+"crisci": "crisci",
+"defalco": "falco",
+"falco": "falco",
+"falcone": "falco",
+"ruotolo": "ruotolo",
+"verdicchio": "verdicchio"
+},
+"labels": {
+"annecchino": "Annecchino",
+"arricale": "Arricale",
+"crisci": "Crisci",
+"falco": "Falco",
+"ruotolo": "Ruotolo",
+"verdicchio": "Verdicchio"
+},
+"placeAlias": {},
+"rows": [
+{
+"id": 292,
+"src": "A second reading of the Falco household entries against saved copies of 50 images of MC55-FNT: the acts those entries…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The household entries on 50 images of MC55-FNT that had never been opened by the archive itself, checked act by act",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 293,
+"src": "A second reading of one Falco household entry against a saved copy of image 151 of MC55-RM9: the act it cites was…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The one household entry on MC55-RM9 that had never been opened by the archive itself — it agrees, so no page changes",
+"when": "1 Dec 2026",
+"ord": 20261201,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 291,
+"src": "A second reading of the Falco household entries against saved copies of 50 images of MC55-VNL: the acts those entries…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The household entries on 50 images of MC55-VNL that had never been opened by the archive itself, checked act by act",
+"when": "30 Nov 2026",
+"ord": 20261130,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 290,
+"src": "Antenati, Archivio di Stato di Benevento, Stato civile italiano, Montesarchio, Morti 1940 (anua2241604, 123 images).…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "One death of an Arienzo-born Arricale, found through Antenati's name index: Alfonso Arricale, Montesarchio, 5 November 1940, son of «fu Vincenzo» and «fu Falco Concetta»",
+"when": "22 Nov 2026",
+"ord": 20261122,
+"outcome": "yield",
+"surnames": [
+"arricale",
+"falco"
+],
+"places": [
+"montesarchio"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua2241604",
+"volumes": []
+},
+{
+"id": 242,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1901 (MC55-RM9 43–94), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 243,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo citizenship register of 1901 (MC55-RM9 95–97), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 244,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1901 (MC55-RM9 98–129), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 245,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage-banns register of 1902 (MC55-RM9 130–143), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 246,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1902 (MC55-RM9 144–156), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 247,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1902 (MC55-RM9 157–206), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 248,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1902 (MC55-RM9 207–234), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 249,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo banns register of 1903 (MC55-RM9 235–256), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 250,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1903 (MC55-RM9 257–272), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 251,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo citizenship register of 1903 (MC55-RM9 273–277), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 252,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1903 (MC55-RM9 278–321), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 253,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1903 (MC55-RM9 322–349), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 254,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage banns of 1904 (MC55-RM9 350–375), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 255,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo citizenship register of 1904 (MC55-RM9 376–378), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 256,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1904 (MC55-RM9 379–398, with its annual index), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 257,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1904 (MC55-RM9 399–450), read in full, with its annual index",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 258,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1904 (MC55-RM9 450–480), read in full, with its annual index",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 259,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage banns of 1905 (MC55-RM9 483–511), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 260,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1905 (MC55-RM9 513–538), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 261,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1905 (MC55-RM9 539–590), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 262,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo citizenship register of 1905 (MC55-RM9 591–593), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 263,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1905 (MC55-RM9 594–620), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 264,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage-banns register of 1906 (MC55-RM9 621–646), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 265,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1906 (MC55-RM9 647–665), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 266,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1906 (MC55-RM9 668–712), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 267,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo citizenship register of 1906 (MC55-RM9 713–715), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 268,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1906 (MC55-RM9 716–738), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 269,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every banns act of the Arienzo register of 1907 (MC55-RM9 739–765), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 270,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1907 (MC55-RM9 768–789), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 271,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1907 (MC55-RM9 790–845), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 272,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo register of citizenship acts of 1907 (MC55-RM9 846–848), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 273,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1907 (MC55-RM9 849–878), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 274,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1908 (MC55-RM9 880–909), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 275,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage-banns register of 1908 (MC55-RM9 910–936), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 276,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1908 (MC55-RM9 937–962), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 277,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1908 (MC55-RM9 963–1018), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 278,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1909 (MC55-RM9 1019–1053), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 279,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The whole Arienzo register of acts of citizenship for 1909 (MC55-RM9 1054–1056), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 280,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage-banns register of 1909 (MC55-RM9 1057–1088), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 281,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1909 (MC55-RM9 1089–1115), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 282,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1909 (MC55-RM9 1116–1176), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 283,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo death register of 1910 (MC55-RM9 1180–1209), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 284,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo birth register of 1910 (MC55-RM9 1210–1275), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 285,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage-banns register of 1910 (MC55-RM9 1276–1308), read in full",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 286,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo marriage register of 1910 (MC55-RM9 1309–1337), read in full, to the end of the roll",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 287,
+"src": "Antenati, Archivio di Stato di Avellino, Stato civile italiano, San Martino Valle Caudina, Matrimoni 1906 (anua608134…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "One marriage of a Falco son: Angelo Crisci, son of Pasquale Crisci and Francesca Falco, at the bride's comune, 25 January 1906",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"crisci",
+"falco"
+],
+"places": [
+"sanmartinovallecaudina"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua608134",
+"volumes": []
+},
+{
+"id": 288,
+"src": "The volume was located by its cover thumbnails (no cookie used) and opened at one leaf, to find the marriage whose…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "One marriage of a Falco daughter at the bride's comune: Clemente Ruotolo of Arienzo and Annunziata Falco of Santa Maria a Vico, 8 August 1910",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco",
+"ruotolo"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 289,
+"src": "Found by the collection's own full-text search on two surnames (the machine text is a finding aid), then read on the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "A birth act reached through a marriage annex: Annunziata Falco, daughter of Giuseppe Falco and Orsola Verdicchio of Santa Maria a Vico, born 23 December 1875",
+"when": "15 Nov 2026",
+"ord": 20261115,
+"outcome": "yield",
+"surnames": [
+"falco",
+"verdicchio"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 238,
+"src": "The full Arienzo walk, FNT leg: all 1,236 images of the volume, both pages of every leaf displayed at DeepZoom level 12…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo civil registers 1866–1877 (MC55-FNT 1–1236), read in full",
+"when": "13 Nov 2026",
+"ord": 20261113,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 239,
+"src": "The full Arienzo walk, VNL leg, complete: images 1–2898 of the volume, which is the whole roll (from 1877 to Morti 1900…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo civil registers 1877 to 1900 (MC55-VNL 1–2898, the whole roll to its END OF ROLL frame), read in full",
+"when": "13 Nov 2026",
+"ord": 20261113,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 240,
+"src": "The full Arienzo walk, RM9 leg, begun: both pages of every leaf displayed at DeepZoom level 12, every Falco or…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo civil registers 1901–1910 (MC55-RM9 1–1337), read in full, the walk beginning",
+"when": "13 Nov 2026",
+"ord": 20261113,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 241,
+"src": "The full Arienzo walk, RM9 leg: both pages of every leaf displayed at DeepZoom level 12, every Falco or near-name cell…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Every act of the Arienzo banns (Parte II) and marriage register of 1901 (MC55-RM9 22–42), read in full",
+"when": "13 Nov 2026",
+"ord": 20261113,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 229,
+"src": "A random spot-check of the delegated readers' «no Falco» leaves, made with the familysearch-volume-sweep method in the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Whether the delegated readers' «no Falco» leaves of Arienzo 1866–1910 really hold none — a 100-leaf random audit (17 read 26 October, 83 re-read 12 November 2026)",
+"when": "12 Nov 2026",
+"ord": 20261112,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 234,
+"src": "Same in-pane contact-sheet method as the 1879–86 rows; numbers continuous in every book; act 12 of the deaths and the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco boxes of 1887 — births 19 and 114; deaths 21, 47 and 112 — no marriage box",
+"when": "9 Nov 2026",
+"ord": 20261109,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 235,
+"src": "Same in-pane contact-sheet method as the 1879–87 rows; numbers continuous in every book; the 1889 births and deaths…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco boxes of 1888 — marriage 21; births 23 and 91; deaths 46 and 105 — and of 1889 — births 1, 20 and 103; death 57",
+"when": "9 Nov 2026",
+"ord": 20261109,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 236,
+"src": "Each annual index read at the page and every Falco entry compared with the second-reading table. An index lists only…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco entries of the 1890–1900 tavolae — every one a row the table already has, except the 1897 marriage act 21 (Falco Raffaele, 26 September 1897)",
+"when": "9 Nov 2026",
+"ord": 20261109,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 237,
+"src": "Each annual index read at the page and every Falco entry compared with the first reading's falco.md and the…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco entries of the 1901–1910 tavolae — two 1904 births in no table (Falco Giuseppe, act 2; Falco Lucia, act 10), opened and read; the 1901 entries (births 8, 91, 123; deaths 19 and 81) read from the index only",
+"when": "9 Nov 2026",
+"ord": 20261109,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 231,
+"src": "Every leaf of the four death books opened in the browser pane as a contact sheet of the two outer-margin Numero / name…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "The Falco boxes of the 1879–82 deaths, all found where the second-reading table already has them — 1879 acts 9, 39, 77, 125; 1880 acts 31, 35, 97, 120; 1881 act 26; 1882 acts 3, 34, 42, 77, 96",
+"when": "4 Nov 2026",
+"ord": 20261104,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"covered"
+]
+}
+},
+{
+"id": 232,
+"src": "Same in-pane contact-sheet method as the deaths: every leaf of each Nascite book, both outer boxes, act numbers counted…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco child boxes of the 1879–83 births, every one already in the table — 1879 acts 31, 40, 124; 1880 acts 12, 22, 67, 120; 1881 acts 24, 44, 51, 63, 142; 1882 acts 95, 141; 1883 acts 19, 26, 38, 41, 89, 120, 129; mother-only and…",
+"when": "4 Nov 2026",
+"ord": 20261104,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"covered"
+]
+}
+},
+{
+"id": 233,
+"src": "Same in-pane contact-sheet method; a duplicate exposure at 1063/1064 (acts 13–16) noted; act numbers continuous in each…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Falco boxes of 1886 — births 6, 43, 44, 94; deaths 51, 73 — and the five unread leaves of the 1886 marriages (acts 29–32 and Parte II act 1): no Falco",
+"when": "4 Nov 2026",
+"ord": 20261104,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 230,
+"src": "Two leaves opened in the browser pane with the familysearch-volume-sweep method, both pages of each, the mother's…",
+"volume": "",
+"years": "1867–1878",
+"span": [
+1867,
+1878
+],
+"what": "Four death acts re-opened by the archive's own hand — one duplicated in two households (merged), two never entered because the Falco in it is only the mother (one entered, one read and left in the table)",
+"when": "3 Nov 2026",
+"ord": 20261103,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 199,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1845",
+"volume": "ANTENATI anua14190, images 27-39. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14190",
+"volumes": []
+},
+{
+"id": 200,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1846",
+"volume": "ANTENATI anua14191, images 196-211. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14191",
+"volumes": []
+},
+{
+"id": 201,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1847",
+"volume": "ANTENATI anua14192, images 33-45. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14192",
+"volumes": []
+},
+{
+"id": 202,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1851",
+"volume": "ANTENATI anua14196, images 192-203. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14196",
+"volumes": []
+},
+{
+"id": 203,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1850",
+"volume": "ANTENATI anua14195, images 85-102. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14195",
+"volumes": []
+},
+{
+"id": 204,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1854",
+"volume": "ANTENATI anua14199, images 221-239 and 404-430. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14199",
+"volumes": []
+},
+{
+"id": 205,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1855",
+"volume": "ANTENATI anua14201, images 118-131. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14201",
+"volumes": []
+},
+{
+"id": 206,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1856",
+"volume": "ANTENATI anua14202, images 352-362. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14202",
+"volumes": []
+},
+{
+"id": 207,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1857",
+"volume": "ANTENATI anua14203, images 335-347 and 364-378. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14203",
+"volumes": []
+},
+{
+"id": 208,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1860",
+"volume": "ANTENATI anua14207, images 97-111. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14207",
+"volumes": []
+},
+{
+"id": 209,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1861",
+"volume": "ANTENATI anua14208, images 157-163. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14208",
+"volumes": []
+},
+{
+"id": 210,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1865",
+"volume": "ANTENATI anua14211, images 22-34. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14211",
+"volumes": []
+},
+{
+"id": 211,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1834",
+"volume": "ANTENATI anua14178, images 31-41. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14178",
+"volumes": []
+},
+{
+"id": 212,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1832",
+"volume": "ANTENATI anua14175, images 101-109. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14175",
+"volumes": []
+},
+{
+"id": 213,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1839",
+"volume": "ANTENATI anua14183, images 2-19. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14183",
+"volumes": []
+},
+{
+"id": 214,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1829",
+"volume": "ANTENATI anua14172, images 156-172. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14172",
+"volumes": []
+},
+{
+"id": 215,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1828",
+"volume": "ANTENATI anua14171, images 247-262. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14171",
+"volumes": []
+},
+{
+"id": 216,
+"src": "Arienzo MARRIAGE DOSSIERS (processetti), 1837",
+"volume": "ANTENATI anua14181, images 71-81. The bundle was found by NAMES, the year proved from the manuscript (the arithmetic arks drift after 1845), and every document in it read by a delegated reader at…",
+"years": "",
+"span": null,
+"what": "The marriage dossier of a named Falco wedding — baptism extracts, death certificates, notarial consents",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14181",
+"volumes": []
+},
+{
+"id": 217,
+"src": "Arienzo's own civil registers of 1866-1869, MC55-FNT leaves 1–412 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1866–1869",
+"span": [
+1866,
+1869
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1866-1869",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 218,
+"src": "Arienzo's own civil registers of 1869-1873, MC55-FNT leaves 413–824 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1869–1873",
+"span": [
+1869,
+1873
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1869-1873",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 219,
+"src": "Arienzo's own civil registers of 1873-1877, MC55-FNT leaves 825–1236 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1873–1877",
+"span": [
+1873,
+1877
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1873-1877",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 220,
+"src": "Arienzo's own civil registers of 1877-1884, MC55-VNL leaves 1–483 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1877–1884",
+"span": [
+1877,
+1884
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1877-1884",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 221,
+"src": "Arienzo's own civil registers of 1884-1890, MC55-VNL leaves 484–966 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1884–1890",
+"span": [
+1884,
+1890
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1884-1890",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 222,
+"src": "Arienzo's own civil registers of 1890-1896, MC55-VNL leaves 967–1449 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1890–1896",
+"span": [
+1890,
+1896
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1890-1896",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 223,
+"src": "Arienzo's own civil registers of 1896-1902, MC55-VNL leaves 1450–1932 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1896–1902",
+"span": [
+1896,
+1902
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1896-1902",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 224,
+"src": "Arienzo's own civil registers of 1902-1906, MC55-VNL leaves 1933–2415 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1902–1906",
+"span": [
+1902,
+1906
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1902-1906",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 225,
+"src": "Arienzo's own civil registers of 1906-1910, MC55-VNL leaves 2416–2898 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1906–1910",
+"span": [
+1906,
+1910
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1906-1910",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 226,
+"src": "Arienzo's own civil registers of 1901-1904, MC55-RM9 leaves 1–446 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1901–1904",
+"span": [
+1901,
+1904
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1901-1904",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 227,
+"src": "Arienzo's own civil registers of 1904-1908, MC55-RM9 leaves 447–892 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1904–1908",
+"span": [
+1904,
+1908
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1904-1908",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 228,
+"src": "Arienzo's own civil registers of 1908-1910, MC55-RM9 leaves 893–1337 (FamilySearch, collection 2043630",
+"volume": "the registers this archive had published as «lost»). A delegated reader looked at every leaf of the range and listed every act naming a Falco; the reader reports act-number runs unbroken within each…",
+"years": "1908–1910",
+"span": [
+1908,
+1910
+],
+"what": "Every FALCO in the Arienzo civil registers (births, marriages, deaths, banns) of 1908-1910",
+"when": "26 Oct 2026",
+"ord": 20261026,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/search/collection/2043630",
+"volumes": []
+},
+{
+"id": 185,
+"src": "Arienzo BIRTH register, 1839",
+"volume": "ANTENATI anua14436, 137 images, 132 acts, acts numbered unbroken from 1; year proved from the manuscript (title leaf and the acts' «L'anno mille ottocento…»). LAYOUT PROVED FROM THE IMAGES: the…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1839 — father, mother, declarant, witness or margin — for work-list row 110's second half",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14436",
+"volumes": []
+},
+{
+"id": 186,
+"src": "Arienzo BIRTH register, 1840",
+"volume": "ANTENATI anua14437, 128 images, 118 acts, acts numbered unbroken from 1; year proved from the manuscript (title leaf and the acts' «L'anno mille ottocento…»). LAYOUT PROVED FROM THE IMAGES: the…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1840 — father, mother, declarant, witness or margin — for work-list row 110's second half",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14437",
+"volumes": []
+},
+{
+"id": 187,
+"src": "Arienzo BIRTH register, 1847",
+"volume": "ANTENATI anua14444, 113 images, 107 acts, acts numbered unbroken from 1; year proved from the manuscript (title leaf and the acts' «L'anno mille ottocento…»). LAYOUT PROVED FROM THE IMAGES: the…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1847 — father, mother, declarant, witness or margin — for work-list row 110's second half",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14444",
+"volumes": []
+},
+{
+"id": 188,
+"src": "Arienzo BIRTH register, 1848",
+"volume": "ANTENATI anua14445, 120 images, 116 acts, acts numbered unbroken from 1; year proved from the manuscript (title leaf and the acts' «L'anno mille ottocento…»). LAYOUT PROVED FROM THE IMAGES: the…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1848 — father, mother, declarant, witness or margin — for work-list row 110's second half",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14445",
+"volumes": []
+},
+{
+"id": 189,
+"src": "Arienzo BIRTH register, 1841",
+"volume": "ANTENATI anua14438, 117 images, 107 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1841 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14438",
+"volumes": []
+},
+{
+"id": 190,
+"src": "Arienzo BIRTH register, 1842",
+"volume": "ANTENATI anua14439, 121 images, 114 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1842 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14439",
+"volumes": []
+},
+{
+"id": 191,
+"src": "Arienzo BIRTH register, 1843",
+"volume": "ANTENATI anua14440, 124 images, 118 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1843 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14440",
+"volumes": []
+},
+{
+"id": 192,
+"src": "Arienzo BIRTH register, 1844",
+"volume": "ANTENATI anua14441, 112 images, 99 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin on…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1844 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14441",
+"volumes": []
+},
+{
+"id": 193,
+"src": "Arienzo BIRTH register, 1845",
+"volume": "ANTENATI anua14442, 139 images, 130 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1845 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14442",
+"volumes": []
+},
+{
+"id": 194,
+"src": "Arienzo BIRTH register, 1846",
+"volume": "ANTENATI anua14443, 110 images, 106 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1846 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14443",
+"volumes": []
+},
+{
+"id": 195,
+"src": "Arienzo BIRTH register, 1849",
+"volume": "ANTENATI anua14446, 129 images, 123 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1849 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14446",
+"volumes": []
+},
+{
+"id": 196,
+"src": "Arienzo BIRTH register, 1850",
+"volume": "ANTENATI anua14447, 117 images, 104 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1850 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14447",
+"volumes": []
+},
+{
+"id": 197,
+"src": "Arienzo BIRTH register, 1851",
+"volume": "ANTENATI anua14448, 159 images, 144 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1851 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14448",
+"volumes": []
+},
+{
+"id": 198,
+"src": "Arienzo BIRTH register, 1852",
+"volume": "ANTENATI anua14449, 131 images, 120 acts, acts numbered unbroken from 1; year proved from the manuscript. Continuing-spread layout (declarant on the right page, mother, father, witnesses and margin…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1852 — father, mother, declarant, witness or margin",
+"when": "25 Oct 2026",
+"ord": 20261025,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14449",
+"volumes": []
+},
+{
+"id": 171,
+"src": "FAMILYSEARCH",
+"volume": "Italy, Benevento, Civil Registration (State Archive), 1810–1942, the BROWSE TREE walked from the collection root to Forchia (200 volumes listed), then every one of the 100 comuni of the Benevento…",
+"years": "1810–1942",
+"span": [
+1810,
+1942
+],
+"what": "Whether the marriage of Carmine Annecchino and Maria Carfora (c. 1882–83) or his death (25 Feb 1943) exists as images anywhere in FamilySearch's Benevento collection.",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"annecchino"
+],
+"places": [
+"benevento",
+"forchia"
+],
+"href": "https://www.familysearch.org/en/search/image/index?owc=https://www.familysearch.org/service/cds/recapi/collections/2475030/waypoints",
+"volumes": []
+},
+{
+"id": 172,
+"src": "Arienzo BIRTH register, 1853",
+"volume": "ANTENATI anua14450, 126 images, 110 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1853 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14450",
+"volumes": []
+},
+{
+"id": 173,
+"src": "Arienzo BIRTH register, 1854",
+"volume": "ANTENATI anua14451, 73 images, 120 in the first register + 6 in a second register (images 70-73) = 126 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1854 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14451",
+"volumes": []
+},
+{
+"id": 174,
+"src": "Arienzo BIRTH register, 1855",
+"volume": "ANTENATI anua14452, 62 images, 115 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1855 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14452",
+"volumes": []
+},
+{
+"id": 175,
+"src": "Arienzo BIRTH register, 1856",
+"volume": "ANTENATI anua14453, 77 images, 128 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1856 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14453",
+"volumes": []
+},
+{
+"id": 176,
+"src": "Arienzo BIRTH register, 1857",
+"volume": "ANTENATI anua14454, 71 images, 135 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1857 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14454",
+"volumes": []
+},
+{
+"id": 177,
+"src": "Arienzo BIRTH register, 1858",
+"volume": "ANTENATI anua14455, 72 images, 136 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1858 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14455",
+"volumes": []
+},
+{
+"id": 178,
+"src": "Arienzo BIRTH register, 1859",
+"volume": "ANTENATI anua14456, 80 images, 144 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1859 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14456",
+"volumes": []
+},
+{
+"id": 179,
+"src": "Arienzo BIRTH register, 1860",
+"volume": "ANTENATI anua14457, 64 images, 122 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1860 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14457",
+"volumes": []
+},
+{
+"id": 180,
+"src": "Arienzo BIRTH register, 1861",
+"volume": "ANTENATI anua14458, 82 images, 151 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1861 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14458",
+"volumes": []
+},
+{
+"id": 181,
+"src": "Arienzo BIRTH register, 1862",
+"volume": "ANTENATI anua14459, 72 images, 136 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1862 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14459",
+"volumes": []
+},
+{
+"id": 182,
+"src": "Arienzo BIRTH register, 1863",
+"volume": "ANTENATI anua14460, 85 images, 152 in the main register + 4 in a supplementary register (images 82-85) = 156 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1863 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14460",
+"volumes": []
+},
+{
+"id": 183,
+"src": "Arienzo BIRTH register, 1864",
+"volume": "ANTENATI anua14461, 82 images, 140 in the main register + 3 in a supplementary register (images 79-82) = 143 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1864 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14461",
+"volumes": []
+},
+{
+"id": 184,
+"src": "Arienzo BIRTH register, 1865",
+"volume": "ANTENATI anua14462, 79 images, 145 acts. Every act read, both pages of every spread, by a delegated reader; the act numbers run unbroken from 1 and the year is proved from the manuscript («L'anno…",
+"years": "",
+"span": null,
+"what": "Every FALCO in the Arienzo birth register of 1865 — as father, mother, declarant, midwife, witness or margin — for work-list row 110",
+"when": "18 Oct 2026",
+"ord": 20261018,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14462",
+"volumes": []
+},
+{
+"id": 167,
+"src": "FORCHIA, NATI 1883",
+"volume": "acts 35 and 37 read from the image, and the volume's own alphabetical table (image 41) read to find them. Both Annecchino births of September 1883 are named in the Forchia name index with the same…",
+"years": "",
+"span": null,
+"what": "Whether the Carmine Annecchino who fathered Antonio (mother Crisci) on 6 Sep 1883 is the Carmine who fathered Giacinta (mother Carfora) on 18 Sep 1883 — a question the archive could only guess at.",
+"when": "17 Oct 2026",
+"ord": 20261017,
+"outcome": "yield",
+"surnames": [
+"annecchino"
+],
+"places": [
+"forchia"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ud2011514/",
+"volumes": []
+},
+{
+"id": 168,
+"src": "FORCHIA, NATI 1857",
+"volume": "all 41 acts' date lines and the annual table read; the tables of 1854, 1855, 1856, 1858, 1859 and 1860 read at their first rows. Labels resolved from the manuscripts, not by arithmetic: 1857 =…",
+"years": "1854–1860",
+"span": [
+1854,
+1860
+],
+"what": "The birth act of Carmine Annecchino, 26 January 1857 — the date on a cemetery niche.",
+"when": "17 Oct 2026",
+"ord": 20261017,
+"outcome": "nothing",
+"surnames": [
+"annecchino"
+],
+"places": [
+"forchia"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua29086/",
+"volumes": [],
+"nil": {
+"annecchino": [
+"covered"
+]
+}
+},
+{
+"id": 169,
+"src": "ARCHIVIO DI STATO DI BENEVENTO",
+"volume": "ruoli matricolari, indice onomastico (the archive's own site; the class field is labelled «anni dal 1834 al 1943»). It is a GET form, so every query has a visible URL.",
+"years": "",
+"span": null,
+"what": "Whether Carmine Falco, born Forchia 8 June 1930, is in the Benevento district's military register index.",
+"when": "17 Oct 2026",
+"ord": 20261017,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"benevento",
+"forchia"
+],
+"href": "https://asbn.cultura.gov.it/ruoli-matricolari",
+"volumes": []
+},
+{
+"id": 145,
+"src": "ARIENZO, MORTI 1871",
+"volume": "read from the register's own annual index at images 661–662, «Modulo dell'Indice annuale de' Morti nell'anno 1871», 127 deaths, closed «Arienzo, li 1.º Gennajo 1872». The book runs 663–691, about…",
+"years": "",
+"span": null,
+"what": "Matteo Falco and Alessandra Crisci, dead by October 1871; and any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G976-QWCV?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 146,
+"src": "ARIENZO, MORTI 1867",
+"volume": "read from the register's own «INDICE ANNUALE», images 236–242, and then the act. The index is alphabetical by FORENAME, not surname, so «Matteo Falco — 93» sits in the M section between Maria Diglio…",
+"years": "",
+"span": null,
+"what": "MATTEO FALCO and ALESSANDRA CRISCI, generation four",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-Q476?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 147,
+"src": "ARIENZO, MORTI 1868",
+"volume": "all 140 acts read at the margin box, images 344–380. The count is the Procuratore del Re's own, written into the verification sheet at image 343: «il registro degli atti di morte è di fogli scritti…",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, alive 12 December 1867 and dead by October 1871",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-Q476?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 148,
+"src": "ARIENZO, MORTI 1869 AND 1870",
+"volume": "every act read at the margin box, which in these books heads each one «Atto di morte di [NAME]» on the OUTER edge of the page. 1869: images 466–490, about ninety acts. 1870: images 566–592, one…",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, alive 12 December 1867 and dead by 8 October 1871",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-Q476?cc=2043630&wc=MC55-FNT",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 149,
+"src": "ARIENZO, MORTI 1867, ACTS 94–105",
+"volume": "the last nineteen days of the year, read act by act after Matteo Falco's own death on the twelfth. The register's closing certificate gives the count: «Il presente Registro contiene numero…",
+"years": "",
+"span": null,
+"what": "Whether ALESSANDRA CRISCI died at Arienzo in the three weeks after her husband",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-Q476?cc=2043630&wc=MC55-FNT",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 150,
+"src": "ARIENZO, MATRIMONI 1878",
+"volume": "ALL 26 ACTS OF PARTE I, read from the printed Numero box of every page. The register has no index of any kind; it was walked by compositing the outer margin strip of each leaf into contact sheets of…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco, son of Matteo, as a groom — and any Falco at all in a register this archive had never opened",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 152,
+"src": "ARIENZO 1884 AND 1885 ENTIRE, AND 1886'S MARRIAGES",
+"volume": "images 751–990 — births, marriages, deaths and cittadinanze, about eight hundred acts, read act by act off the printed Numero box of every page. None of these books has an index. READ TWICE. The…",
+"years": "",
+"span": null,
+"what": "Any Falco at all — Giuseppe Falco son of Matteo as a groom; Alessandra Crisci in the deaths; and whatever else the pages held",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 153,
+"src": "ARIENZO'S DEATH REGISTERS OF 1872 AND 1873, OPENED FOR THE FIRST TIME",
+"volume": "handwritten, the deceased's name in a margin box, no index to either. 1872 runs images 753–774 and holds 102 acts; 1873 runs 827–852 and holds 122. The same pass also re-read the 1871 births, the…",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, whose death two marriage acts had just narrowed to 1872–1877 and placed at Arienzo",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 154,
+"src": "ARIENZO'S DEATH REGISTERS OF 1874 AND 1875, READ ENTIRE",
+"volume": "74 acts and 102, images 909–924 and 1003–1031 of MC55-FNT. Neither has an index; 1874 is the last of the handwritten books and 1875 the first on the printed form.",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, and any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 155,
+"src": "THE LAST TWO UNOPENED DEATH REGISTERS OF THE WINDOW",
+"volume": "Arienzo 1876 (images 1121–1143 of MC55-FNT, 91 acts) and 1877 (images 11–46 of MC55-VNL, 116 acts). Neither is indexed. The 1876 births, 1876 marriages and 1875 births were read on the way past.",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, widow of Matteo Falco — the last two years she could be in",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 156,
+"src": "ARIENZO, MORTI 1878",
+"volume": "ALL 116 ACTS AND THE FOUR OF THE SUPPLEMENT, READ ACT BY ACT. Images 118–149 of MC55-VNL, no index. The last book in which Alessandra Crisci could possibly appear: her daughter Clementina's marriage…",
+"years": "",
+"span": null,
+"what": "ALESSANDRA CRISCI, widow of Matteo Falco — the last book of the window",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 157,
+"src": "CORRECTED 1 NOVEMBER 2026",
+"volume": "walked WITHDRAWN. This row was written by a session whose image reads of these leaves returned «media removed: request limit»: no picture of them is on record as shown to it. The Falco acts below are…",
+"years": "1866–1910",
+"span": [
+1866,
+1910
+],
+"what": "Falco, and Alessandra Crisci in the 1886 deaths",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 158,
+"src": "ARIENZO, MORTI 1877",
+"volume": "ALL 116 ACTS READ ACT BY ACT, images 11–46 of MC55-VNL. No index. The 1877 deaths sit at the FRONT of the 1878–1900 volume, not at the end of the 1866–1877 one — which is why this book is recorded…",
+"years": "1866–1900",
+"span": [
+1866,
+1900
+],
+"what": "ALESSANDRA CRISCI, and any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 159,
+"src": "FROM 1888 THE REGISTERS INDEX THEMSELVES, AND THIS IS THE FIRST ROW READ THAT WAY. Each book closes with an «INDICE…",
+"volume": "Nati, Matrimonii, Morti, one to three pages, every name against its act number, the marriage index giving both parties. Located: 1238 matrimonii 1888 · 1344 morti · 1367 matrimonii · 1431–1432 nati…",
+"years": "1546–1684",
+"span": [
+1546,
+1684
+],
+"what": "Falco in Arienzo 1888 and 1889",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 160,
+"src": "CORRECTED 1 NOVEMBER 2026",
+"volume": "walked WITHDRAWN. This row was written by a session whose image reads of these leaves returned «media removed: request limit»: no picture of them is on record as shown to it, and it never opened…",
+"years": "1866–1910",
+"span": [
+1866,
+1910
+],
+"what": "ANDREANA CRISCI and ALESSANDRA CRISCI; any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 161,
+"src": "CORRECTED 1 NOVEMBER 2026",
+"volume": "walked WITHDRAWN. This row was written by a session whose image reads of these leaves returned «media removed: request limit»: no picture of them is on record as shown to it. The Falco acts below are…",
+"years": "1866–1910",
+"span": [
+1866,
+1910
+],
+"what": "ANDREANA CRISCI; any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 162,
+"src": "CORRECTED 1 NOVEMBER 2026",
+"volume": "walked WITHDRAWN. This row was written by a session whose image reads of these leaves returned «media removed: request limit»: no picture of them is on record as shown to it, and it never opened one…",
+"years": "1866–1910",
+"span": [
+1866,
+1910
+],
+"what": "ANDREANA CRISCI; any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 163,
+"src": "CORRECTED 1 NOVEMBER 2026",
+"volume": "walked WITHDRAWN. This row was written by a session whose image reads of these leaves returned «media removed: request limit»: no picture of the first contact sheet (about acts 1–28) is on record as…",
+"years": "1866–1910",
+"span": [
+1866,
+1910
+],
+"what": "ANDREANA CRISCI; any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 164,
+"src": "ARIENZO, MORTI 1883",
+"volume": "ALL 83 ACTS AND THE TWO OF THE SUPPLEMENT, READ ACT BY ACT, images 704–726 of MC55-VNL. No index. The last unread year of the 1872–1889 run.",
+"years": "1872–1889",
+"span": [
+1872,
+1889
+],
+"what": "PASQUALE FALCO's own act; any Falco",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 165,
+"src": "THE INDEX METHOD RUN AT SCALE FOR THE FIRST TIME. MC55-VNL holds 2,898 images and this archive had read to about 1470.…",
+"volume": "101 images — mapped the volume's repeating cycle (pubblicazioni → matrimonio → nascita → morte → index → cover), then twelve short bands around the year boundaries were fetched and six annual indexes…",
+"years": "",
+"span": null,
+"what": "Falco in Arienzo, 1892–1898",
+"when": "11 Oct 2026",
+"ord": 20261011,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L97F-M7CN?cc=2043630&wc=MC55-VNL",
+"volumes": []
+},
+{
+"id": 140,
+"src": "ARIENZO, MATRIMONI 1875",
+"volume": "located at cover 925, book images 926–946, and NOT READ.",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom at Arienzo in 1875",
+"when": "10 Oct 2026",
+"ord": 20261010,
+"outcome": "blocked",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 142,
+"src": "SAN FELICE A CANCELLO, THE 1815 MARRIAGE INDEX",
+"volume": "anua50137, four images, read out. Found on 10 October by asking Antenati what record types the town actually has: «Matrimoni, indice» runs 1815, 1817–1819, 1825–1845, 1847–1849, first ark anua50137…",
+"years": "1817–1849",
+"span": [
+1817,
+1849
+],
+"what": "The marriage of ANGELA ROSA MORGILLO's parents — a Morgillo groom and a Pesce bride",
+"when": "10 Oct 2026",
+"ord": 20261010,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"sanfeliceacancello"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua50137",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 143,
+"src": "SAN FELICE A CANCELLO, MATRIMONI 1814",
+"volume": "anua50226, images 2–23, forty-two acts, every one swept at the spouses' band (--band 0.12 0.30 --half LR).",
+"years": "",
+"span": null,
+"what": "The marriage of ANGELA ROSA MORGILLO's parents — a Morgillo groom and a Pesce bride",
+"when": "10 Oct 2026",
+"ord": 20261010,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"sanfeliceacancello"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua50226",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 144,
+"src": "SAN FELICE A CANCELLO, MATRIMONI 1809–1813",
+"volume": "five volumes, ninety images, EVERY ACT READ at the spouses' band (--band 0.12 0.30 --half LR --cols 3 --width 2600). anua50221 (1809, 21 acts), anua50222 (1810, 22), anua50223 (1811, 51 entries)…",
+"years": "1809–1814",
+"span": [
+1809,
+1814
+],
+"what": "The marriage of ANGELA ROSA MORGILLO's parents — a Morgillo groom and a Pesce bride",
+"when": "10 Oct 2026",
+"ord": 20261010,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"sanfeliceacancello"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua50221",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 124,
+"src": "SANTA MARIA A VICO, MATRIMONI 1884",
+"volume": "READ ENTIRE, BOTH PAGES OF EVERY OPENING AND THROUGH PARTE II. Yearly index at image 802–803; printed register (Parte I) acts 1–57, image 805 to the blank form at 834; Parte II opens at image 835R…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco's marriage to Nicoletta Nuzzo, and any Falco at all",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897N-Z9KD?cc=2043630&wc=MC5R-Q23",
+"volumes": []
+},
+{
+"id": 126,
+"src": "SANTA MARIA A VICO, MATRIMONI 1885",
+"volume": "READ ENTIRE. Yearly index 1032R–1033L; printed register acts 1–47 at images 1035–1058, swept at the margin box on both pages of every opening; Parte II at 1060–1064.",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at all",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897N-Z9KD?cc=2043630&wc=MC5R-Q23",
+"volumes": []
+},
+{
+"id": 127,
+"src": "SANTA MARIA A VICO, MATRIMONI 1886",
+"volume": "READ ENTIRE. Yearly index 1248R–1249L; Parte I acts 1–42 at images 1251–1274, swept at the margin box on both pages; Parte II acts 1–4 at 1276–1278.",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at all",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897N-Z9KD?cc=2043630&wc=MC5R-Q23",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 128,
+"src": "SANTA MARIA A VICO, MATRIMONI 1887",
+"volume": "read from «Indice annuale pel Registro dei Matrimonii dell'anno 1887», images 1479R and 1480L, A to Z. Fifty-five entries: Parte I to act 51 and four Parte Seconda acts. The yearly index names BOTH…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco as groom or bride",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97N-CFM3?cc=2043630&wc=MC5R-Q23",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+},
+{
+"id": 129,
+"src": "FIVE YEARS OF SANTA MARIA A VICO MARRIAGES, READ FROM THEIR ANNUAL INDEXES, each of which names both spouses",
+"volume": "groom and bride on consecutive lines — so a surname search over the index covers the brides too. The indexes were found without a page-by-page hunt. A cover in this film is a near-black thumbnail, so…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco as groom or bride",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97N-CFM3?cc=2043630&wc=MC5R-M2Q",
+"volumes": []
+},
+{
+"id": 130,
+"src": "SANTA MARIA A VICO, MATRIMONI 1881",
+"volume": "the acts swept at the margin box, and ACT 30 read in full from image 329. The year's index had been read on the morning of the same day; this is the act behind its one Falco line.",
+"years": "",
+"span": null,
+"what": "Filomena Falco fu Antonio — who she was",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-897N-Z9KD?cc=2043630&wc=MC5R-Q23",
+"volumes": []
+},
+{
+"id": 133,
+"src": "SANTA MARIA A VICO, MARRIAGE ACT 25 OF 1869",
+"volume": "read from the image, images 533–534. The 1869 register is hand-written on lined paper with no printed Numero box, so the act was found by reading the «Numero d'ordine» headings in the margin column…",
+"years": "",
+"span": null,
+"what": "Whether the Giuseppe Falco who married Orsola Verdicchio is this archive's Giuseppe Falco",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"santamariaavico"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G97N-CFM3?cc=2043630&wc=MC5R-M2Q",
+"volumes": []
+},
+{
+"id": 134,
+"src": "ARIENZO'S OWN MARRIAGE REGISTERS, out of the series this archive had published as lost. MC55-FNT mapped by the cover…",
+"volume": "«REGISTRO dei Matrimonii» at image 45 (1866), «delle pubblicazioni di Matrimonii» at 4, «delle Nascite» at 61, «di Cittadinanza» at 169, «di Nascita 1867» at 172, «di Matrimoni 1867» at 224. FROM…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco's marriage, and any Falco marriage at Arienzo after 1865",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 135,
+"src": "ARIENZO, MATRIMONI 1871",
+"volume": "read from «Indice annuale de' Matrimoni nell'anno 1871», MC55-FNT images 594–595, and then act 21 from the image. ARIENZO'S MARRIAGE BOOKS CARRY THEIR ANNUAL INDEX AT THE FRONT, before the register…",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at Arienzo in 1871",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 136,
+"src": "ARIENZO, MATRIMONI 1869",
+"volume": "images 386–405, twenty-nine acts, every one read at its margin heading «N.º N · Matrimonio che si contrae tra X e Y». The 1869 book has no annual index at the front; the headings are the instrument.",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at Arienzo in 1869",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 137,
+"src": "ARIENZO, MATRIMONI 1870 (images 537–564) and 1873 (776–789), read at the margin headings «N.º N · Matrimonio che si…",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at Arienzo",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 138,
+"src": "ARIENZO, MATRIMONI 1874",
+"volume": "images 854–871, thirty-five acts, read at the margin headings.",
+"years": "",
+"span": null,
+"what": "Giuseppe Falco as a groom, and any Falco at Arienzo in 1874",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "yield",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 139,
+"src": "The two books between Arienzo's 1867 deaths and its 1868 births. Cover 276 → images 277–279; cover 284 → images 285–295.",
+"volume": "",
+"years": "",
+"span": null,
+"what": "Arienzo's marriages of 1868, which had not been located",
+"when": "9 Oct 2026",
+"ord": 20261009,
+"outcome": "pending",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9976-QH3H?cc=2043630&wc=MC55-FNT",
+"volumes": []
+},
+{
+"id": 0,
+"src": "Arienzo BIRTH register, 1814",
+"volume": "ANTENATI anua14411, 66 images. Every act read, images 2–61 (the rest are blank forms, certificates and the tavola), at the combined parents band --band 0.20 0.24 --half LR. A volume this archive had…",
+"years": "",
+"span": null,
+"what": "RAFFAELA FALCO's birth, for work-list row 87 — the other end of the rounding window after 1812 and 1813 came up empty.",
+"when": "8 Oct 2026",
+"ord": 20261008,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14411",
+"volumes": [],
+"nil": {
+"falco": [
+"unknown"
+]
+}
+},
+{
+"id": 1,
+"src": "Arienzo BIRTH register, 1811",
+"volume": "ANTENATI anua14408, 50 images. Every act read, images 2–50, at the declarant band --band 0.055 0.175 --half LR. A volume this archive had never opened. LAYOUT PROVED FROM THE IMAGES: the OLD…",
+"years": "",
+"span": null,
+"what": "RAFFAELA FALCO's birth, for work-list row 87. She was nineteen and a minor in July 1832, daughter of GIUSEPPE FALCO and ANTONIA DI GUIDA — and 1812 and 1813 had already been read out without her, so this is the window reopened on the…",
+"when": "8 Oct 2026",
+"ord": 20261008,
+"outcome": "nothing",
+"surnames": [
+"falco"
+],
+"places": [
+"arienzo"
+],
+"href": "https://antenati.cultura.gov.it/ark:/12657/an_ua14408",
+"volumes": [],
+"nil": {
+"falco": [
+"missed",
+"De Falco"
+]
+}
+}
+],
+"places": {
+"arienzo": {
+"name": "Arienzo",
+"atlas": "arienzo",
+"volumes": [],
+"catalogued": 2
+},
+"benevento": {
+"name": "Benevento",
+"atlas": "benevento",
+"volumes": [],
+"catalogued": 2
+},
+"forchia": {
+"name": "Forchia",
+"atlas": "forchia",
+"volumes": [],
+"catalogued": 2
+},
+"montesarchio": {
+"name": "Montesarchio",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"sanfeliceacancello": {
+"name": "San Felice a Cancello",
+"atlas": "san-felice-a-cancello",
+"volumes": [],
+"catalogued": 1
+},
+"sanmartinovallecaudina": {
+"name": "San Martino Valle Caudina",
+"atlas": null,
+"volumes": [],
+"catalogued": 0
+},
+"santamariaavico": {
+"name": "Santa Maria a Vico",
+"atlas": "santa-maria-a-vico",
+"volumes": [],
+"catalogued": 1
+}
+},
+"stats": {
+"shown on person pages (by tag)": 165,
+"no surname tag": 93,
+"a surname but no place the people records name": 36
+},
+"totals": {
+"register": 294,
+"shown": 165
+}
+}
