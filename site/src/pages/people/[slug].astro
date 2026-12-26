@@ -23,6 +23,9 @@ import PersonStory from "@daviddef/archive-kit/components/PersonStory.astro";
 import PersonRootsViews from "@daviddef/archive-kit/components/PersonRootsViews.astro";
 import { storyOf, hasStory, GRADE_SAY, eventsAroundStops } from "@daviddef/archive-kit/lib/personstory.js";
 import PersonWorldAround from "@daviddef/archive-kit/components/PersonWorldAround.astro";
+import PersonLooked from "@daviddef/archive-kit/components/PersonLooked.astro";
+import looked from "../../data/looked.json";
+import { makeLookedFor, firstYear as lookedYear, DEFAULT_OUTCOMES as LOOKED_OUTCOMES } from "@daviddef/archive-kit/lib/lookedfor.js";
 import Snapshot from "@daviddef/archive-kit/components/Snapshot.astro";
 import atlasSlice from "../../../../data/tree-page/atlas-data.json";
 import atlasEvents from "../../data/atlas-events.json";
@@ -213,6 +216,18 @@ const datedAt = (place, date) => {
   const name = clean(place).split(",")[0].trim();   // «Brisbane (church of Holy Cross)» is Brisbane
   return y && name ? { name, year: y } : null;
 };
+/* WHERE WE HAVE LOOKED (kit #looked, Kit PR #58; the standard of 26 December 2026): the searches the register (searched.json) made for this person's surname at the places
+   their record names, with the verdict of each, and the volumes the Record Atlas lists there that nobody has opened for the name. By tag, never by person: a search is
+   listed because it was made for the name at that place, not because it looked for this person. Story mode only, and never a living person (the page passes no living
+   person, and looked.json holds no row whose text names one). looked.json is built by tools/looked_adapter.py through the kit's tools/build_looked.py, a committed
+   snapshot rebuilt by hand (it needs the Record Atlas checkout and private/living-links.json); a register row newer than its `built` date is simply not in it yet.
+   Surname: people.json's, or the last word of the name before a comma or bracket where that is not a word (the adapter's rule). */
+const lookedSurname = (x) => { const s = String(x.surname || "").trim(); if (/[A-Za-zÀ-ÿ]/.test(s)) return s; const core = String(x.name || "").split(/[,(]/)[0].trim().split(/\s+/).pop() || ""; return /[A-Za-zÀ-ÿ]/.test(core) ? core : ""; };
+const LOOKED = !p.living && STORYMODE ? makeLookedFor(looked, {
+  surnames: (x) => [lookedSurname(x)],
+  places: (x) => [x.bp, x.dp, x.place, ...(x.events || []).map((e) => e.place)],
+  years: (x) => { const by = lookedYear(x.b), dy = lookedYear(x.d); return by != null ? [by, dy != null ? dy : by + 80] : dy != null ? [dy - 80, dy] : null; },
+}).lookedFor(p) : null;
 const WORLD = (() => {
   if (p.living || !STORYMODE) return [];
   const pts = [datedAt(p.bp, p.b), ...(p.events || []).map((e) => datedAt(e.place, e.date)), datedAt(p.dp, p.d)].filter(Boolean)
@@ -392,6 +407,7 @@ const dek = p.living
     ) : null}
 
     {STORYMODE && WORLD.length > 0 ? <Fragment slot="world"><PersonWorldAround events={WORLD} name={clean(p.name).split(" ")[0]} /></Fragment> : null}
+    {LOOKED ? <Fragment slot="looked"><PersonLooked rows={LOOKED.rows} places={LOOKED.places} names={LOOKED.names} span={LOOKED.span} outcomes={LOOKED_OUTCOMES} cap={8} u={u} moreHref="/searched/" moreLabel="the search register" /></Fragment> : null}
 
     {mine.length ? (
       <Fragment slot="media">
