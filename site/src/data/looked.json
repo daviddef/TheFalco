@@ -8,6 +8,9 @@
 "data/tree-page/atlas-data.json": "3630088ede0ebf7b",
 "data/tree-page/place_map.json": "6d623d1e3c5b5eed"
 },
+"living": {
+"names": 112
+},
 "surnameKey": {
 "annecchino": "annecchino",
 "arricale": "arricale",
