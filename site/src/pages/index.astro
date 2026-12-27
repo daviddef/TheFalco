@@ -6,6 +6,12 @@ import PlaceSpark from "@daviddef/archive-kit/components/PlaceSpark.astro";
 import MarriageChart from "@daviddef/archive-kit/components/MarriageChart.astro";
 import Spine from "@daviddef/archive-kit/components/Spine.astro";
 import Descent from "@daviddef/archive-kit/components/Descent.astro";
+import HomeViews from "@daviddef/archive-kit/components/HomeViews.astro";
+import questionsData from "../data/questions.json";
+import strands from "../data/strands.json";
+/* The people file the /roots/ viewer is built from (tools/build-tree-page.py). HomeViews draws one star for each person in it who is dead
+   and drawn, with no name, and stops the build if a star could be a living person. */
+import treeFile from "../../../data/tree-page/tree.json";
 import line from "../data/line.json";
 import { chartGroups } from "../lib/marriedin.js";
 import atlas from "../../public/atlas-data.json";
@@ -182,6 +188,20 @@ const camellaraCount = new Set(
                 && /Falco/.test(m.person))
     .map((m) => m.person.split(" (")[0].trim())
 ).size;
+
+/* The four pictures under the doors (Kit HomeViews, 27 December 2026). The moves are the line's own places in date order, the "Out of Arienzo"
+   lane of strands.json that the Strands figure on this page draws: Arienzo, Forchia, Arpaia, Brisbane, each with the year the line is first
+   documented there. The coordinates are the atlas's own (public/atlas-data.json, the places PlaceSpark draws). A place the atlas has not
+   placed is left out rather than guessed. */
+const lineLane = strands.lanes.find((l) => l.key === "line");
+const atlasAt = (name) => atlas.places.find((p) => p.name === name);
+const legStops = lineLane.nodes.map((n) => ({ ...n, at: atlasAt(n.place) })).filter((n) => n.at);
+const homeLegs = legStops.slice(1).map((n, i) => {
+  const a = legStops[i].at, b = n.at;
+  return { from: { name: legStops[i].place, lat: a.lat, lon: a.lon }, to: { name: n.place, lat: b.lat, lon: b.lon }, when: n.year, grade: "doc" };
+});
+/* questions.json keeps its state in "state"; the band reads "status" */
+const homeQuestions = questionsData.map((q) => ({ q: q.q, status: q.state }));
 ---
 <Base title="The Falco Archive" bare={true}>
   <figure class="fhero">
@@ -232,6 +252,9 @@ const camellaraCount = new Set(
     { href: u("/processetti/"), name: "The marriage dossiers", blurb: "The processetti: the paperwork a couple had to assemble before they could marry, naming parents, grandparents and the dead. The richest single source this archive has.", cta: "Open the dossiers →" },
     { href: u("/atlas/"), name: "Where it happened", blurb: "Six parishes and a crossing to Brisbane — and behind the markers, the register volumes themselves, opened at page one.", cta: "Open the atlas →" },
   ]} />
+
+  <HomeViews archive="falco" legs={homeLegs} tree={treeFile} rows={descentRows} questions={homeQuestions}
+             planHref={u("/open-questions/")} planLabel="Open the questions" u={u} />
 
 <section class="blk">
     <div class="lab">Several Falco, one town</div>
