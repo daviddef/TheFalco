@@ -12,11 +12,17 @@ import corrections from "../data/corrections.json";
 import worklist from "../data/worklist.json";
 import people from "../data/people.json";
 import sources from "../data/sources.json";
+import snapshots from "../data/snapshots.json";
+import { livingGuard } from "./pulse-living.js";
 
 export const pulse = buildPulse({
   searched, corrections, worklist,
   counts: { people: people.length, sources: sources.length },
   fields: { when: ["searchedOn"] },
+  /* the people this archive withholds (the living), from people.json at build time: they never show in the people strip, a row's «found for» chips or the feed (src/lib/pulse-living.js, tested by npm run check:pulse-living) */
+  living: livingGuard(people),
+  /* the archive's own published, cropped snapshots (the rows /snapshots/ is built from): a research row they match shows a small thumbnail of that crop. No image is fetched or copied. */
+  snapshots: snapshots.rows,
   /* the Record Atlas's receipts for this archive (id "falco"): the state under each search row. null when the Atlas cannot be read: the build
      carries on and the row shows no Atlas line (kit/docs/whats-new-receipts.md). The key of a row is the hash of the row as it sits in
      searched.json, so nothing here rewrites a row before buildPulse. */
