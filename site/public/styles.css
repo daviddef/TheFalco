@@ -3,7 +3,7 @@
    (prose 86.6%, capitals ~96%); measured on /whats-new/ at 820px, 86.6% moved the page by 0.14, 90% by 0.01. */
 @font-face{font-family:"EB Garamond Fallback";src:local("Georgia");size-adjust:90%}
 @font-face{font-family:"Libre Franklin Fallback";src:local("Arial");size-adjust:102.9%}
-@font-face{font-family:"Libre Franklin Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:500 800;size-adjust:100.5%;ascent-override:96.1%;descent-override:24.5%;line-gap-override:0%}
+@font-face{font-family:"Libre Franklin Fallback";src:local("Arial Bold"),local("Arial-BoldMT");font-weight:500 800;size-adjust:98.7%;ascent-override:97.9%;descent-override:24.9%;line-gap-override:0%}
 @font-face{font-family:"EB Garamond Fallback";src:local("Georgia Bold"),local("Georgia-Bold");font-weight:500 800;size-adjust:82.9%;ascent-override:121.4%;descent-override:35.9%;line-gap-override:0%}
 @font-face{font-family:"EB Garamond Fallback";src:local("Georgia Italic"),local("Georgia-Italic");font-style:italic;font-weight:400;size-adjust:86.2%;ascent-override:116.9%;descent-override:34.6%;line-gap-override:0%}
 :root{
