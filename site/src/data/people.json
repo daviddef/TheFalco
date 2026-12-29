@@ -47326,6 +47326,65 @@
 "siblings": []
 },
 {
+"slug": "francesco-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Francesco Falco",
+"surname": "FALCO",
+"household": "Francesco Falco & Mariangela Iuliuccio",
+"hid": "francesco-falco-mariangela-iuliuccio",
+"role": "father",
+"events": [
+{
+"event": "named as father in his children's baptisms",
+"date": "20 Nov 1780",
+"place": "Arienzo, S. Andrea",
+"evidence": "Named as father in the baptisms of Margarita on 20 November 1780 and of Joseph on 6 May 1783 (see their rows).",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-13XN-2 — image 748 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [
+{
+"slug": "mariangela-iuliuccio",
+"name": "Mariangela Iuliuccio",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"children": [
+{
+"slug": "margarita-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Margarita Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "giuseppe-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Giuseppe Falco (1775-1872)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "joseph-falco",
+"name": "Joseph Falco (baptised 6 May 1783, of Francesco Falco & Mariangela Iuliuccio)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"siblings": []
+},
+{
 "slug": "francesco-falco-of-giuseppe-falco-gelsomina-vigliotta",
 "name": "Francesco Falco",
 "surname": "FALCO",
@@ -52778,13 +52837,38 @@
 "register"
 ],
 "living": false,
-"parents": [],
+"parents": [
+{
+"slug": "francesco-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Francesco Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "mariangela-iuliuccio",
+"name": "Mariangela Iuliuccio",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
 "spouses": [],
 "children": [],
 "siblings": [
 {
 "slug": "margarita-falco-of-francesco-falco-mariangela-iuliucc",
 "name": "Margarita Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "joseph-falco",
+"name": "Joseph Falco (baptised 6 May 1783, of Francesco Falco & Mariangela Iuliuccio)",
 "via": "register",
 "vias": [
 "register"
@@ -55267,6 +55351,65 @@
 {
 "slug": "angela-falco-of-crescenzo-rivetti-angela-falco",
 "name": "Angela Falco",
+"via": "register",
+"vias": [
+"register"
+]
+}
+]
+},
+{
+"slug": "joseph-falco",
+"name": "Joseph Falco (baptised 6 May 1783, of Francesco Falco & Mariangela Iuliuccio)",
+"surname": "FALCO",
+"household": "Francesco Falco & Mariangela Iuliuccio",
+"hid": "francesco-falco-mariangela-iuliuccio",
+"role": "child",
+"events": [
+{
+"event": "baptism",
+"date": "6 May 1783",
+"place": "Arienzo, S. Andrea",
+"evidence": "Arienzo parish baptisms, leaf of April–May 1783 (image 774; the same opening again on image 775). «*Anno Domini Millesimo septingentesimo octogesimo tertio **1783**, die vero sexta **6 Maii**, Admodum Reverendus Dominus D. **Fortunatus** [Comes?] **Bruno** Subdiaconus baptizavit infantem natum ex **Francisco Falco et Maria Angela Iulivecio** [the surname as I read it; the 1780 act has Juliuccio] conjugibus hujus Parochiae, qui dictus est **Joseph**. Matrina fuit Fortunata Villano*»; signed by the archpriest Antonius Romano; the margin names «*Joseph Falco*». **THE QUESTION THIS OPENS, NOT SETTLED:** the Giuseppe Falco of the row above died on 10 February 1872 at «ninety-seven», son of Francesco and Mariangela, which this archive had put at a birth near 1775. A Giuseppe baptised on 6 May 1783 of a Francesco Falco and a Maria Angela would be eighty-eight or eighty-nine in 1872. **Ages are guessed**, and the parents match in forename; but no act here says the two are one man, and there may have been a Giuseppe of 1775 who died young. Kept as a separate person until the two are tied or parted. The baptism also gives the mother's surname as Juliuccio/Iulivecio, not the *Martenisi* of the 1872 act.",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-13X6-M — image 774 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026; the same act is on the next image 775 (ark 3:1:3Q9M-CSD3-13HP-M), a second exposure of the opening"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [
+{
+"slug": "francesco-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Francesco Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "mariangela-iuliuccio",
+"name": "Mariangela Iuliuccio",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"spouses": [],
+"children": [],
+"siblings": [
+{
+"slug": "margarita-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Margarita Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "giuseppe-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Giuseppe Falco (1775-1872)",
 "via": "register",
 "vias": [
 "register"
@@ -57810,19 +57953,51 @@
 "place": "Arienzo",
 "evidence": "«*è morta nella sua propria casa **MARGARITA FALCO, di anni SESSANTA**, moglie di **DOMENICO COSPI**, nata in Arienzo, di professione contadina, domiciliata ivi, figlia di **FRANCESCO FALCO Defunto**, di professione **contadino**, domiciliato ivi, e di **MARIANGELA IULIUCCIO Defunta**, domiciliata ivi*» — **image 18 RIGHT**, 13 May 1836. Born about 1776, and **her father a CONTADINO**, distinct from Don Francesco Falco the proprietario.\n\n**TWO NAMES WERE WRONG HERE UNTIL 20 SEPTEMBER 2026.** Her husband was published as «**Domenico [Crisci]**», in brackets, as a guess. **The act says COSPI** — the surname wraps to the next line and was magnified. And her mother was published as «**Maria Angela ULIVIECCIO**»; the act writes **MARIANGELA IULIUCCIO**, one forename, and the surname has neither the **v** nor the **e** that «Ulivieccio» needs.",
 "ark": "ANTENATI an_ua14338 img18r"
+},
+{
+"event": "baptism",
+"date": "20 Nov 1780",
+"place": "Arienzo, S. Andrea",
+"evidence": "Arienzo parish baptisms, leaf of November–December 1780 (image 748). «*Anno Domini Millesimo septingentesimo octogesimo **1780**, die vero vigesima **20 Novembris**, Admodum Reverendus Dominus D. **Hyacinthus Morgillo** de nostri licentia baptizavit infantem natam ex **Francisco Falco et Maria Angela Juliuccio** conjugibus hujus Parochiae, quae nominata est **Margarita**. Matrina fuit Fortunata Villano*»; signed by the archpriest Antonius Romano; the margin names «*Margarita Falco*». **This is the baptism of the Margarita Falco whose parish marriage to Domenico Crisci (Cospi) and civil death of 1836 are the other rows of this house**: father Francesco Falco, mother Maria Angela, both spelt as here. The tie rests on the names of both parents and the forename, not on a record that joins the two acts; her age at death (sixty, in 1836) would put her birth near 1776 and the baptism is of 1780, so the age is again a guess.",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-13XN-2 — image 748 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026"
 }
 ],
 "sources": [
 "register"
 ],
 "living": false,
-"parents": [],
+"parents": [
+{
+"slug": "francesco-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Francesco Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "mariangela-iuliuccio",
+"name": "Mariangela Iuliuccio",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
 "spouses": [],
 "children": [],
 "siblings": [
 {
 "slug": "giuseppe-falco-of-francesco-falco-mariangela-iuliucc",
 "name": "Giuseppe Falco (1775-1872)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "joseph-falco",
+"name": "Joseph Falco (baptised 6 May 1783, of Francesco Falco & Mariangela Iuliuccio)",
 "via": "register",
 "vias": [
 "register"
@@ -80787,6 +80962,65 @@
 "children": [],
 "siblings": [],
 "noKin": "attended-the-act"
+},
+{
+"slug": "mariangela-iuliuccio",
+"name": "Mariangela Iuliuccio",
+"surname": "IULIUCCIO",
+"household": "Francesco Falco & Mariangela Iuliuccio",
+"hid": "francesco-falco-mariangela-iuliuccio",
+"role": "mother",
+"events": [
+{
+"event": "named as mother in her children's baptisms",
+"date": "20 Nov 1780",
+"place": "Arienzo, S. Andrea",
+"evidence": "Named «Maria Angela Juliuccio» in the baptism of 20 November 1780 and «Maria Angela Iulivecio» (as I read it) in that of 6 May 1783; the 1836 death act of her daughter writes Iuliuccio and the parish marriage entry Ulivieccio (see the household's other rows).",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-13XN-2 — image 748 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [],
+"spouses": [
+{
+"slug": "francesco-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Francesco Falco",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"children": [
+{
+"slug": "margarita-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Margarita Falco",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "giuseppe-falco-of-francesco-falco-mariangela-iuliucc",
+"name": "Giuseppe Falco (1775-1872)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "joseph-falco",
+"name": "Joseph Falco (baptised 6 May 1783, of Francesco Falco & Mariangela Iuliuccio)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"siblings": []
 },
 {
 "slug": "felicia-laudando",
