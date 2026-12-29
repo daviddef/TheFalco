@@ -1,6 +1,6 @@
 {
  "note": "Counts only: how many people of this archive's own person records (not living, not the register rows) carry each forename. Written by tools/given_names.py; the forms themselves are the Record Atlas's, never kept here.",
- "people": 1311,
+ "people": 1312,
  "observed": {
   "Maria": 138,
   "Antonio": 59,
@@ -218,6 +218,7 @@
   "Tommasina": 1,
   "Umberto": 1,
   "Valeriano": 1,
-  "Vince": 1
+  "Vince": 1,
+  "Vincentius": 1
  }
 }

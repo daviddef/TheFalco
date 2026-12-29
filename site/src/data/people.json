@@ -32131,6 +32131,14 @@
 "vias": [
 "register"
 ]
+},
+{
+"slug": "vincentius-porrino",
+"name": "Vincentius Porrino (of Luca Porrino & Antonia Falco, b. 1774)",
+"via": "register",
+"vias": [
+"register"
+]
 }
 ],
 "siblings": []
@@ -73932,6 +73940,13 @@
 "ark": "ANTENATI an_ua14425 (Arienzo, Nati 1828) atto 118, folio 325, img 121r-122l — READ FROM THE IMAGE"
 },
 {
+"event": "baptism",
+"date": "20 Dec 1828",
+"place": "Arienzo, Sant'Andrea Apostolo",
+"evidence": "SARA'S BAPTISM, READ FROM THE LEAF AT LAST (worklist row 5). Right-hand page, with «Sara Falco» in the margin: «*Anno Domini 1828, die **18** Xbris. Rdus D. **Antonius Crispo** Subd. baptizavit infantem natam **Vincenzo Falco, et Andreana Crisci** conjugibus huj. Par., cui dedit nomen **Sara**. Matrina **[forename unread] Ruggiero** …*», signed by the archpriest Scarpari. **THE PARISH REGISTER'S DAY IS ONE THE CIVIL ACT CONTRADICTS, AND THE CIVIL ACT WINS.** The register reads «18» (zoomed; the scribe's 1 and 8 as in «1828»), a day BEFORE the birth. The civil act was re-opened on 30 December 2026: the birth was «nel giorno **Diciannove** del mese di Decembre … alle ore **Ventuno**», declared on «il dì **Venti** … ad ore quindici» by the midwife Gelsomina Ruggiero, and the parish priest's own notamento, returned the same day, says the sacrament «è stato amministrato a **Sara Falco** nel giorno **Venti** Decembre corrente anno». So the date column carries **20 December**, from the priest's own return; the register's «18» is left standing as read, a slip of the scribe or a misreading that was not explained, and it does not move the date. The matrina is a Ruggiero, as the midwife was; no kinship is claimed. The index leaf that named «Sara Falco fol. 47» is in the same film (image 1278); the leaf's own printed folio here is about 148, so the index's folio belongs to another count.",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-1387-L — image 1454 of film 007959561 (Arienzo parish baptisms, 1828), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026 ; ANTENATI an_ua14425 (Arienzo, Nati 1828) atto 118, folio 325, img 121r-122l — the notamento of act 118, READ FROM THE IMAGE 30 December 2026"
+},
+{
 "event": "marriage",
 "date": "14 Feb 1855",
 "place": "Arienzo, strada Camellara",
@@ -92161,7 +92176,16 @@
 ],
 "spouses": [],
 "children": [],
-"siblings": [],
+"siblings": [
+{
+"slug": "vincentius-porrino",
+"name": "Vincentius Porrino (of Luca Porrino & Antonia Falco, b. 1774)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
 "d": "8 Jan 1767",
 "dateFrom": {
 "d": "act"
@@ -92306,6 +92330,14 @@
 {
 "slug": "alexander-porrino",
 "name": "Alexander Porrino (of Luca Porrino & Antonia Falco, b. 1767)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "vincentius-porrino",
+"name": "Vincentius Porrino (of Luca Porrino & Antonia Falco, b. 1774)",
 "via": "register",
 "vias": [
 "register"
@@ -92532,6 +92564,68 @@
 "children": [],
 "siblings": [],
 "noKin": "married-in"
+},
+{
+"slug": "vincentius-porrino",
+"name": "Vincentius Porrino (of Luca Porrino & Antonia Falco, b. 1774)",
+"surname": "PORRINO",
+"household": "Luca Porrino & Antonia Falco",
+"hid": "luca-porrino-antonia-falco",
+"role": "child",
+"events": [
+{
+"event": "baptism",
+"date": "24 Dec 1774",
+"place": "Arienzo, S. Andrea",
+"evidence": "Arienzo parish baptisms, leaf of December 1774 (image 698). «*Anno Domini Millesimo septingentesimo septuagesimo quarto **1774**, die vero vigesima quarta **24 Decembris**, Admodum Reverendus Dominus D. **Sabbatinus** Canonicus **Crisci** Subdiaconus baptizavit infantem natum ex **Luca Porrino et Antonia Falco** conjugibus hujus Parochiae, qui nominatus est **Vincentius**. Matrina fuit Birgitta Villano*»; signed by the archpriest Antonius Romano. **The second child of this couple on record, seven years after the first** (Alexander, 1767, dead at five days); the machine text of this leaf had the parents right and no year. Her husband and she were both alive and married in December 1774.",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-138M-R — image 698 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026; found by an exact-phrase full-text search «Antonia Falco»"
+},
+{
+"event": "death",
+"date": "30 Dec 1774",
+"place": "Arienzo",
+"evidence": "From the margin beside his baptism act: «*Vincentius Porrino obiit die **30 Decembris** 1774*» — six days after the baptism, as his brother Alexander had died five days after his in 1767. No death act of it was looked for; the margin is the evidence.",
+"ark": "FAMILYSEARCH 3:1:3Q9M-CSD3-138M-R — image 698 of film 007959561 (Arienzo parish baptisms), READ FROM THE IMAGE in the viewer, zoomed, 29 December 2026; found by an exact-phrase full-text search «Antonia Falco»"
+}
+],
+"sources": [
+"register"
+],
+"living": false,
+"parents": [
+{
+"slug": "antonia-falco-of-luca-porrino-antonia-falco",
+"name": "Antonia Falco (wife of Luca Porrino, 1767)",
+"via": "register",
+"vias": [
+"register"
+]
+},
+{
+"slug": "luca-porrino-of-luca-porrino-antonia-falco",
+"name": "Luca Porrino (husband of Antonia Falco, 1767)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"spouses": [],
+"children": [],
+"siblings": [
+{
+"slug": "alexander-porrino",
+"name": "Alexander Porrino (of Luca Porrino & Antonia Falco, b. 1767)",
+"via": "register",
+"vias": [
+"register"
+]
+}
+],
+"d": "30 Dec 1774",
+"dateFrom": {
+"d": "act"
+}
 },
 {
 "slug": "alfonso-prostamo",
